@@ -1,0 +1,53 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-11-13T21:43:06 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-11-13T21:43:06	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=187.506307+-62.645245&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=187.506307-62.645245,rs=14.	
+#Constraint -out.max=80
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Gmag	(F9.6)	? G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	Plx	(F9.4)	? Parallax (parallax)	[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)	? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax.trig]
+#Column	RUWE	(F7.3)	? Renormalised unit weight error (ruwe)	[ucd=stat.error]
+Source	RA_ICRS	DE_ICRS	Gmag	Plx	e_Plx	RUWE
+ 	deg	deg	mag	mas	mas	
+-------------------	---------------	---------------	---------	---------	-------	-------
+6053917383396313216	187.49839245503	-62.64461412009	19.773071	   0.3677	 0.3654	  1.036
+6053917383396313472	187.50281453472	-62.64730378213	20.214622	  -0.3890	 0.5164	  1.048
+6053917383396318208	187.50222257591	-62.64310017183	19.177430	   0.2186	 0.2390	  1.059
+6053917383396321024	187.51113575495	-62.64748666002	20.799364	         	       	
+6053917383408074112	187.50436554284	-62.64281846328	16.720460	   0.4848	 0.0531	  0.985
+6053917383410620288	187.50545584819	-62.64632456160	20.195026	   1.2053	 0.5478	  1.038
+6053917383410620672	187.50983535465	-62.64392417093	19.979166	   0.2419	 0.4400	  1.084
+6053917486475543680	187.51456593199	-62.64474858741	20.296741	  -0.3597	 0.5942	  1.059
+6053917486487291392	187.51098772601	-62.64203236560	19.965628	  -0.0980	 0.4503	  1.112
+

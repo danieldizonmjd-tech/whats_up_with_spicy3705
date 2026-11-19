@@ -1,0 +1,113 @@
+[
+  {
+    "file": "J193635.15+215326.5_vsx.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=294.146506+%2B21.890704&-c.rs=4&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=80",
+    "bytes": 2084,
+    "sha256": "762e14c4c10ede43c57fe13bab340a17f1b5b97496be179a520dbc1bc46b445a"
+  },
+  {
+    "file": "J193635.15+215326.5_gaia.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=294.146506+%2B21.890704&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80",
+    "bytes": 2406,
+    "sha256": "8559680ff858c9f647abf751fc3248244822cf4c27379bfeeab40da5088c179f"
+  },
+  {
+    "file": "J193635.15+215326.5_spicy.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=294.146506+21.890704&radius=3&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "bytes": 1529,
+    "sha256": "b7b90b2c1a180d5dc011315b917b8e559da46ff7330776c7fc51c271099428db"
+  },
+  {
+    "file": "J193635.15+215326.5_ztf_radius4.csv",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=294.146506+21.890704+0.001111111111&BANDNAME=g%2Cr&FORMAT=CSV",
+    "bytes": 162,
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "file": "J193635.15+215326.5_w2_before.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser_int/i1bm_frm/5a/75655a/135/75655a135-w2-int-1b.fits?center=294.146506%2C21.890704&size=100arcsec&gzip=false",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "J193635.15+215326.5_w2_bright.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser_int/i1bm_frm/4a/86674a/209/86674a209-w2-int-1b.fits?center=294.146506%2C21.890704&size=100arcsec&gzip=false",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "J193635.15+215326.5_w2_after.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser_int/i1bm_frm/1a/97711a/206/97711a206-w2-int-1b.fits?center=294.146506%2C21.890704&size=100arcsec&gzip=false",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "J123001.56-623842.9_vsx.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=187.506307+-62.645245&-c.rs=4&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=80",
+    "bytes": 2082,
+    "sha256": "6073fac54e93a0c01316af8450c9f693e695b89a819e31225fb77349cdc1d5fa"
+  },
+  {
+    "file": "J123001.56-623842.9_gaia.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=187.506307+-62.645245&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80",
+    "bytes": 3344,
+    "sha256": "5cd8b0a3737817ffff7193579740b5647bc91c642929f37e1e5cd4500be3c9dc"
+  },
+  {
+    "file": "J123001.56-623842.9_spicy.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=187.506307+-62.645245&radius=3&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "bytes": 1529,
+    "sha256": "e88dc32e462c2a237034d8d2d993351d581881992c856f7af8cc985e24f5d07a"
+  },
+  {
+    "file": "J194225.63+231004.1_vsx.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=295.606928+%2B23.16802&-c.rs=4&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=80",
+    "bytes": 2083,
+    "sha256": "cf10ff1d134d5c0db596832b0453ff3086ad93a398b41a8c7305583a475aadf4"
+  },
+  {
+    "file": "J194225.63+231004.1_gaia.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=295.606928+%2B23.16802&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80",
+    "bytes": 2986,
+    "sha256": "ec035fb54d83b473a54111d5da76c7a66f15a930d2bcea5a444f8d5eb66e4079"
+  },
+  {
+    "file": "J194225.63+231004.1_spicy.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=295.606928+23.16802&radius=3&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "bytes": 1529,
+    "sha256": "7c18a0f068ce377de34d929fa77c2b6de67bcf03df315a53ac861fffd6daf166"
+  },
+  {
+    "file": "J083737.22+395803.6_vsx.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=129.40511+%2B39.967687&-c.rs=4&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=80",
+    "bytes": 2335,
+    "sha256": "38d755837399de5ba9076722c5efd053cfabd2c62a255986e9a1bed5110fc6fe"
+  },
+  {
+    "file": "J083737.22+395803.6_gaia.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=129.40511+%2B39.967687&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80",
+    "bytes": 2648,
+    "sha256": "31cdb12f48ff3ca62dbaae8aa79cc5dbfe60d0bcec858e56761b397773c41ae9"
+  },
+  {
+    "file": "J083737.22+395803.6_spicy.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=129.40511+39.967687&radius=3&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "bytes": 1410,
+    "sha256": "20b851c2fa412fc2065221a99b5349e44ccdd7d995381729d561b6aee1063a46"
+  },
+  {
+    "file": "J192540.64+150746.0_vsx.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=291.419208+%2B15.129584&-c.rs=4&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=80",
+    "bytes": 2317,
+    "sha256": "9f1b3554b3f76f4970f3d35036878f96a82ccb16edb1ba55ce923543ee060c2d"
+  },
+  {
+    "file": "J192540.64+150746.0_gaia.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=291.419208+%2B15.129584&-c.rs=14&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=80",
+    "bytes": 2818,
+    "sha256": "6939d2b0e7f185b41e4e468c91d02f3280be5fdcf4fda839309facc038d8f811"
+  },
+  {
+    "file": "J192540.64+150746.0_spicy.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=291.419208+15.129584&radius=3&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "bytes": 1529,
+    "sha256": "e75a79aae21e42e04801123ae915549aabacdafb5b0077fae2a71c6d43c1d9fa"
+  }
+]

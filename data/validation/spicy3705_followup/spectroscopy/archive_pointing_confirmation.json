@@ -1,0 +1,20 @@
+[
+  {
+    "file": "eso_reduced_pointing.csv",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+obs_collection%2Cinstrument_name%2Cdataproduct_type%2Cs_ra%2Cs_dec%2Ct_min%2Cem_min%2Cem_max%2Cobs_id%2Caccess_url+FROM+ivoa.ObsCore+WHERE+s_ra+BETWEEN+137.47747+AND+137.48187+AND+s_dec+BETWEEN+-48.663928999999996+AND+-48.661129+AND+dataproduct_type%3D%27spectrum%27",
+    "rows": 0,
+    "sha256": "3d584741a1694f7fc6b81751ac940e3249bd02782997db64e1a344454588987b"
+  },
+  {
+    "file": "eso_raw_nir_instruments.csv",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+instrument%2Cdate_obs%2Cdp_id%2Cobject%2Cprog_id%2Cdp_tech%2Cdp_type%2Cfilter_path%2Cslit_path%2Cra%2Cdec+FROM+dbo.raw+WHERE+ra+BETWEEN+137.47667+AND+137.48266999999998+AND+dec+BETWEEN+-48.664529+AND+-48.660529+AND+dp_cat%3D%27SCIENCE%27+AND+instrument+IN+%28%27XSHOOTER%27%2C%27SOFI%27%2C%27SINFONI%27%2C%27KMOS%27%2C%27ISAAC%27%2C%27CRIRES%27%2C%27ERIS%27%2C%27MUSE%27%2C%27NACO%27%29",
+    "rows": 0,
+    "sha256": "811d61f4f4ba2b6103ca1e1c6589e4bc69bdff3f819b003b08fadd5ec425edf0"
+  },
+  {
+    "file": "simbad_biblio_2026.csv",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+i2.id%2Cr.bibcode+FROM+ident+AS+i1+JOIN+ident+AS+i2+ON+i1.oidref%3Di2.oidref+JOIN+has_ref+AS+h+ON+i1.oidref%3Dh.oidref+JOIN+ref+AS+r+ON+h.oidbibref%3Dr.oidbib+WHERE+i1.id%3D%272MASS+J09095512-4839451%27",
+    "rows": 3,
+    "sha256": "40d07384c240729c9cfd950009ec2f1354d17373319ba50281a6a3f9949a5096"
+  }
+]

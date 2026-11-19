@@ -1,0 +1,20 @@
+[
+  {
+    "file": "J193635.15+215326.5_simbad_tap.csv",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.146506%2C21.890704%2C0.001111111%29%29",
+    "sha256": "19ee37e091b136d08187e8fecf2d123ef1ec9aa0eb5b683228902f898eb58137",
+    "bytes": 216
+  },
+  {
+    "file": "J193635.15+215326.5_vsx_wide.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=294.146506+%2B21.890704&-c.rs=20&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "sha256": "85770375eb05a5018f5be841fbcd2db136391b3fd774cc6df09bcb57298deb39",
+    "bytes": 2086
+  },
+  {
+    "file": "J193635.15+215326.5_twomass.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=fp_psc&spatial=Cone&objstr=294.146506+21.890704&radius=12&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cj_m%2Ch_m%2Ck_m",
+    "sha256": "610e11f09db3a287252d36bce6bb05dd6ffa89bc1c371cd444b35f6c64470706",
+    "bytes": 2246
+  }
+]

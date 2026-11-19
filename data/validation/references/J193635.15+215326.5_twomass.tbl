@@ -1,0 +1,44 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                 1
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 13:43:59'
+\DATABASE= '2MASS All-Sky Point Source Catalog (PSC) (fp_psc)'
+\EQUINOX = 'J2000'
+\SKYAREA = 'within 12 arcsec of  ra=294.14651 dec=+21.89070 Eq J2000 '
+\StatusFile = '/workspace/TMP_0CbeTO_2860368/Gator/irsa/2860368/log.2860368.html'
+\SQL     = 'WHERE (no constraints) 
+\SQL     = 'SELECT (9 column names follow in next row.)'
+\ 
+\ designation 
+\ ___ source designation formed from sexigesimal coordinates
+\ ra (deg) 
+\ ___ right ascension (J2000 decimal deg)
+\ dec (deg) 
+\ ___ declination (J2000 decimal deg)
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ j_m (mag) 
+\ ___ J band selected "default" magnitude
+\ h_m (mag) 
+\ ___ H band selected "default" magnitude
+\ k_m (mag) 
+\ ___ K band selected "default" magnitude
+\ rd_flg 
+\ ___ source of JHK "default" mags (AKA "read flag")
+\ dist (arcsec) 
+\ ___ Distance between the target position and each source in arcsec.
+\ angle (deg) 
+\ ___ Position Angle in degree.
+\ 
+\ j_h ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+\ h_k ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+\ j_k ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+|       designation|         ra|        dec|          clon|          clat|    j_m|    h_m|    k_m| rd_flg|           dist|       angle|      j_h|      h_k|      j_k|
+|              char|     double|     double|          char|          char| double| double| double|   char|         double|      double|   double|   double|   double|
+|                  |        deg|        deg|              |              |    mag|    mag|    mag|       |         arcsec|         deg|         |         |         |
+|              null|       null|       null|          null|          null|   null|   null|   null|   null|           null|        null|        -|        -|        -|
+   19363514+2153267  294.146445   21.890774   19h36m35.15s   21d53m26.79s  15.544  13.075  11.388     222        0.343678   320.818454    2.4690    1.6870    4.1560 

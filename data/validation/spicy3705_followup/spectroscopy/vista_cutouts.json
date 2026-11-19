@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ADP.2021-03-12T18:13:07.126",
+    "file": "vista_ADP.2021-03-12T18-13-07.126.fits",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-03-12T18%3A13%3A07.126&CIRCLE=137.479670+-48.662529+0.018",
+    "sha256": "6c8544a95d8ca8d51fa446822c9fe2eb00d98c8ee07efeff3ea4771a08a33021"
+  },
+  {
+    "id": "ADP.2021-03-12T18:13:07.124",
+    "file": "vista_ADP.2021-03-12T18-13-07.124.fits",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-03-12T18%3A13%3A07.124&CIRCLE=137.479670+-48.662529+0.018",
+    "sha256": "fe80ba6a5e3ccf66d49a014f73cc6a16b5967ef89bbe7ac236dd05546a7a3d9b"
+  },
+  {
+    "id": "ADP.2021-03-12T18:15:24.633",
+    "file": "vista_ADP.2021-03-12T18-15-24.633.fits",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-03-12T18%3A15%3A24.633&CIRCLE=137.479670+-48.662529+0.018",
+    "sha256": "be21f4fee64b0a802690aa035688b37d21f4f46cd6133cf0c685078be8570103"
+  }
+]

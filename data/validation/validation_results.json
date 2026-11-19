@@ -1,0 +1,4039 @@
+{
+  "targets": [
+    {
+      "name": "J103900.42-590419.8",
+      "ra": 159.751829,
+      "dec": -59.072168,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.12,
+      "w2_median": 9.93,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 487,
+        "clean_exposures": 122,
+        "visits": 20,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J114301.90-625624.8",
+      "ra": 175.757977,
+      "dec": -62.940289,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.59,
+      "w2_median": 10.71,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 428,
+        "clean_exposures": 172,
+        "visits": 15,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J221530.68+595109.5",
+      "ra": 333.877821,
+      "dec": 59.852619,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.14,
+      "w2_median": 12.13,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 555,
+        "clean_exposures": 263,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J164616.45-465946.7",
+      "ra": 251.568628,
+      "dec": -46.996375,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.11,
+      "w2_median": 7.11,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 297,
+        "clean_exposures": 89,
+        "visits": 13,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J202016.50+410530.5",
+      "ra": 305.068874,
+      "dec": 41.091717,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.45,
+      "w2_median": 13.21,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 471,
+        "clean_exposures": 393,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1390,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1767102400001351",
+            "nights": 7,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1767202400002293",
+            "nights": 52,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "729110300016142",
+            "nights": 19,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "729210300008320",
+            "nights": 777,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.115,
+          "reference": "OYCAT",
+          "table": "7.4",
+          "pdf_page": 10,
+          "name": "SPICY108282",
+          "ra": 305.0688333333333,
+          "dec": 41.09170833333334,
+          "status": "published_candidate"
+        }
+      ]
+    },
+    {
+      "name": "J193635.15+215326.5",
+      "ra": 294.146506,
+      "dec": 21.890704,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.17,
+      "w2_median": 9.55,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 349,
+        "clean_exposures": 238,
+        "visits": 21,
+        "events": [
+          {
+            "rule": "two_steps",
+            "before_mjd": 57672.25006,
+            "after_mjd": 58033.25687,
+            "w1_gain_mag": 0.877,
+            "w2_gain_mag": 1.063,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 0.662,
+            "w2_above_earlier_peak_mag": 0.855,
+            "outside_earlier_envelope": true,
+            "w2_before_mag": 9.687,
+            "w2_after_mag": 8.624
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J131627.95-615635.9",
+      "ra": 199.116599,
+      "dec": -61.943223,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 1.37,
+      "w2_median": 12.69,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 368,
+        "clean_exposures": 278,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J123001.56-623842.9",
+      "ra": 187.506307,
+      "dec": -62.645245,
+      "stratum": "ir_high_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 3.03,
+      "w2_median": 9.9,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 406,
+        "clean_exposures": 190,
+        "visits": 14,
+        "events": [
+          {
+            "rule": "one_step",
+            "before_mjd": 59773.86898,
+            "after_mjd": 59976.13326,
+            "w1_gain_mag": 1.497,
+            "w2_gain_mag": 1.751,
+            "earlier_visits": 3,
+            "w1_above_earlier_peak_mag": -0.8,
+            "w2_above_earlier_peak_mag": -0.798,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 9.929,
+            "w2_after_mag": 8.178
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.328,
+          "reference": "OYCAT",
+          "table": "7.2",
+          "pdf_page": 8,
+          "name": "VVV PB 2",
+          "ra": 187.50616666666667,
+          "dec": -62.645180555555555,
+          "status": "published_candidate"
+        }
+      ]
+    },
+    {
+      "name": "J190137.26+031837.5",
+      "ra": 285.405243,
+      "dec": 3.310374,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.7,
+      "w2_median": 6.39,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 284,
+        "clean_exposures": 63,
+        "visits": 8,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J201632.89+415609.6",
+      "ra": 304.137008,
+      "dec": 41.936033,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.0,
+      "w2_median": 11.3,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 522,
+        "clean_exposures": 396,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2122,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1767102200004120",
+            "nights": 44,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1767202200006978",
+            "nights": 52,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "729111100009004",
+            "nights": 708,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "729211100017885",
+            "nights": 784,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J194225.63+231004.1",
+      "ra": 295.606928,
+      "dec": 23.16802,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 2.15,
+      "w2_median": 11.03,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 364,
+        "clean_exposures": 281,
+        "visits": 21,
+        "events": [
+          {
+            "rule": "one_step",
+            "before_mjd": 57136.21007,
+            "after_mjd": 57312.97172,
+            "w1_gain_mag": 1.41,
+            "w2_gain_mag": 1.33,
+            "earlier_visits": 2,
+            "w1_above_earlier_peak_mag": 1.594,
+            "w2_above_earlier_peak_mag": 1.662,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 10.7015,
+            "w2_after_mag": 9.371
+          },
+          {
+            "rule": "one_step",
+            "before_mjd": 58396.03055,
+            "after_mjd": 58595.77144,
+            "w1_gain_mag": 1.273,
+            "w2_gain_mag": 1.309,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": -0.38,
+            "w2_above_earlier_peak_mag": -0.353,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 11.511,
+            "w2_after_mag": 10.2015
+          },
+          {
+            "rule": "one_step",
+            "before_mjd": 59126.9456,
+            "after_mjd": 59327.22545,
+            "w1_gain_mag": 1.194,
+            "w2_gain_mag": 1.357,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": -0.015,
+            "w2_above_earlier_peak_mag": 0.037,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 11.522,
+            "w2_after_mag": 10.165
+          },
+          {
+            "rule": "one_step",
+            "before_mjd": 59857.82036,
+            "after_mjd": 60058.44,
+            "w1_gain_mag": 1.397,
+            "w2_gain_mag": 1.415,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 0.184,
+            "w2_above_earlier_peak_mag": 0.124,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 11.455,
+            "w2_after_mag": 10.0405
+          },
+          {
+            "rule": "two_steps",
+            "before_mjd": 56953.61857,
+            "after_mjd": 57312.97172,
+            "w1_gain_mag": 1.681,
+            "w2_gain_mag": 1.678,
+            "earlier_visits": 1,
+            "w1_above_earlier_peak_mag": 1.594,
+            "w2_above_earlier_peak_mag": 1.662,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 11.049,
+            "w2_after_mag": 9.371
+          },
+          {
+            "rule": "two_steps",
+            "before_mjd": 57674.60849,
+            "after_mjd": 58035.1556,
+            "w1_gain_mag": 1.303,
+            "w2_gain_mag": 1.221,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": -0.44,
+            "w2_above_earlier_peak_mag": -0.477,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 11.0695,
+            "w2_after_mag": 9.848
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 10,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1636210300051164",
+            "nights": 6,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J085015.58-431713.7",
+      "ra": 132.564959,
+      "dec": -43.287169,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.65,
+      "w2_median": 11.02,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 427,
+        "clean_exposures": 99,
+        "visits": 18,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J202411.21+421709.2",
+      "ra": 306.046666,
+      "dec": 42.285855,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.22,
+      "w2_median": 10.47,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 501,
+        "clean_exposures": 456,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2082,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "729110100000733",
+            "nights": 658,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "729210100001843",
+            "nights": 783,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J172606.43-361558.0",
+      "ra": 261.526908,
+      "dec": -36.266154,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.05,
+      "w2_median": 9.17,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 292,
+        "clean_exposures": 4,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J203942.66+411507.1",
+      "ra": 309.927841,
+      "dec": 41.251907,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.49,
+      "w2_median": 10.93,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 451,
+        "clean_exposures": 413,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 9,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J171016.14-385357.7",
+      "ra": 257.567415,
+      "dec": -38.899395,
+      "stratum": "ir_high_amplitude_irregular",
+      "catalog": "illuminating_youth",
+      "ir_label": "Irregular",
+      "w2_range": 1.27,
+      "w2_median": 7.0,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 273,
+        "clean_exposures": 75,
+        "visits": 12,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J100130.96-563557.3",
+      "ra": 150.379008,
+      "dec": -56.599257,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.51,
+      "w2_median": 10.14,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 492,
+        "clean_exposures": 428,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J100300.64-565211.4",
+      "ra": 150.752707,
+      "dec": -56.869866,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.17,
+      "w2_median": 11.06,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 505,
+        "clean_exposures": 416,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J084540.10-411430.4",
+      "ra": 131.417154,
+      "dec": -41.24181,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.04,
+      "w2_median": 11.97,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 410,
+        "clean_exposures": 328,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J225109.43+594856.6",
+      "ra": 342.788994,
+      "dec": 59.815768,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.01,
+      "w2_median": 11.05,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 525,
+        "clean_exposures": 21,
+        "visits": 3,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J203225.40+400401.7",
+      "ra": 308.105798,
+      "dec": 40.067132,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.27,
+      "w2_median": 9.89,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 455,
+        "clean_exposures": 184,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.03,
+          "reference": "Contreras Pena et al. 2025",
+          "table": "1",
+          "name": "SPICY 112085",
+          "ra": 308.1057916666667,
+          "dec": 40.06713888888889,
+          "status": "published_linear_candidate",
+          "trend": "linear(-)"
+        }
+      ]
+    },
+    {
+      "name": "J093123.34-524613.7",
+      "ra": 142.847305,
+      "dec": -52.770493,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.31,
+      "w2_median": 9.82,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 511,
+        "clean_exposures": 360,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.17,
+          "name": "Gaia20ael",
+          "tns": "AT2019zwe",
+          "class": "unknown",
+          "comment": "slow rise of more than 1 mag in Gaia source",
+          "ra": 142.84723,
+          "dec": -52.77048,
+          "observed_tcb": "2019-12-06 00:37:11"
+        }
+      ],
+      "literature_matches": []
+    },
+    {
+      "name": "J175840.16-305721.4",
+      "ra": 269.667361,
+      "dec": -30.955978,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.02,
+      "w2_median": 10.11,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 282,
+        "clean_exposures": 113,
+        "visits": 15,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J091043.70-493719.0",
+      "ra": 137.682117,
+      "dec": -49.621971,
+      "stratum": "ir_high_amplitude_curved",
+      "catalog": "illuminating_youth",
+      "ir_label": "Curved",
+      "w2_range": 1.96,
+      "w2_median": 10.04,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 508,
+        "clean_exposures": 466,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.019,
+          "reference": "Contreras Pena et al. 2025",
+          "table": "1",
+          "name": "SPICY 3772",
+          "ra": 137.68212499999998,
+          "dec": -49.621972222222226,
+          "status": "published_linear_candidate",
+          "trend": "linear(-)"
+        }
+      ]
+    },
+    {
+      "name": "J141728.70-600355.8",
+      "ra": 214.36956,
+      "dec": -60.065429,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.7,
+      "w2_median": 11.94,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 356,
+        "clean_exposures": 275,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J110822.46-604423.7",
+      "ra": 167.093696,
+      "dec": -60.739969,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.52,
+      "w2_median": 12.91,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 489,
+        "clean_exposures": 368,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J190506.40+063421.5",
+      "ra": 286.276734,
+      "dec": 6.57265,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.06,
+      "w2_median": 7.66,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 303,
+        "clean_exposures": 239,
+        "visits": 20,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 47,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1534207400031607",
+            "nights": 31,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.07,
+          "reference": "Contreras Pena et al. 2025",
+          "table": "1",
+          "name": "SPICY 97749",
+          "ra": 286.27675,
+          "dec": 6.572638888888888,
+          "status": "published_linear_candidate",
+          "trend": "linear(-)"
+        }
+      ]
+    },
+    {
+      "name": "J134015.09-613334.3",
+      "ra": 205.062878,
+      "dec": -61.559419,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.03,
+      "w2_median": 9.1,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 347,
+        "clean_exposures": 216,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J120338.09-622304.2",
+      "ra": 180.908805,
+      "dec": -62.384551,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.01,
+      "w2_median": 10.46,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 427,
+        "clean_exposures": 354,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.028,
+          "reference": "Contreras Pena et al. 2025",
+          "table": "1",
+          "name": "SPICY 12157",
+          "ra": 180.90879166666667,
+          "dec": -62.38455555555556,
+          "status": "published_linear_candidate",
+          "trend": "linear(-)"
+        }
+      ]
+    },
+    {
+      "name": "J141903.57-612835.5",
+      "ra": 214.764984,
+      "dec": -61.476579,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.05,
+      "w2_median": 10.76,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 375,
+        "clean_exposures": 199,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.032,
+          "reference": "Contreras Pena et al. 2025",
+          "table": "1",
+          "name": "SPICY 21840",
+          "ra": 214.765,
+          "dec": -61.47658333333334,
+          "status": "published_linear_candidate",
+          "trend": "linear(+)"
+        }
+      ]
+    },
+    {
+      "name": "J151116.88-570322.6",
+      "ra": 227.820385,
+      "dec": -57.0562,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.17,
+      "w2_median": 11.16,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 310,
+        "clean_exposures": 208,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J192949.89+172150.2",
+      "ra": 292.457966,
+      "dec": 17.363992,
+      "stratum": "ir_high_amplitude_linear",
+      "catalog": "illuminating_youth",
+      "ir_label": "Linear",
+      "w2_range": 1.17,
+      "w2_median": 10.71,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 302,
+        "clean_exposures": 240,
+        "visits": 20,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 3913,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "590105400007827",
+            "nights": 549,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "590205400019382",
+            "nights": 738,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "591108300023075",
+            "nights": 591,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "591208300024798",
+            "nights": 625,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J203947.05+420539.6",
+      "ra": 309.946111,
+      "dec": 42.094369,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.24,
+      "w2_median": 9.57,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 482,
+        "clean_exposures": 339,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J150328.80-574036.5",
+      "ra": 225.869593,
+      "dec": -57.677026,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.8,
+      "w2_median": 8.66,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 314,
+        "clean_exposures": 148,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J202208.56+374201.0",
+      "ra": 305.535709,
+      "dec": 37.70029,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.36,
+      "w2_median": 11.8,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 462,
+        "clean_exposures": 365,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 105,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1728210300006610",
+            "nights": 49,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "729102100019776",
+            "nights": 11,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J164945.47-433737.5",
+      "ra": 252.439674,
+      "dec": -43.627098,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.35,
+      "w2_median": 11.15,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 294,
+        "clean_exposures": 22,
+        "visits": 1,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J091339.28-493906.2",
+      "ra": 138.413616,
+      "dec": -49.651687,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.75,
+      "w2_median": 12.81,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 506,
+        "clean_exposures": 448,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J090128.61-483348.6",
+      "ra": 135.369351,
+      "dec": -48.563466,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.19,
+      "w2_median": 11.73,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 498,
+        "clean_exposures": 461,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J122957.44-622547.6",
+      "ra": 187.489335,
+      "dec": -62.430027,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.84,
+      "w2_median": 11.79,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 391,
+        "clean_exposures": 338,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J175929.60-235608.8",
+      "ra": 269.87354,
+      "dec": -23.935845,
+      "stratum": "ir_lower_amplitude_burst",
+      "catalog": "illuminating_youth",
+      "ir_label": "Burst",
+      "w2_range": 0.25,
+      "w2_median": 7.23,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 281,
+        "clean_exposures": 123,
+        "visits": 19,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J172122.23-380312.9",
+      "ra": 260.342715,
+      "dec": -38.053555,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.21,
+      "w2_median": 9.75,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 276,
+        "clean_exposures": 120,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J101435.82-564343.8",
+      "ra": 153.649039,
+      "dec": -56.728707,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.09,
+      "w2_median": 10.68,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 541,
+        "clean_exposures": 344,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J091024.01-493842.6",
+      "ra": 137.600198,
+      "dec": -49.645103,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.07,
+      "w2_median": 12.52,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 508,
+        "clean_exposures": 463,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J165039.12-442111.1",
+      "ra": 252.663147,
+      "dec": -44.353094,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.21,
+      "w2_median": 8.34,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 298,
+        "clean_exposures": 208,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J111713.72-611121.7",
+      "ra": 169.307132,
+      "dec": -61.189374,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.12,
+      "w2_median": 10.89,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 478,
+        "clean_exposures": 386,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J083830.96-410140.3",
+      "ra": 129.628952,
+      "dec": -41.027817,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.14,
+      "w2_median": 10.35,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 445,
+        "clean_exposures": 353,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J190416.60+070539.5",
+      "ra": 286.069292,
+      "dec": 7.09423,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.15,
+      "w2_median": 10.58,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 303,
+        "clean_exposures": 282,
+        "visits": 20,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J141437.49-614116.2",
+      "ra": 213.656297,
+      "dec": -61.687796,
+      "stratum": "ir_low_variability_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "NV",
+      "w2_range": 0.1,
+      "w2_median": 8.33,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 362,
+        "clean_exposures": 298,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J120422.06-625835.3",
+      "ra": 181.09196,
+      "dec": -62.976601,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Drop",
+      "w2_range": 1.75,
+      "w2_median": 11.16,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 454,
+        "clean_exposures": 357,
+        "visits": 22,
+        "events": [
+          {
+            "rule": "one_step",
+            "before_mjd": 56688.78825,
+            "after_mjd": 56866.38612,
+            "w1_gain_mag": 1.199,
+            "w2_gain_mag": 1.212,
+            "earlier_visits": 0,
+            "w1_above_earlier_peak_mag": null,
+            "w2_above_earlier_peak_mag": null,
+            "outside_earlier_envelope": false,
+            "w2_before_mag": 12.6195,
+            "w2_after_mag": 11.4075
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J084929.50-413136.8",
+      "ra": 132.372959,
+      "dec": -41.52689,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Drop",
+      "w2_range": 1.04,
+      "w2_median": 11.66,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 424,
+        "clean_exposures": 358,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J203258.17+411735.0",
+      "ra": 308.242399,
+      "dec": 41.292992,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Drop",
+      "w2_range": 0.82,
+      "w2_median": 12.17,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 457,
+        "clean_exposures": 154,
+        "visits": 19,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 332,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1768204200033778",
+            "nights": 1,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "729209400020133",
+            "nights": 20,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "730212300018931",
+            "nights": 49,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J090416.24-475956.5",
+      "ra": 136.067661,
+      "dec": -47.999078,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Periodic",
+      "w2_range": 0.99,
+      "w2_median": 10.35,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 473,
+        "clean_exposures": 410,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J173637.35-315819.5",
+      "ra": 264.155657,
+      "dec": -31.972102,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Periodic",
+      "w2_range": 1.22,
+      "w2_median": 7.28,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 291,
+        "clean_exposures": 103,
+        "visits": 18,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J160622.01-512959.0",
+      "ra": 241.591662,
+      "dec": -51.499674,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Periodic",
+      "w2_range": 0.92,
+      "w2_median": 7.83,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 295,
+        "clean_exposures": 165,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J181000.99-194740.5",
+      "ra": 272.504227,
+      "dec": -19.794595,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Periodic",
+      "w2_range": 0.96,
+      "w2_median": 7.88,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 265,
+        "clean_exposures": 140,
+        "visits": 19,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J181425.17-175758.6",
+      "ra": 273.604972,
+      "dec": -17.966438,
+      "stratum": "ir_dip_or_periodic_comparison",
+      "catalog": "illuminating_youth",
+      "ir_label": "Periodic",
+      "w2_range": 0.91,
+      "w2_median": 9.25,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 273,
+        "clean_exposures": 160,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J053227.82-020327.5",
+      "ra": 83.115919,
+      "dec": -2.0576394,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3217133918652553216",
+      "observation_ids": [
+        "859113216"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 279,
+        "clean_exposures": 262,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 936,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1452101300001268",
+            "nights": 43,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1452201300006052",
+            "nights": 52,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "408112300023848",
+            "nights": 308,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "408212300021846",
+            "nights": 335,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J041250.62+193657.7",
+      "ra": 63.2109542,
+      "dec": 19.616045,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "48841131139979904",
+      "observation_ids": [
+        "625108043",
+        "681510221"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 251,
+        "clean_exposures": 220,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 958,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1604101300000178",
+            "nights": 51,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "558109400001212",
+            "nights": 358,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "559112300001399",
+            "nights": 370,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J035716.28+224012.1",
+      "ra": 59.3178378,
+      "dec": 22.6700387,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "65358445786440448",
+      "observation_ids": [
+        "785407183",
+        "802207183",
+        "838107183",
+        "876607183"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 267,
+        "clean_exposures": 229,
+        "visits": 20,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1769,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1604111400006487",
+            "nights": 52,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1604211400009047",
+            "nights": 64,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "608103300004591",
+            "nights": 362,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "608203300006608",
+            "nights": 444,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J042430.74+214732.3",
+      "ra": 66.128115,
+      "dec": 21.792306,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "145373995747539072",
+      "observation_ids": [
+        "681512046"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 255,
+        "clean_exposures": 233,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1303,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1605107200005570",
+            "nights": 58,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1605207200007515",
+            "nights": 74,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "559115400000028",
+            "nights": 363,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "559215400000057",
+            "nights": 401,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J154347.52-041307.3",
+      "ra": 235.94804,
+      "dec": -4.2187114,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "4402352546535719936",
+      "observation_ids": [
+        "1095612164"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 297,
+        "clean_exposures": 259,
+        "visits": 22,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 864,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1423215300010452",
+            "nights": 10,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "429106400004657",
+            "nights": 274,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "429206400014621",
+            "nights": 314,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J051649.84+343256.2",
+      "ra": 79.2076824,
+      "dec": 34.5489486,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "182101321950696448",
+      "observation_ids": [
+        "729110150"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 300,
+        "clean_exposures": 240,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J005212.79+564121.2",
+      "ra": 13.053329,
+      "dec": 56.689242,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "423819714851612672",
+      "observation_ids": [
+        "774210165"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 323,
+        "clean_exposures": 289,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 386,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1809105400022219",
+            "nights": 57,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1809205400029767",
+            "nights": 61,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "1810108300022101",
+            "nights": 59,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1810208300029855",
+            "nights": 65,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J202912.78+395310.1",
+      "ra": 307.3032532,
+      "dec": 39.8861618,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "2067319526532014976",
+      "observation_ids": [
+        "1046105090"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 448,
+        "clean_exposures": 2,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J034607.40+330507.7",
+      "ra": 56.53086,
+      "dec": 33.08549,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "217872665747866624",
+      "observation_ids": [
+        "683709155",
+        "801409155",
+        "838909155",
+        "858409155",
+        "956409155",
+        "1050709155",
+        "1066309155",
+        "1094709155",
+        "1095709155"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 302,
+        "clean_exposures": 267,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1720,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "655106100000912",
+            "nights": 328,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "655206100001511",
+            "nights": 502,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J053506.07-002659.8",
+      "ra": 83.77533,
+      "dec": -0.4499694,
+      "stratum": "lamost_starred",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3220780517684734208",
+      "observation_ids": [
+        "847210191",
+        "861910191",
+        "876710191",
+        "942510191",
+        "1045110191",
+        "1045810191",
+        "1053710191",
+        "1065910191",
+        "1093810191",
+        "1094810191",
+        "1095810191"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 275,
+        "clean_exposures": 256,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 559,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1452105300004194",
+            "nights": 41,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1452205300010114",
+            "nights": 52,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "408216400009899",
+            "nights": 336,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J032838.67+305657.9",
+      "ra": 52.16114,
+      "dec": 30.94942,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "121009058593358848",
+      "observation_ids": [
+        "717708080",
+        "846608080",
+        "1059808080",
+        "1082508080"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 275,
+        "clean_exposures": 229,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1714,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "655104100001775",
+            "nights": 386,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "655204100002720",
+            "nights": 493,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J044049.50+255118.9",
+      "ra": 70.20629,
+      "dec": 25.85527,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "148381984682184192",
+      "observation_ids": [
+        "634712101",
+        "850709021",
+        "861209021",
+        "863809021",
+        "871509021",
+        "874109021",
+        "877309021",
+        "877409021",
+        "958109021",
+        "967809021",
+        "984809021",
+        "1046009002",
+        "1050909002",
+        "1054309002",
+        "1061609002",
+        "1065209002",
+        "1067209002",
+        "1090709002",
+        "1094209002"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 269,
+        "clean_exposures": 221,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 845,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1605213200002826",
+            "nights": 72,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "609206100001234",
+            "nights": 425,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J001340.27+770209.9",
+      "ra": 3.417811,
+      "dec": 77.0361,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "540216042984524800",
+      "observation_ids": [
+        "770310085"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 556,
+        "clean_exposures": 23,
+        "visits": 3,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J052538.89+020129.9",
+      "ra": 81.412047,
+      "dec": 2.024985,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3222308873206935040",
+      "observation_ids": [
+        "762507101"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 319,
+        "clean_exposures": 281,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1024,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1452110200007832",
+            "nights": 38,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1452210200022723",
+            "nights": 46,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "458103200005232",
+            "nights": 346,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "458203200008297",
+            "nights": 353,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J054050.36-012208.8",
+      "ra": 85.2098458,
+      "dec": -1.3691189,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3217428858349495168",
+      "observation_ids": [
+        "885314214"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 293,
+        "clean_exposures": 280,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 923,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1453104200015891",
+            "nights": 20,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1453204200003754",
+            "nights": 49,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "408111100011168",
+            "nights": 173,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "408211100004738",
+            "nights": 306,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J053756.30-014255.5",
+      "ra": 84.4846,
+      "dec": -1.715421,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3217319839196766592",
+      "observation_ids": [
+        "942502187",
+        "959502187",
+        "1045102187",
+        "1045802187",
+        "1053702187",
+        "1060902187",
+        "1064602187",
+        "1065902187",
+        "1093802187",
+        "1094802187",
+        "1095802187"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 299,
+        "clean_exposures": 0,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 700,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1452101100006304",
+            "nights": 41,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1452201100028369",
+            "nights": 50,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "1453104200006084",
+            "nights": 42,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1453204200008042",
+            "nights": 48,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "408211300000014",
+            "nights": 323,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J070632.38+053140.8",
+      "ra": 106.63495,
+      "dec": 5.5280174,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3152619558498755712",
+      "observation_ids": [
+        "775109198"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 283,
+        "clean_exposures": 256,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "failed"
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J052031.82+061611.5",
+      "ra": 80.1326,
+      "dec": 6.269885,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3240923360251087104",
+      "observation_ids": [
+        "896601121"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 305,
+        "clean_exposures": 253,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J052439.40-000614.1",
+      "ra": 81.164203,
+      "dec": -0.1039214,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3221383251924619520",
+      "observation_ids": [
+        "859111136"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 316,
+        "clean_exposures": 297,
+        "visits": 21,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 748,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1452206300015050",
+            "nights": 3,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "407113300002553",
+            "nights": 257,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "407213300004627",
+            "nights": 269,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J045602.02+302103.6",
+      "ra": 74.00845,
+      "dec": 30.35101,
+      "stratum": "lamost_unflagged",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "156902512603777408",
+      "observation_ids": [
+        "691606010",
+        "839306010",
+        "873406010",
+        "884406010",
+        "888506010",
+        "894906010"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 257,
+        "clean_exposures": 1,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J201708.30+390321.5",
+      "ra": 304.28462,
+      "dec": 39.055997,
+      "stratum": "lamost_lpv",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "2061366568740225280",
+      "observation_ids": [
+        "1045512141"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 441,
+        "clean_exposures": 0,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 139,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1728115400019619",
+            "nights": 42,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1728215400031101",
+            "nights": 49,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J201842.19+411023.7",
+      "ra": 304.6758039,
+      "dec": 41.1732624,
+      "stratum": "lamost_lpv",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "2068380387747901568",
+      "observation_ids": [
+        "682414246"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 370,
+        "clean_exposures": 0,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2227,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1767102400000645",
+            "nights": 44,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1767202400001027",
+            "nights": 51,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "729110300010383",
+            "nights": 666,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "729210300006708",
+            "nights": 779,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J083737.22+395803.6",
+      "ra": 129.40511,
+      "dec": 39.967687,
+      "stratum": "lamost_lpv",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "911548951072183296",
+      "observation_ids": [
+        "877112236"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 267,
+        "clean_exposures": 46,
+        "visits": 7,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2214,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "709108100008769",
+            "nights": 512,
+            "events": [
+              {
+                "window_days_per_side": 30,
+                "split_mjd": 58940,
+                "brightening_mag": 2.873,
+                "nights_before": 4,
+                "nights_after": 9
+              },
+              {
+                "window_days_per_side": 90,
+                "split_mjd": 58486,
+                "brightening_mag": 3.74,
+                "nights_before": 21,
+                "nights_after": 11
+              }
+            ]
+          },
+          {
+            "band": "zr",
+            "oid": "709208100003242",
+            "nights": 429,
+            "events": [
+              {
+                "window_days_per_side": 30,
+                "split_mjd": 58939,
+                "brightening_mag": 1.769,
+                "nights_before": 4,
+                "nights_after": 9
+              },
+              {
+                "window_days_per_side": 90,
+                "split_mjd": 58502,
+                "brightening_mag": 2.592,
+                "nights_before": 30,
+                "nights_after": 4
+              }
+            ]
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "J062447.13+230902.3",
+      "ra": 96.1964098,
+      "dec": 23.1506642,
+      "stratum": "lamost_lpv",
+      "catalog": "lamost",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": "3377309501278083200",
+      "observation_ids": [
+        "609614017"
+      ],
+      "reference": null,
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 244,
+        "clean_exposures": 0,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 442,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1609111400006764",
+            "nights": 48,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "613104400001369",
+            "nights": 314,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [],
+      "literature_matches": []
+    },
+    {
+      "name": "Gaia21bty",
+      "ra": 261.30913,
+      "dec": -37.13727,
+      "stratum": "published_outburst_control",
+      "catalog": "gaia_alerts",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": "https://arxiv.org/abs/2307.08802",
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 146,
+        "clean_exposures": 10,
+        "visits": 2,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.0,
+          "name": "Gaia21bty",
+          "tns": "AT2021jbb",
+          "class": "YSO",
+          "comment": "almost 3 mag outburst in candidate YSO",
+          "ra": 261.30913,
+          "dec": -37.13727,
+          "observed_tcb": "2021-04-09 11:20:55"
+        }
+      ],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.014,
+          "reference": "OYCAT",
+          "table": "2.4",
+          "pdf_page": 2,
+          "name": "Gaia21bty",
+          "ra": 261.309125,
+          "dec": -37.13726944444444,
+          "status": "published_eruptive"
+        }
+      ]
+    },
+    {
+      "name": "J192540.64+150746.0",
+      "ra": 291.419208,
+      "dec": 15.129584,
+      "stratum": "published_outburst_control",
+      "catalog": "gaia_alerts",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": "https://arxiv.org/abs/2112.04140",
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 321,
+        "clean_exposures": 249,
+        "visits": 20,
+        "events": [
+          {
+            "rule": "two_steps",
+            "before_mjd": 58589.19819,
+            "after_mjd": 58953.67109,
+            "w1_gain_mag": 1.361,
+            "w2_gain_mag": 1.395,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 1.446,
+            "w2_above_earlier_peak_mag": 1.596,
+            "outside_earlier_envelope": true,
+            "w2_before_mag": 10.505,
+            "w2_after_mag": 9.11
+          },
+          {
+            "rule": "two_steps",
+            "before_mjd": 58753.33751,
+            "after_mjd": 59120.01256,
+            "w1_gain_mag": 1.72,
+            "w2_gain_mag": 1.671,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 2.126,
+            "w2_above_earlier_peak_mag": 2.098,
+            "outside_earlier_envelope": true,
+            "w2_before_mag": 10.0775,
+            "w2_after_mag": 8.407
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 1779,
+        "series": [
+          {
+            "band": "zr",
+            "oid": "1586206100004648",
+            "nights": 26,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "540115100028497",
+            "nights": 177,
+            "events": [
+              {
+                "window_days_per_side": 90,
+                "split_mjd": 58987,
+                "brightening_mag": 2.87,
+                "nights_before": 5,
+                "nights_after": 44
+              }
+            ]
+          },
+          {
+            "band": "zr",
+            "oid": "540215100013926",
+            "nights": 673,
+            "events": [
+              {
+                "window_days_per_side": 14,
+                "split_mjd": 59001,
+                "brightening_mag": 1.135,
+                "nights_before": 3,
+                "nights_after": 3
+              },
+              {
+                "window_days_per_side": 30,
+                "split_mjd": 59015,
+                "brightening_mag": 2.092,
+                "nights_before": 7,
+                "nights_after": 11
+              },
+              {
+                "window_days_per_side": 90,
+                "split_mjd": 58995,
+                "brightening_mag": 3.194,
+                "nights_before": 15,
+                "nights_after": 32
+              }
+            ]
+          }
+        ]
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.223,
+          "name": "Gaia20eae",
+          "tns": "AT2020nrs",
+          "class": "unknown",
+          "comment": "candidate YSO brightens by 4.6 mag",
+          "ra": 291.41927,
+          "dec": 15.1296,
+          "observed_tcb": "2020-08-26 21:51:37"
+        }
+      ],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.157,
+          "reference": "OYCAT",
+          "table": "2.3",
+          "pdf_page": 2,
+          "name": "Gaia20eae",
+          "ra": 291.41925000000003,
+          "dec": 15.1296,
+          "status": "published_eruptive"
+        }
+      ]
+    },
+    {
+      "name": "Gaia19ajj",
+      "ra": 122.69077,
+      "dec": -36.07526,
+      "stratum": "published_outburst_control",
+      "catalog": "gaia_alerts",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": "https://arxiv.org/abs/1910.05790",
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 434,
+        "clean_exposures": 1,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "no_rows",
+        "raw_rows": 0,
+        "series": []
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.0,
+          "name": "Gaia19ajj",
+          "tns": "AT2019aih",
+          "class": "unknown",
+          "comment": "Gaia star (possible YSO) brightens by 5 mags over 3 years",
+          "ra": 122.69077,
+          "dec": -36.07526,
+          "observed_tcb": "2019-01-29 05:25:01"
+        }
+      ],
+      "literature_matches": []
+    },
+    {
+      "name": "Gaia18dvy",
+      "ra": 301.2751,
+      "dec": 36.48709,
+      "stratum": "published_outburst_control",
+      "catalog": "gaia_alerts",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": "https://arxiv.org/abs/2005.11537",
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 451,
+        "clean_exposures": 314,
+        "visits": 21,
+        "events": [
+          {
+            "rule": "two_steps",
+            "before_mjd": 58244.68909,
+            "after_mjd": 58611.10998,
+            "w1_gain_mag": 1.58,
+            "w2_gain_mag": 1.371,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 2.002,
+            "w2_above_earlier_peak_mag": 1.702,
+            "outside_earlier_envelope": true,
+            "w2_before_mag": 10.2675,
+            "w2_after_mag": 8.896
+          },
+          {
+            "rule": "two_steps",
+            "before_mjd": 58409.54524,
+            "after_mjd": 58774.99297,
+            "w1_gain_mag": 1.293,
+            "w2_gain_mag": 1.09,
+            "earlier_visits": 5,
+            "w1_above_earlier_peak_mag": 1.725,
+            "w2_above_earlier_peak_mag": 1.501,
+            "outside_earlier_envelope": true,
+            "w2_before_mag": 9.8565,
+            "w2_after_mag": 8.767
+          }
+        ]
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2178,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1727105100120486",
+            "nights": 33,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1727205100015111",
+            "nights": 43,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "1728108200071483",
+            "nights": 36,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1728208200017187",
+            "nights": 45,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "686113200099960",
+            "nights": 655,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "686213200132220",
+            "nights": 749,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.0,
+          "name": "Gaia18dvy",
+          "tns": "AT2018kfj",
+          "class": "unknown",
+          "comment": "long-term brightening over 16 months of ~2 mags in Gaia source in Galactic plane",
+          "ra": 301.2751,
+          "dec": 36.48709,
+          "observed_tcb": "2018-12-17 02:43:02"
+        }
+      ],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.098,
+          "reference": "OYCAT",
+          "table": "2.1",
+          "pdf_page": 1,
+          "name": "Gaia18dvy",
+          "ra": 301.27512499999995,
+          "dec": 36.48710833333333,
+          "status": "published_eruptive"
+        }
+      ]
+    },
+    {
+      "name": "Gaia17bpi",
+      "ra": 292.77329,
+      "dec": 18.46452,
+      "stratum": "published_outburst_control",
+      "catalog": "gaia_alerts",
+      "ir_label": null,
+      "w2_range": null,
+      "w2_median": null,
+      "gaia_id": null,
+      "observation_ids": [],
+      "reference": "https://arxiv.org/abs/1812.06640",
+      "neowise": {
+        "download_status": "ok",
+        "raw_rows": 294,
+        "clean_exposures": 0,
+        "visits": 0,
+        "events": []
+      },
+      "ztf": {
+        "download_status": "ok",
+        "raw_rows": 2128,
+        "series": [
+          {
+            "band": "zg",
+            "oid": "1586113200017143",
+            "nights": 33,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "1586213200034043",
+            "nights": 38,
+            "events": []
+          },
+          {
+            "band": "zg",
+            "oid": "591108200011221",
+            "nights": 619,
+            "events": []
+          },
+          {
+            "band": "zr",
+            "oid": "591208200021028",
+            "nights": 693,
+            "events": []
+          }
+        ]
+      },
+      "gaia_alerts": [
+        {
+          "separation_arcsec": 0.0,
+          "name": "Gaia17bpi",
+          "tns": "AT2017exc",
+          "class": "YSO",
+          "comment": "red Galactic plane gaia source brightens by ~2 mags",
+          "ra": 292.77329,
+          "dec": 18.46452,
+          "observed_tcb": "2017-06-21 16:43:45"
+        }
+      ],
+      "literature_matches": [
+        {
+          "separation_arcsec": 0.042,
+          "reference": "OYCAT",
+          "table": "2.1",
+          "pdf_page": 1,
+          "name": "Gaia17bpi",
+          "ra": 292.77329166666664,
+          "dec": 18.46450833333333,
+          "status": "published_eruptive"
+        }
+      ]
+    }
+  ],
+  "calibration": {
+    "seed": 102592,
+    "comparison_results": {
+      "ir_dip_or_periodic_comparison": {
+        "ir_sources": 8,
+        "ir_flags": 1,
+        "ir_envelope_flags": 0,
+        "ztf_sources_at_least_20_nights": 1,
+        "ztf_flags": 0
+      },
+      "ir_low_variability_comparison": {
+        "ir_sources": 8,
+        "ir_flags": 0,
+        "ir_envelope_flags": 0,
+        "ztf_sources_at_least_20_nights": 0,
+        "ztf_flags": 0
+      },
+      "lamost_lpv": {
+        "ir_sources": 1,
+        "ir_flags": 0,
+        "ir_envelope_flags": 0,
+        "ztf_sources_at_least_20_nights": 4,
+        "ztf_flags": 1
+      }
+    },
+    "infrared": {
+      "templates": 8,
+      "trials_per_template_per_cell": 40,
+      "recovery": {
+        "one_step": [
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 143,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 156,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 134,
+            "fraction": 0.4875,
+            "wilson95_mc_only": [
+              0.4332,
+              0.5421
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 218,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.6813,
+            "wilson95_mc_only": [
+              0.6283,
+              0.7299
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 162,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 149,
+            "fraction": 0.5062,
+            "wilson95_mc_only": [
+              0.4517,
+              0.5606
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 315,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9844,
+            "wilson95_mc_only": [
+              0.964,
+              0.9933
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 306,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9563,
+            "wilson95_mc_only": [
+              0.9279,
+              0.9738
+            ]
+          }
+        ],
+        "one_or_two_steps": [
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 143,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 156,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 134,
+            "fraction": 0.4875,
+            "wilson95_mc_only": [
+              0.4332,
+              0.5421
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 318,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9938,
+            "wilson95_mc_only": [
+              0.9775,
+              0.9983
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 298,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9313,
+            "wilson95_mc_only": [
+              0.8981,
+              0.9542
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 163,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 149,
+            "fraction": 0.5094,
+            "wilson95_mc_only": [
+              0.4548,
+              0.5637
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 320,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 1.0,
+            "wilson95_mc_only": [
+              0.9881,
+              1.0
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 320,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 1.0,
+            "wilson95_mc_only": [
+              0.9881,
+              1.0
+            ]
+          }
+        ],
+        "one_or_two_steps_with_prior_envelope": [
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 143,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 0.75,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 0,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.0,
+            "wilson95_mc_only": [
+              0.0,
+              0.0119
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 156,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 134,
+            "fraction": 0.4875,
+            "wilson95_mc_only": [
+              0.4332,
+              0.5421
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 318,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9938,
+            "wilson95_mc_only": [
+              0.9775,
+              0.9983
+            ]
+          },
+          {
+            "amplitude_mag": 1.25,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 298,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 0.9313,
+            "wilson95_mc_only": [
+              0.8981,
+              0.9542
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 14,
+            "hold_days": 90,
+            "injections": 320,
+            "recovered": 163,
+            "median_samples_during_event": 1,
+            "injections_with_no_event_samples": 149,
+            "fraction": 0.5094,
+            "wilson95_mc_only": [
+              0.4548,
+              0.5637
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 90,
+            "hold_days": 250,
+            "injections": 320,
+            "recovered": 320,
+            "median_samples_during_event": 2,
+            "injections_with_no_event_samples": 0,
+            "fraction": 1.0,
+            "wilson95_mc_only": [
+              0.9881,
+              1.0
+            ]
+          },
+          {
+            "amplitude_mag": 2.0,
+            "rise_days": 300,
+            "hold_days": 450,
+            "injections": 320,
+            "recovered": 320,
+            "median_samples_during_event": 4,
+            "injections_with_no_event_samples": 0,
+            "fraction": 1.0,
+            "wilson95_mc_only": [
+              0.9881,
+              1.0
+            ]
+          }
+        ]
+      },
+      "dip_recovery_stress_test": {
+        "trials": 320,
+        "raw_flags": 320,
+        "above_prior_envelope_flags": 0
+      }
+    },
+    "optical_r": {
+      "templates": 12,
+      "trials_per_template_per_cell": 16,
+      "recovery": [
+        {
+          "amplitude_mag": 1.25,
+          "rise_days": 7,
+          "hold_days": 14,
+          "injections": 192,
+          "recovered": 51,
+          "median_samples_during_event": 2,
+          "injections_with_no_event_samples": 72,
+          "fraction": 0.2656,
+          "wilson95_mc_only": [
+            0.2082,
+            0.3323
+          ]
+        },
+        {
+          "amplitude_mag": 1.25,
+          "rise_days": 30,
+          "hold_days": 90,
+          "injections": 192,
+          "recovered": 96,
+          "median_samples_during_event": 15,
+          "injections_with_no_event_samples": 8,
+          "fraction": 0.5,
+          "wilson95_mc_only": [
+            0.43,
+            0.57
+          ]
+        },
+        {
+          "amplitude_mag": 1.25,
+          "rise_days": 90,
+          "hold_days": 150,
+          "injections": 192,
+          "recovered": 48,
+          "median_samples_during_event": 35,
+          "injections_with_no_event_samples": 0,
+          "fraction": 0.25,
+          "wilson95_mc_only": [
+            0.1941,
+            0.3157
+          ]
+        },
+        {
+          "amplitude_mag": 2.0,
+          "rise_days": 7,
+          "hold_days": 14,
+          "injections": 192,
+          "recovered": 67,
+          "median_samples_during_event": 3,
+          "injections_with_no_event_samples": 59,
+          "fraction": 0.349,
+          "wilson95_mc_only": [
+            0.2851,
+            0.4187
+          ]
+        },
+        {
+          "amplitude_mag": 2.0,
+          "rise_days": 30,
+          "hold_days": 90,
+          "injections": 192,
+          "recovered": 103,
+          "median_samples_during_event": 16,
+          "injections_with_no_event_samples": 11,
+          "fraction": 0.5365,
+          "wilson95_mc_only": [
+            0.4659,
+            0.6056
+          ]
+        },
+        {
+          "amplitude_mag": 2.0,
+          "rise_days": 90,
+          "hold_days": 150,
+          "injections": 192,
+          "recovered": 74,
+          "median_samples_during_event": 32,
+          "injections_with_no_event_samples": 0,
+          "fraction": 0.3854,
+          "wilson95_mc_only": [
+            0.3195,
+            0.4559
+          ]
+        },
+        {
+          "amplitude_mag": 3.0,
+          "rise_days": 7,
+          "hold_days": 14,
+          "injections": 192,
+          "recovered": 52,
+          "median_samples_during_event": 2,
+          "injections_with_no_event_samples": 63,
+          "fraction": 0.2708,
+          "wilson95_mc_only": [
+            0.2129,
+            0.3377
+          ]
+        },
+        {
+          "amplitude_mag": 3.0,
+          "rise_days": 30,
+          "hold_days": 90,
+          "injections": 192,
+          "recovered": 104,
+          "median_samples_during_event": 15,
+          "injections_with_no_event_samples": 14,
+          "fraction": 0.5417,
+          "wilson95_mc_only": [
+            0.4711,
+            0.6106
+          ]
+        },
+        {
+          "amplitude_mag": 3.0,
+          "rise_days": 90,
+          "hold_days": 150,
+          "injections": 192,
+          "recovered": 101,
+          "median_samples_during_event": 34,
+          "injections_with_no_event_samples": 0,
+          "fraction": 0.526,
+          "wilson95_mc_only": [
+            0.4556,
+            0.5955
+          ]
+        }
+      ],
+      "template_series": [
+        {
+          "name": "J032838.67+305657.9",
+          "oid": "655204100002720",
+          "nights": 493,
+          "span_days": 2631.03,
+          "p90_minus_p10_mag": 0.238
+        },
+        {
+          "name": "J034607.40+330507.7",
+          "oid": "655206100001511",
+          "nights": 502,
+          "span_days": 2664.87,
+          "p90_minus_p10_mag": 0.149
+        },
+        {
+          "name": "J035716.28+224012.1",
+          "oid": "608203300006608",
+          "nights": 444,
+          "span_days": 2615.96,
+          "p90_minus_p10_mag": 0.063
+        },
+        {
+          "name": "J042430.74+214732.3",
+          "oid": "559215400000057",
+          "nights": 401,
+          "span_days": 2643.83,
+          "p90_minus_p10_mag": 0.175
+        },
+        {
+          "name": "J052439.40-000614.1",
+          "oid": "407213300004627",
+          "nights": 269,
+          "span_days": 2617.94,
+          "p90_minus_p10_mag": 0.077
+        },
+        {
+          "name": "J052538.89+020129.9",
+          "oid": "458203200008297",
+          "nights": 353,
+          "span_days": 2600.95,
+          "p90_minus_p10_mag": 0.144
+        },
+        {
+          "name": "J053227.82-020327.5",
+          "oid": "408212300021846",
+          "nights": 335,
+          "span_days": 2608.98,
+          "p90_minus_p10_mag": 0.185
+        },
+        {
+          "name": "J053506.07-002659.8",
+          "oid": "408216400009899",
+          "nights": 336,
+          "span_days": 2608.98,
+          "p90_minus_p10_mag": 0.175
+        },
+        {
+          "name": "J053756.30-014255.5",
+          "oid": "408211300000014",
+          "nights": 323,
+          "span_days": 2608.98,
+          "p90_minus_p10_mag": 0.156
+        },
+        {
+          "name": "J054050.36-012208.8",
+          "oid": "408211100004738",
+          "nights": 306,
+          "span_days": 2606.98,
+          "p90_minus_p10_mag": 0.1
+        },
+        {
+          "name": "J154347.52-041307.3",
+          "oid": "429206400014621",
+          "nights": 314,
+          "span_days": 2715.8,
+          "p90_minus_p10_mag": 0.098
+        },
+        {
+          "name": "J203008.12+400055.3",
+          "oid": "729205200016823",
+          "nights": 775,
+          "span_days": 2752.62,
+          "p90_minus_p10_mag": 0.068
+        }
+      ]
+    }
+  }
+}

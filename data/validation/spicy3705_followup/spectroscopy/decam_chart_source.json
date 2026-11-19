@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/05f091b5ffc8ffd2a00ed2520044f58e/?hdus=0,54",
+    "archive_filename": "/net/archive/pipeline/Q20160414/DEC16A/20160323/c4d_160324_015215_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-24 01:51:12.19054+00",
+    "md5sum": "05f091b5ffc8ffd2a00ed2520044f58e",
+    "proposal": "2016A-0327",
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/204b9eaa5852b2d90065d6ac6f13f40e/?hdus=0,5",
+    "archive_filename": "/net/archive/pipeline/Q20160414/DEC16A/20160323/c4d_160325_010745_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-25 01:06:38.159933+00",
+    "md5sum": "204b9eaa5852b2d90065d6ac6f13f40e",
+    "proposal": "2016A-0327",
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/3c34c323712c468211c83570ac5d2892/?hdus=0,49",
+    "archive_filename": "/net/archive/pipeline/Q20160413/DEC16A/20160323/c4d_160326_012542_ooi_z_vx.fits.fz",
+    "file_dateobs": "2016-03-26 01:24:40.262532+00",
+    "md5sum": "3c34c323712c468211c83570ac5d2892",
+    "proposal": "2016A-0327",
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/46e768feff5017dfd256a6d74749e9db/?hdus=0,10",
+    "archive_filename": "/net/archive/pipeline/Q20160415/DEC16A/20160323/c4d_160324_013144_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-24 01:30:40.628552+00",
+    "md5sum": "46e768feff5017dfd256a6d74749e9db",
+    "proposal": "2016A-0327",
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/786feb0a2ea40681c3094b7d0913ab32/?hdus=0,54",
+    "archive_filename": "/net/archive/pipeline/Q20160413/DEC16A/20160323/c4d_160325_012825_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-25 01:27:17.591033+00",
+    "md5sum": "786feb0a2ea40681c3094b7d0913ab32",
+    "proposal": "2016A-0327",
+    "edge_pixels": -14018.724650149155,
+    "status": "near_edge"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/cc6dca870ac91830b14973cc3d782338/?hdus=0,4",
+    "archive_filename": "/net/archive/pipeline/Q20160414/DEC16A/20160323/c4d_160326_010620_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-26 01:05:18.791128+00",
+    "md5sum": "cc6dca870ac91830b14973cc3d782338",
+    "proposal": "2016A-0327",
+    "edge_pixels": -2822.243147995022,
+    "status": "near_edge"
+  },
+  {
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/e187165b55d28a56fd40394c9c635d37/?hdus=0,49",
+    "archive_filename": "/net/archive/pipeline/Q20160413/DEC16A/20160323/c4d_160326_012542_ooi_z_v1.fits.fz",
+    "file_dateobs": "2016-03-26 01:24:40.262532+00",
+    "md5sum": "e187165b55d28a56fd40394c9c635d37",
+    "proposal": "2016A-0327",
+    "edge_pixels": -18251.086162055355,
+    "status": "near_edge"
+  }
+]

@@ -1,0 +1,2682 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:stc="http://www.ivoa.net/xml/STC/v1.30" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/STC/v1.30 http://www.ivoa.net/xml/STC/v1.30">
+  <RESOURCE type="meta" utype="adhoc:this">
+    <DESCRIPTION>Self description and list of supported parameters</DESCRIPTION>
+    <GROUP name="inputParams">
+      <PARAM name="BAND" datatype="double" arraysize="2" unit="m" value="" xtype="interval">
+        <DESCRIPTION>Specify energy bounds</DESCRIPTION>
+      </PARAM>
+      <PARAM name="CALIB" datatype="int" arraysize="*" value="">
+        <DESCRIPTION>Specify calibration level</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="1"/>
+          <OPTION value="2"/>
+          <OPTION value="3"/>
+          <OPTION value="4"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="CLOSEST" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>specify grouping columns</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="collection"/>
+          <OPTION value="facility"/>
+          <OPTION value="instrument"/>
+          <OPTION value="dptype"/>
+          <OPTION value="target"/>
+          <OPTION value="format"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="COLLECTION" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify collection name</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="akari_allskymaps"/>
+          <OPTION value="blast"/>
+          <OPTION value="bolocam_gps"/>
+          <OPTION value="bolocam_lh"/>
+          <OPTION value="bolocam_planck_sz"/>
+          <OPTION value="champ"/>
+          <OPTION value="euclid_DpdMerBksMosaic"/>
+          <OPTION value="euclid_DpdNirCalibratedFrame"/>
+          <OPTION value="euclid_DpdVisCalibratedQuadFrame"/>
+          <OPTION value="euclid_dr1_deep_DpdMerBksMosaic"/>
+          <OPTION value="euclid_dr1_DpdNirStackedFrame"/>
+          <OPTION value="euclid_dr1_DpdVisStackedFrame"/>
+          <OPTION value="euclid_dr1_wide_DpdMerBksMosaic"/>
+          <OPTION value="euclid_ero"/>
+          <OPTION value="euclid_q2"/>
+          <OPTION value="goals"/>
+          <OPTION value="gpips"/>
+          <OPTION value="heron"/>
+          <OPTION value="herschel_acmc"/>
+          <OPTION value="herschel_coldcores"/>
+          <OPTION value="herschel_cooltnos"/>
+          <OPTION value="herschel_dunes"/>
+          <OPTION value="herschel_dustpedia"/>
+          <OPTION value="herschel_goods"/>
+          <OPTION value="herschel_gotcplus"/>
+          <OPTION value="herschel_hatlas"/>
+          <OPTION value="herschel_helga"/>
+          <OPTION value="herschel_heritage"/>
+          <OPTION value="herschel_herm33es"/>
+          <OPTION value="herschel_hermes"/>
+          <OPTION value="herschel_hevics"/>
+          <OPTION value="herschel_hgbs"/>
+          <OPTION value="herschel_hhli"/>
+          <OPTION value="herschel_hhpdp"/>
+          <OPTION value="herschel_hops"/>
+          <OPTION value="herschel_localgroup"/>
+          <OPTION value="herschel_mess"/>
+          <OPTION value="herschel_pep"/>
+          <OPTION value="herschel_phpdp"/>
+          <OPTION value="herschel_sag4"/>
+          <OPTION value="herschel_shpdp"/>
+          <OPTION value="herschel_v838mon"/>
+          <OPTION value="herschel_vngs"/>
+          <OPTION value="herschel_z0mgs_dust"/>
+          <OPTION value="iras_eiga"/>
+          <OPTION value="iras_iga"/>
+          <OPTION value="iras_iris"/>
+          <OPTION value="iras_issa"/>
+          <OPTION value="iras_miga"/>
+          <OPTION value="irts"/>
+          <OPTION value="isogal"/>
+          <OPTION value="msx"/>
+          <OPTION value="musyc"/>
+          <OPTION value="neowiser"/>
+          <OPTION value="p60grb"/>
+          <OPTION value="sofia_fifils"/>
+          <OPTION value="sofia_fireplace"/>
+          <OPTION value="sofia_flitecam"/>
+          <OPTION value="sofia_forcast"/>
+          <OPTION value="sofia_fpi"/>
+          <OPTION value="sofia_hawc"/>
+          <OPTION value="spherex_dr1"/>
+          <OPTION value="spherex_dr1_cube"/>
+          <OPTION value="spherex_dr1_deep"/>
+          <OPTION value="spherex_qr3"/>
+          <OPTION value="spherex_qr3_deep"/>
+          <OPTION value="spitzer_abell1763"/>
+          <OPTION value="spitzer_clash"/>
+          <OPTION value="spitzer_cosmic_dawn"/>
+          <OPTION value="spitzer_cygx"/>
+          <OPTION value="spitzer_deepdrill"/>
+          <OPTION value="spitzer_dustings"/>
+          <OPTION value="spitzer_elflock"/>
+          <OPTION value="spitzer_feps"/>
+          <OPTION value="spitzer_fidel"/>
+          <OPTION value="spitzer_frontier"/>
+          <OPTION value="spitzer_glimpse"/>
+          <OPTION value="spitzer_goods"/>
+          <OPTION value="spitzer_iudf"/>
+          <OPTION value="spitzer_lvl"/>
+          <OPTION value="spitzer_m31irac"/>
+          <OPTION value="spitzer_mipsgal"/>
+          <OPTION value="spitzer_mips_lg"/>
+          <OPTION value="spitzer_s4g"/>
+          <OPTION value="spitzer_safires"/>
+          <OPTION value="spitzer_sage"/>
+          <OPTION value="spitzer_sagesmc"/>
+          <OPTION value="spitzer_scandels"/>
+          <OPTION value="spitzer_sdwfs"/>
+          <OPTION value="spitzer_seip"/>
+          <OPTION value="spitzer_sep"/>
+          <OPTION value="spitzer_servs"/>
+          <OPTION value="spitzer_sha"/>
+          <OPTION value="spitzer_shela"/>
+          <OPTION value="spitzer_simla"/>
+          <OPTION value="spitzer_simple"/>
+          <OPTION value="spitzer_sings"/>
+          <OPTION value="spitzer_smclast"/>
+          <OPTION value="spitzer_smuvs"/>
+          <OPTION value="spitzer_spies"/>
+          <OPTION value="spitzer_spuds"/>
+          <OPTION value="spitzer_srelics"/>
+          <OPTION value="spitzer_ssdf"/>
+          <OPTION value="spitzer_swire"/>
+          <OPTION value="spitzer_taurus"/>
+          <OPTION value="thrumms"/>
+          <OPTION value="twomass_allsky"/>
+          <OPTION value="twomass_calibration"/>
+          <OPTION value="twomass_extsrc"/>
+          <OPTION value="twomass_full"/>
+          <OPTION value="twomass_lga"/>
+          <OPTION value="twomass_lh"/>
+          <OPTION value="twomass_sixdeg"/>
+          <OPTION value="twomass_sixxcat"/>
+          <OPTION value="twomass_sixxfull"/>
+          <OPTION value="wise_2bandcryo"/>
+          <OPTION value="wise_3bandcryo"/>
+          <OPTION value="wise_allsky"/>
+          <OPTION value="wise_allwise"/>
+          <OPTION value="wise_fdepa"/>
+          <OPTION value="wise_prelim"/>
+          <OPTION value="wise_prelim_2bandcryo"/>
+          <OPTION value="wise_unwise"/>
+          <OPTION value="wise_z0mgs"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="DPTYPE" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify value of dataproduct_type field</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="cube"/>
+          <OPTION value="image"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="EXPTIME" datatype="double" arraysize="2" unit="sec" value="" xtype="interval">
+        <DESCRIPTION>Specify exposure duration</DESCRIPTION>
+      </PARAM>
+      <PARAM name="FACILITY" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify telescope name</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="1.83 m Perkins"/>
+          <OPTION value="2.54m Isaac Newton Telescope (INT) at Observatorio del Roque de los Muchachos"/>
+          <OPTION value="2.5m Sloan Digital Sky Survey (SDSS) Telescope at Apache Point Observatory"/>
+          <OPTION value="2m Liverpool Telescope Observatorio del Roque de los Muchachos"/>
+          <OPTION value="4m Nicholas U. Mayall Telescope at Kitt Peak National Observatory"/>
+          <OPTION value="4m Victor M. Blanco Telescope Cerro Tololo Inter-American Observatory"/>
+          <OPTION value="AKARI"/>
+          <OPTION value="ATNF/CSIRO 22m Mopra Radio Telescope"/>
+          <OPTION value="Balloon-borne Large Aperture Submillimeter Telescope"/>
+          <OPTION value="Blanco"/>
+          <OPTION value="California Institute of Technology 5.1m (200inch) Hale Telescope at Palomar Observatory"/>
+          <OPTION value="Caltech Submillimeter Observatory"/>
+          <OPTION value="CFHT"/>
+          <OPTION value="DESI Legacy Imaging Surveys"/>
+          <OPTION value="DSS1"/>
+          <OPTION value="DSS2"/>
+          <OPTION value="ESO 3.6m New Technology Telescope La Silla Observatory"/>
+          <OPTION value="ESO 3.6m New Techology Telescope at La Silla Observatory"/>
+          <OPTION value="ESO/MPG 2.2m Telescope at La Silla Observatory"/>
+          <OPTION value="Euclid"/>
+          <OPTION value="Galaxy Evolution Explorer"/>
+          <OPTION value="Herschel Space Observatory"/>
+          <OPTION value="Hubble Space Telescope"/>
+          <OPTION value="InfraRed Astronomical Satellite"/>
+          <OPTION value="Infrared Space Observatory"/>
+          <OPTION value="Infrared Telescope in Space"/>
+          <OPTION value="Jeanne Rich Telescope"/>
+          <OPTION value="Palomar 60 inch Telescope"/>
+          <OPTION value="Pan-STARRS"/>
+          <OPTION value="Planck"/>
+          <OPTION value="see docs"/>
+          <OPTION value="Sloan Digital Sky Survey"/>
+          <OPTION value="SOFIA"/>
+          <OPTION value="SPHEREx"/>
+          <OPTION value="SPIRIT III"/>
+          <OPTION value="Spitzer"/>
+          <OPTION value="Spitzer Space Telescope"/>
+          <OPTION value="Stratospheric Observatory For Infrared Astronomy"/>
+          <OPTION value="Subaru Telescope"/>
+          <OPTION value="The 2 Micron All Sky Survey"/>
+          <OPTION value="The 2 Micron All Sky Survey 1.3m Telescope at Cerro Tololo Inter-American Observatory"/>
+          <OPTION value="The 2 Micron All Sky Survey 1.3m Telescope at Fred Lawrence Whipple Observatory"/>
+          <OPTION value="Wide-field Infrared Survey Explorer"/>
+          <OPTION value="WISE"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="FORMAT" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify content type</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="application/fits"/>
+          <OPTION value="application/x-gzip"/>
+          <OPTION value="cube/fits"/>
+          <OPTION value="image/fits"/>
+          <OPTION value="image/png"/>
+          <OPTION value="plain/text"/>
+          <OPTION value="text/plain"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="FOV" datatype="double" arraysize="2" unit="deg" value="" xtype="interval">
+        <DESCRIPTION>Specify field of view</DESCRIPTION>
+      </PARAM>
+      <PARAM name="ID" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify observation ID</DESCRIPTION>
+      </PARAM>
+      <PARAM name="INSTRUMENT" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify instrument name</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="2MASS Survey Camera"/>
+          <OPTION value="ACS"/>
+          <OPTION value="BLAST"/>
+          <OPTION value="Bolocam"/>
+          <OPTION value="BOLOCAM"/>
+          <OPTION value="column density"/>
+          <OPTION value="DECam"/>
+          <OPTION value="DSS"/>
+          <OPTION value="dust temp"/>
+          <OPTION value="EFOSC2"/>
+          <OPTION value="FIFI-LS"/>
+          <OPTION value="FILM"/>
+          <OPTION value="FIRP"/>
+          <OPTION value="FIS"/>
+          <OPTION value="FLI09000"/>
+          <OPTION value="FLITECAM"/>
+          <OPTION value="FORCAST"/>
+          <OPTION value="FPI_PLUS"/>
+          <OPTION value="GALEX"/>
+          <OPTION value="GRBCam"/>
+          <OPTION value="HAWC_PLUS"/>
+          <OPTION value="HFI"/>
+          <OPTION value="HIFI"/>
+          <OPTION value="Hyper Suprime-Cam"/>
+          <OPTION value="IRAC"/>
+          <OPTION value="IRAS"/>
+          <OPTION value="IRS"/>
+          <OPTION value="ISOCAM"/>
+          <OPTION value="ISPI"/>
+          <OPTION value="LFC"/>
+          <OPTION value="LFI"/>
+          <OPTION value="MegaCam"/>
+          <OPTION value="Mimir"/>
+          <OPTION value="MIPS"/>
+          <OPTION value="MIRS"/>
+          <OPTION value="MOPS"/>
+          <OPTION value="Mosaic-1"/>
+          <OPTION value="Mosaic-II"/>
+          <OPTION value="NISP"/>
+          <OPTION value="none"/>
+          <OPTION value="Optical-Infrared IO:O Camera"/>
+          <OPTION value="PACS"/>
+          <OPTION value="Pan-STARRS"/>
+          <OPTION value="SDSS"/>
+          <OPTION value="see docs"/>
+          <OPTION value="SHARC-II"/>
+          <OPTION value="SofI"/>
+          <OPTION value="SPHEREx"/>
+          <OPTION value="SPIRE"/>
+          <OPTION value="SPIRIT III"/>
+          <OPTION value="STL11000m"/>
+          <OPTION value="Suprime-Cam"/>
+          <OPTION value="VIS"/>
+          <OPTION value="WFC"/>
+          <OPTION value="WFI"/>
+          <OPTION value="WIRC"/>
+          <OPTION value="WISE"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="POL" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify polarization states</DESCRIPTION>
+      </PARAM>
+      <PARAM name="POS" datatype="char" arraysize="*" value="" xtype="polygon">
+        <DESCRIPTION>Specify polygon of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM name="POS" datatype="char" arraysize="*" value="" xtype="range">
+        <DESCRIPTION>Specify range of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM name="POS" datatype="char" arraysize="*" value="" xtype="circle">
+        <DESCRIPTION>Specify circle of interest</DESCRIPTION>
+      </PARAM>
+      <PARAM name="RESPONSEFORMAT" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>specify format of response</DESCRIPTION>
+        <VALUES type="actual">
+          <OPTION value="csv"/>
+          <OPTION value="db"/>
+          <OPTION value="fits"/>
+          <OPTION value="hdf5"/>
+          <OPTION value="html"/>
+          <OPTION value="ipac_table"/>
+          <OPTION value="json"/>
+          <OPTION value="json5"/>
+          <OPTION value="oracle"/>
+          <OPTION value="postgres"/>
+          <OPTION value="sqlite"/>
+          <OPTION value="text"/>
+          <OPTION value="tsv"/>
+          <OPTION value="votable"/>
+          <OPTION value="xml"/>
+        </VALUES>
+      </PARAM>
+      <PARAM name="SPATRES" datatype="double" arraysize="2" unit="arcsec" value="" xtype="interval">
+        <DESCRIPTION>Specify position resolution</DESCRIPTION>
+      </PARAM>
+      <PARAM name="SPECRP" datatype="double" arraysize="2" value="" xtype="interval">
+        <DESCRIPTION>Specify energy resolving power</DESCRIPTION>
+      </PARAM>
+      <PARAM name="TARGET" datatype="char" arraysize="*" value="">
+        <DESCRIPTION>Specify target name</DESCRIPTION>
+      </PARAM>
+      <PARAM name="TIME" datatype="double" arraysize="2" unit="d" value="" xtype="interval">
+        <DESCRIPTION>Specify time bounds</DESCRIPTION>
+      </PARAM>
+      <PARAM name="TIMERES" datatype="double" arraysize="2" unit="sec" value="" xtype="interval">
+        <DESCRIPTION>Specify time resolution</DESCRIPTION>
+      </PARAM>
+    </GROUP>
+    <PARAM name="standardID" datatype="char" arraysize="*" value="ivo://ivoa.net/std/SIA#query-2.0"/>
+    <PARAM name="accessURL" datatype="char" arraysize="*" value="https://irsa.ipac.caltech.edu/SIA"/>
+    <PARAM name="resourceIdentifier" datatype="char" arraysize="*" value="ivo://irsa.ipac/SIA"/>
+  </RESOURCE>
+  <RESOURCE type="results">
+    <INFO name="QUERY_STATUS" value="OK"/>
+    <TABLE>
+      <FIELD name="s_ra" datatype="double" ID="col_0" ucd="pos.eq.ra" unit="deg" utype="obscore:char.spatialaxis.coverage.location.coord.position2d.value2.c1">
+        <DESCRIPTION>Central Spatial Position in ICRS Right ascension</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_dec" datatype="double" ID="col_1" ucd="pos.eq.dec" unit="deg" utype="obscore:char.spatialaxis.coverage.location.coord.position2d.value2.c2">
+        <DESCRIPTION>Central Spatial Position in ICRS Declination</DESCRIPTION>
+      </FIELD>
+      <FIELD name="facility_name" datatype="char" arraysize="*" ID="col_2" ucd="meta.id;instr.tel" utype="obscore:provenance.obsconfig.facility.name">
+        <DESCRIPTION>Name of telescope used to acquire observation</DESCRIPTION>
+      </FIELD>
+      <FIELD name="instrument_name" datatype="char" arraysize="*" ID="col_3" ucd="meta.id;instr" utype="obscore:provenance.obsconfig.instrument.name">
+        <DESCRIPTION>Name of instrument used to acquire observation</DESCRIPTION>
+      </FIELD>
+      <FIELD name="dataproduct_subtype" datatype="char" arraysize="*" ID="col_4" ucd="meta.code" utype="caom2:artifact.producttype">
+        <DESCRIPTION>Product type (e.g. science, calibration, auxiliary, preview, info)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="calib_level" datatype="short" ID="col_5" ucd="meta.code;obs.calib" utype="obscore:obsdataset.caliblevel">
+        <DESCRIPTION>Calibration level of the observation: in {0, 1, 2, 3, 4}</DESCRIPTION>
+      </FIELD>
+      <FIELD name="dataproduct_type" datatype="char" arraysize="*" ID="col_6" ucd="meta.id" utype="obscore:obsdataset.dataproducttype">
+        <DESCRIPTION>Data product (file content) primary type</DESCRIPTION>
+      </FIELD>
+      <FIELD name="energy_bandpassname" datatype="char" arraysize="*" ID="col_7" utype="caom2:Energy.bandpassName">
+        <DESCRIPTION>Collection-specific name for energy band (e.g. filter name)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="energy_emband" datatype="char" arraysize="*" ID="col_8" utype="caom2:Energy.emBand">
+        <DESCRIPTION>Generic name for energy band (Radio,Millimeter,Infrared,Optical,...)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="obs_id" datatype="char" arraysize="*" ID="col_9" ucd="meta.id" utype="obscore:dataid.observationid">
+        <DESCRIPTION>Internal ID given by the ObsTAP service</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_resolution" datatype="double" ID="col_10" irsa_format="12.6f" precision="F6" ucd="pos.angResolution" unit="arcsec" utype="obscore:char.spatialaxis.resolution.refval.value">
+        <DESCRIPTION>Spatial resolution (FWHM)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="em_min" datatype="double" ID="col_11" irsa_format="10.5e" precision="E5" ucd="em.wl;stat.min" unit="m" utype="obscore:char.spectralaxis.coverage.bounds.limits.lolimit">
+        <DESCRIPTION>Lower bound on energy axis (barycentric wavelength)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="em_max" datatype="double" ID="col_12" irsa_format="10.5e" precision="E5" ucd="em.wl;stat.max" unit="m" utype="obscore:char.spectralaxis.coverage.bounds.limits.hilimit">
+        <DESCRIPTION>Upper bound on energy axis (barycentric wavelength)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="em_res_power" datatype="double" ID="col_13" irsa_format="12.6f" precision="F6" ucd="spect.resolution" utype="obscore:char.spectralaxis.resolution.resolpower.refval">
+        <DESCRIPTION>Spectral resolving power (R)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="proposal_title" datatype="char" arraysize="*" ID="col_14" utype="caom2:Proposal.title">
+        <DESCRIPTION>Proposal title</DESCRIPTION>
+      </FIELD>
+      <FIELD name="access_url" datatype="char" arraysize="*" ID="col_15" ucd="meta.ref.url" utype="obscore:access.reference">
+        <DESCRIPTION>URI for the physical artifact</DESCRIPTION>
+      </FIELD>
+      <FIELD name="access_format" datatype="char" arraysize="*" ID="col_16" ucd="meta.code.mime" utype="obscore:access.format">
+        <DESCRIPTION>Content-Type of the representation at uri</DESCRIPTION>
+      </FIELD>
+      <FIELD name="access_estsize" datatype="long" ID="col_17" ucd="phys.size;meta.file" unit="kbyte" utype="obscore:access.size">
+        <DESCRIPTION>Estimated size of the download at uri</DESCRIPTION>
+      </FIELD>
+      <FIELD name="t_exptime" datatype="double" ID="col_18" irsa_format="12.6f" precision="F6" ucd="time.duration;obs.exposure" unit="s" utype="obscore:char.timeaxis.coverage.support.extent">
+        <DESCRIPTION>Exposure time per pixel</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_region" datatype="char" arraysize="*" ID="col_19" ucd="pos.outline;obs.field" unit="deg" utype="obscore:char.spatialaxis.coverage.support.area">
+        <DESCRIPTION>AstroCoordArea Region covered in STC</DESCRIPTION>
+      </FIELD>
+      <FIELD name="obs_collection" datatype="char" arraysize="*" ID="col_20" ucd="meta.id" utype="obscore:dataid.collection">
+        <DESCRIPTION>Data collection this observation belongs to</DESCRIPTION>
+      </FIELD>
+      <FIELD name="obs_intent" datatype="char" arraysize="*" ID="col_21" utype="caom2:ObservationIntentType">
+        <DESCRIPTION>Intended purpose of data (one of: science, calibration)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="algorithm_name" datatype="char" arraysize="*" ID="col_22" utype="caom2:Algorithm">
+        <DESCRIPTION>Algorithm that defines the observation</DESCRIPTION>
+      </FIELD>
+      <FIELD name="facility_keywords" datatype="char" arraysize="*" ID="col_23" utype="caom2:Telescope.keywords">
+        <DESCRIPTION>Telescope keywords formatted as a JSON string</DESCRIPTION>
+      </FIELD>
+      <FIELD name="instrument_keywords" datatype="char" arraysize="*" ID="col_24" utype="caom2:Instrument.keywords">
+        <DESCRIPTION>Instrument keywords formatted as a JSON string</DESCRIPTION>
+      </FIELD>
+      <FIELD name="environment_photometric" datatype="boolean" ID="col_25" utype="caom2:Environment.photometric">
+        <DESCRIPTION>Conditions were photometric (0=false, 1=true)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="proposal_id" datatype="char" arraysize="*" ID="col_26" ucd="meta.id;obs.proposal" utype="obscore:provenance.proposal.identifier">
+        <DESCRIPTION>Collection-specific unique proposal identifier</DESCRIPTION>
+      </FIELD>
+      <FIELD name="proposal_pi" datatype="char" arraysize="*" ID="col_27" utype="caom2:Proposal.pi">
+        <DESCRIPTION>Proposal principal investigator</DESCRIPTION>
+      </FIELD>
+      <FIELD name="proposal_project" datatype="char" arraysize="*" ID="col_28" utype="caom2:Proposal.project">
+        <DESCRIPTION>Project that created/acquired the observation</DESCRIPTION>
+      </FIELD>
+      <FIELD name="target_name" datatype="char" arraysize="*" ID="col_29" ucd="meta.id;src" utype="obscore:target.name">
+        <DESCRIPTION>Name of intended target</DESCRIPTION>
+      </FIELD>
+      <FIELD name="target_type" datatype="char" arraysize="*" ID="col_30" utype="caom2:Target.type">
+        <DESCRIPTION>Classification of intended target (&apos;object&apos; or &apos;field&apos;)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="target_standard" datatype="boolean" ID="col_31" utype="caom2:Target.standard">
+        <DESCRIPTION>Intended target is a standard (0=false, 1=true)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="target_moving" datatype="boolean" ID="col_32" utype="caom2:Target.moving">
+        <DESCRIPTION>Intended target is moving (0=false, 1=true)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="target_keywords" datatype="char" arraysize="*" ID="col_33" utype="caom2:Target.keywords">
+        <DESCRIPTION>Target keywords formatted as a JSON string</DESCRIPTION>
+      </FIELD>
+      <FIELD name="obs_release_date" datatype="char" arraysize="*" ID="col_34" ucd="time.release" utype="obscore:Curation.releaseDate" xtype="timestamp">
+        <DESCRIPTION>Timestamp of date the data becomes publicly available</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_xel1" datatype="long" ID="col_35" ucd="meta.number" utype="obscore:char.spatialaxis.numbins1">
+        <DESCRIPTION>Dimensions (number of pixels) along first spatial axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_xel2" datatype="long" ID="col_36" ucd="meta.number" utype="obscore:char.spatialaxis.numbins2">
+        <DESCRIPTION>Dimensions (number of pixels) along second spatial axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_pixel_scale" datatype="double" ID="col_37" irsa_format="7.3f" precision="F3" unit="arcsec" utype="phys.angSize;instr.pixel">
+        <DESCRIPTION>Sample (pixel) size on spatial axes</DESCRIPTION>
+      </FIELD>
+      <FIELD name="position_timedependent" datatype="boolean" ID="col_38" utype="caom2:Position.timeDependent">
+        <DESCRIPTION>Position is time-dependent (0=false, 1=true)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="t_min" datatype="double" ID="col_39" irsa_format="12.6f" precision="F6" ucd="time.start;obs.exposure" unit="d" utype="obscore:char.timeaxis.coverage.bounds.limits.starttime">
+        <DESCRIPTION>Lower bound on time axis (Modified Julian Day)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="t_max" datatype="double" ID="col_40" irsa_format="12.6f" precision="F6" ucd="time.end;obs.exposure" unit="d" utype="obscore:char.timeaxis.coverage.bounds.limits.stoptime">
+        <DESCRIPTION>Upper bound on time axis (Modified Julian Day)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="t_resolution" datatype="double" ID="col_41" irsa_format="12.6f" precision="F6" ucd="time.resolution" unit="s" utype="obscore:char.timeaxis.resolution.refval.value">
+        <DESCRIPTION>Resolution on the time axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="t_xel" datatype="long" ID="col_42" ucd="meta.number" utype="obscore:char.timeaxis.numbins">
+        <DESCRIPTION>Dimensions (number of pixels) along the time axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="obs_publisher_did" datatype="char" arraysize="*" ID="col_43" ucd="meta.ref.uri;meta.curation" utype="obscore:curation.publisherdid">
+        <DESCRIPTION>IVOA Dataset ID given by the publisher</DESCRIPTION>
+      </FIELD>
+      <FIELD name="s_fov" datatype="double" ID="col_44" irsa_format="6.3e" precision="E3" ucd="phys.angSize;instr.fov" unit="deg" utype="obscore:char.spatialaxis.coverage.bounds.extent.diameter">
+        <DESCRIPTION>Estimated size of the covered region as the diameter of a containing circle</DESCRIPTION>
+      </FIELD>
+      <FIELD name="em_xel" datatype="long" ID="col_45" ucd="meta.number" utype="obscore:char.spectralaxis.numbins">
+        <DESCRIPTION>Dimensions (number of pixels) along the energy axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="pol_states" datatype="char" arraysize="*" ID="col_46" ucd="meta.code;phys.polarization" utype="obscore:char.polarizationaxis.statelist">
+        <DESCRIPTION>List of polarization states present in the data file</DESCRIPTION>
+      </FIELD>
+      <FIELD name="pol_xel" datatype="long" ID="col_47" ucd="meta.number" utype="obscore:char.polarizationaxis.numbins">
+        <DESCRIPTION>Dimensions (number of pixels) along the polarization axis</DESCRIPTION>
+      </FIELD>
+      <FIELD name="cloud_access" datatype="char" arraysize="*" ID="col_48">
+        <DESCRIPTION>URI for the enclouded artifact</DESCRIPTION>
+      </FIELD>
+      <FIELD name="o_ucd" datatype="char" arraysize="*" ID="col_49" ucd="meta.ucd" utype="obscore:char.observableaxis.ucd">
+        <DESCRIPTION>UCD describing the observable axis (pixel values)</DESCRIPTION>
+      </FIELD>
+      <FIELD name="upload_row_id" datatype="long" ID="col_50"/>
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>139.5706635197819</TD>
+            <TD>-49.322518235395535</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0146_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_3D6_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60184</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.72700534787407 -46.88971137813958 143.1301013824728 -48.72455530815665 140.51015963475942 -51.791562107729206 135.90191565511154 -49.82984886471985 138.72700534787407 -46.88971137813958</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135152_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.375534</TD>
+            <TD>61175.376866</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0146_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_3D6_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.42311916409022</TD>
+            <TD>-48.897652032813774</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0136_3</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_3D5_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58755</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.94591634054268 -46.47026451725622 142.08750119848543 -48.51700136110284 138.93763048665758 -51.3551411885507 134.66541434225354 -49.1748373378794 137.94591634054268 -46.47026451725622</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135169_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.310123</TD>
+            <TD>61175.311455</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0136_3/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_3D5_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.24547198212369</TD>
+            <TD>-49.05620665854002</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0136_4</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_4D5_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58701</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.7752292642116 -46.62805608656563 141.92281771214013 -48.68078163256442 138.7525687348265 -51.514374462001996 134.47497238978042 -49.32727710725938 137.7752292642116 -46.62805608656563</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135170_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.311615</TD>
+            <TD>61175.312948</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0136_4/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_4D5_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.87155783120764</TD>
+            <TD>-48.982895235769931</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0146_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_1D6_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60440</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 139.02068332040133 -46.55206897657694 143.40377755772477 -48.37737805300985 140.81793489139963 -51.44982245523639 136.230742049061 -49.49924543542976 139.02068332040133 -46.55206897657694</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135150_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.372549</TD>
+            <TD>61175.373881</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0146_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_1D6_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.72167650120039</TD>
+            <TD>-49.152806078903282</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0146_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_2D6_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60414</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.87438829929502 -46.72106377981241 143.2675376351381 -48.55102898278741 140.6646171461233 -51.620733292489945 136.0668624380168 -49.664761630390196 138.87438829929502 -46.72106377981241</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135151_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.374041</TD>
+            <TD>61175.375374</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0146_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_2D6_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.59952192797448</TD>
+            <TD>-48.738809790049409</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0136_2</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_2D5_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58741</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.1156628394506 -46.31215846611843 142.2508974025236 -48.35288424912536 139.12139828865017 -51.195485147802465 134.8546573521905 -49.022048719897235 138.1156628394506 -46.31215846611843</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135168_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.308631</TD>
+            <TD>61175.309963</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0136_2/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_2D5_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.41858934296278</TD>
+            <TD>-49.492057609778072</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0146_4</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_4D6_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60100</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.5786686026465 -47.0580857065811 142.99183409043482 -48.89787727551504 140.35444500890162 -51.9621857298244 135.73563771592072 -49.99477691718707 138.5786686026465 -47.0580857065811</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135153_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.377026</TD>
+            <TD>61175.378358</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0146_4/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/6/level2_2026W20_2A_0146_4D6_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.7747071058767</TD>
+            <TD>-48.579711505109699</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W20_2A_0136_1</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_1D5_spx_l2b-v27-2026-267.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58983</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.2841653171592 -46.15376442735395 142.41317740129924 -48.18853559959821 139.30367746516225 -51.03556332858228 135.0425361211426 -48.86898639716707 138.2841653171592 -46.15376442735395</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135167_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61175.307138</TD>
+            <TD>61175.308471</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W20_2A_0136_1/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W20_2A/l2b-v27-2026-267/5/level2_2026W20_2A_0136_1D5_spx_l2b-v27-2026-267.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.88873664608681</TD>
+            <TD>-49.371856727925845</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0511_2</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_2D5_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58608</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.4324168591023 -46.94225946293591 141.5924906130157 -49.00714399508601 138.3806436638684 -51.831654730554256 134.09232411716056 -49.63054619808062 137.4324168591023 -46.94225946293591</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135172_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61181.349350</TD>
+            <TD>61181.350682</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0511_2/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_2D5_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>136.01421426413199</TD>
+            <TD>-47.383806485862983</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0291_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_2D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>64060</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 135.0496365292599 -44.977580232298564 139.39914446570455 -46.68844043829132 137.08188625981185 -49.823852108864365 132.51810761664973 -47.999088928294306 135.0496365292599 -44.977580232298564</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135134_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61179.923145</TD>
+            <TD>61179.924477</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0291_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_2D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.70777798212106</TD>
+            <TD>-49.529597291087683</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0511_3</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_3D5_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58640</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.2586946191561 -47.09930261733588 141.42474183529217 -49.17037981694073 138.19185568293824 -51.99013568234256 133.89842487245957 -49.78215046182142 137.2586946191561 -47.09930261733588</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135173_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61181.350842</TD>
+            <TD>61181.352175</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0511_3/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_3D5_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.11322100560591</TD>
+            <TD>-49.83028129518484</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0365_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_2D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>62897</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.2807743827798 -47.39457021894197 142.7144746853111 -49.24372761912001 140.0417259419045 -52.302290234488765 135.40165051413666 -50.323775287405034 138.2807743827798 -47.39457021894197</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135155_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61180.397505</TD>
+            <TD>61180.398837</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0365_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_2D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.06836960859343</TD>
+            <TD>-49.213828781065757</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0511_1</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_1D5_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>61408</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.6049734713304 -46.78500334828904 141.75892326930455 -48.84375054764449 138.56810822266658 -51.672780319888076 134.28494598741221 -49.478814473852744 137.6049734713304 -46.78500334828904</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135171_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61181.347858</TD>
+            <TD>61181.349190</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0511_1/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_1D5_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>136.1482771699992</TD>
+            <TD>-47.209770588861147</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0291_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_1D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>67715</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 135.18155590365453 -44.8045450603558 139.52076551422925 -46.51131040455639 137.21767200177734 -49.64881649819754 132.665099503879 -47.82887658947306 135.18155590365453 -44.8045450603558</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135133_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61179.921653</TD>
+            <TD>61179.922985</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0291_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_1D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.80223067380263</TD>
+            <TD>-50.168165139186989</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0365_4</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_4D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60040</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.9777598701614 -47.73042506047686 142.43193386193755 -49.58954803614541 139.72294955583425 -52.642569735992744 135.06157233949222 -50.65212461476738 137.9777598701614 -47.73042506047686</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135157_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61180.400489</TD>
+            <TD>61180.401821</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0365_4/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_4D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.26699747930911</TD>
+            <TD>-49.660982518595539</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0365_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_1D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>66503</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.4305984539137 -47.22621087025558 142.85416822441448 -49.07056765788375 140.1993347682122 -52.13215153590728 135.56984395544345 -50.15912481166322 138.4305984539137 -47.22621087025558</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135154_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61180.396012</TD>
+            <TD>61180.397345</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0365_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_1D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>135.87910470058949</TD>
+            <TD>-47.557591342039139</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0291_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_3D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>61313</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 134.91676321968546 -45.15036664027506 139.27662745309107 -46.865440994308145 136.94480691602584 -49.99880628384661 132.36991127609946 -48.168943062847966 134.91676321968546 -45.15036664027506</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135135_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61179.924637</TD>
+            <TD>61179.925970</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0291_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0291_3D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.52551970635915</TD>
+            <TD>-49.687022268182915</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0511_4</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_4D5_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58752</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.08375119309002 -47.256045721667036 141.25598570301415 -49.333284192096336 138.001675930072 -52.14820160388428 133.7029785929789 -49.93312195288651 137.08375119309002 -47.256045721667036</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135174_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61181.352335</TD>
+            <TD>61181.353667</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0511_4/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/5/level2_2026W21_1A_0511_4D5_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.95827147604163</TD>
+            <TD>-49.999321675728922</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W21_1A_0365_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_3D6_spx_l2b-v27-2026-268.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60106</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.12979630522963 -47.56250177252325 142.5737105605502 -49.41673882883746 139.88296245701838 -52.47263417029947 135.23220990561583 -50.48800732333113 138.12979630522963 -47.56250177252325</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135156_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 15:57:41</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61180.398997</TD>
+            <TD>61180.400329</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W21_1A_0365_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W21_1A/l2b-v27-2026-268/6/level2_2026W21_1A_0365_3D6_spx_l2b-v27-2026-268.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>135.3320927347466</TD>
+            <TD>-48.252061497699778</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0252_4</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_4D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59740</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 134.37906399382913 -45.84080104961166 138.78103600524918 -47.57270872624893 136.38990533351165 -50.69745408081135 131.76930031287756 -48.847505320273676 134.37906399382913 -45.84080104961166</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135139_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61189.975898</TD>
+            <TD>61189.977230</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0252_4/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_4D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>136.78801790240092</TD>
+            <TD>-50.31439039297716</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0549_4</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_4D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>58839</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 136.37663326949126 -47.880701080440616 140.5728794368658 -49.98302778671576 137.2309048595478 -52.77848705406539 132.91227436402852 -50.53475718921077 136.37663326949126 -47.880701080440616</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135178_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61191.604055</TD>
+            <TD>61191.605387</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0549_4/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_4D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.34539233781803</TD>
+            <TD>-49.84449717434881</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0549_1</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_1D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>65489</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 136.91375890080795 -47.410801533201095 141.08899269487145 -49.49656537315346 137.81383474362013 -52.3063606793728 133.5178720881124 -50.0795857385825 136.91375890080795 -47.410801533201095</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135175_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61191.599578</TD>
+            <TD>61191.600911</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0549_1/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_1D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>135.6084407887912</TD>
+            <TD>-47.905382577020248</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0252_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_2D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>65636</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 134.65053423417206 -45.49614134802698 139.03146354288913 -47.21955044311527 136.67045875345286 -50.34864637471208 132.07264678866588 -48.508898010944165 134.65053423417206 -45.49614134802698</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135137_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61189.972914</TD>
+            <TD>61189.974246</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0252_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_2D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.16106227373572</TD>
+            <TD>-50.001401186076528</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0549_2</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_2D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60766</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 136.73415238318861 -47.569065698744794 140.91857458987133 -49.65866852987753 137.62102537245312 -52.464110790463884 133.31206047163718 -50.2348547713347 136.73415238318861 -47.569065698744794</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135176_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61191.601070</TD>
+            <TD>61191.602403</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0549_2/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_2D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>135.47073072840254</TD>
+            <TD>-48.078808566001619</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0252_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_3D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59426</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 134.51522546170645 -45.66858075227362 138.9066618291971 -47.396123143540215 136.53056109320238 -50.52308850998476 131.9214815670482 -48.67836729239552 134.51522546170645 -45.66858075227362</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135138_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61189.974406</TD>
+            <TD>61189.975738</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0252_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_3D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>136.9751638225986</TD>
+            <TD>-50.158063239569053</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0549_3</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_3D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59366</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 136.5558633996099 -47.72506890171692 140.74633174208665 -49.820984249859485 137.42668665885122 -52.621498457841604 133.11291425745762 -50.385023339830326 136.5558633996099 -47.72506890171692</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135177_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61191.602563</TD>
+            <TD>61191.603895</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0549_3/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/5/level2_2026W22_2A_0549_3D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.61630911016076</TD>
+            <TD>-47.816913171623746</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0401_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_2D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>68305</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.72482733881634 -45.395985810608586 143.05331981228363 -47.17456700679627 140.60413515332795 -50.27301962555099 136.07173219345628 -48.37578777717394 138.72482733881634 -45.395985810608586</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134091_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61190.787081</TD>
+            <TD>61190.788413</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0401_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_2D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.47403337542667</TD>
+            <TD>-47.988566023825271</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0401_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_3D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>66949</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.5854635056486 -45.56675068739312 142.92398815758938 -47.34956506746304 140.45922759339726 -50.44567416010066 135.91613883299308 -48.54337751850956 138.5854635056486 -45.56675068739312</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134092_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61190.788573</TD>
+            <TD>61190.789905</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0401_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_3D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>135.74527129921233</TD>
+            <TD>-47.731859108630445</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0252_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_1D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59930</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 134.78510347524337 -45.323651278808704 139.1554465426666 -47.04275782492903 136.80911330379317 -50.174005386827496 132.22285668729248 -48.33934066588554 134.78510347524337 -45.323651278808704</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135136_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61189.971421</TD>
+            <TD>61189.972754</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0252_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0252_1D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.33068789400755</TD>
+            <TD>-48.159980367771766</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0401_4</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_4D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>61376</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.4452346731199 -45.73715089361326 142.79355651128213 -47.5245692759848 140.31313015234707 -50.618284106585655 135.75959830326573 -48.71047953659433 138.4452346731199 -45.73715089361326</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134093_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61190.790065</TD>
+            <TD>61190.791398</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0401_4/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_4D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>139.75761322816962</TD>
+            <TD>-47.645028088149026</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W22_2A_0401_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_1D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>62923</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 138.86341395966022 -45.22509292116723 143.18204697468988 -46.99940416086384 140.74794971467495 -50.10027944302408 136.2260597324473 -48.208020357438684 138.86341395966022 -45.22509292116723</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134090_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61190.785589</TD>
+            <TD>61190.786921</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W22_2A_0401_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W22_2A/l2b-v27-2026-270/6/level2_2026W22_2A_0401_1D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.48939891850597</TD>
+            <TD>-50.505831270186512</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_1A_0001_2</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_2D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>65820</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.67316972499842 -48.06607157938277 142.148080248067 -49.935249269759176 139.40199797937757 -52.98224236256151 134.71919851509426 -50.98006063755093 137.67316972499842 -48.06607157938277</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135159_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61192.008936</TD>
+            <TD>61192.010268</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_1A_0001_2/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_2D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.3302825572616</TD>
+            <TD>-50.674252210739937</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_1A_0001_3</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_3D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60028</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.51848625738117 -48.2335644340752 142.00371708238194 -50.10776942149094 139.23854126258237 -53.151814338445234 134.5450488612392 -51.14352906816817 137.51848625738117 -48.2335644340752</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135160_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61192.010428</TD>
+            <TD>61192.011760</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_1A_0001_3/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_3D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.64735833674061</TD>
+            <TD>-50.337215602604516</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_1A_0001_1</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_1D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60555</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.8269728175374 -47.898466707113975 142.29149220361427 -49.76251807406962 139.56412174572688 -52.81262327173725 134.8919948108055 -50.81634618943111 137.8269728175374 -47.898466707113975</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135158_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61192.007443</TD>
+            <TD>61192.008776</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_1A_0001_1/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_1D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.50555605076019</TD>
+            <TD>-47.167353881190607</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_1A_0264_4</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_1A/l2b-v27-2026-270/5/level2_2026W23_1A_0264_4D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59297</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.94330683721404 -44.75016445673706 142.03059157392258 -46.71987860640829 139.11201791405787 -49.613872556905136 134.88439414227832 -47.52011177862354 137.94330683721404 -44.75016445673706</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134107_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61193.504690</TD>
+            <TD>61193.506023</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_1A_0264_4/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_1A/l2b-v27-2026-270/5/level2_2026W23_1A_0264_4D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.16989448025922</TD>
+            <TD>-50.842414203647692</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D6</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_1A_0001_4</TD>
+            <TD>3.075000</TD>
+            <TD>4.41150e-06</TD>
+            <TD>5.00960e-06</TD>
+            <TD>127.800000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_4D6_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>59942</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.3625257813524 -48.40058983163034 141.8581733032548 -50.28005341889622 139.0736299104062 -53.32108074577106 134.36953497364914 -51.30668265401676 137.3625257813524 -48.40058983163034</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_135161_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61192.011920</TD>
+            <TD>61192.013253</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_1A_0001_4/D6</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_1A/l2b-v27-2026-270/6/level2_2026W23_1A_0001_4D6_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.84135747949003</TD>
+            <TD>-47.813674154344156</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_2A_0574_4</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_4D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60691</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.30211043654995 -45.3933210725034 141.41552656142773 -47.385475187887295 138.42346530790203 -50.263620955062784 134.17141068440623 -48.144092354901154 137.30211043654995 -45.3933210725034</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134111_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61198.597384</TD>
+            <TD>61198.598716</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_2A_0574_4/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_4D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.34205305392396</TD>
+            <TD>-47.329355139458592</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_2A_0574_1</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_1D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>63064</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.78535029351048 -44.91139253300027 141.87927845169492 -46.88656040944276 138.94260778398873 -49.77671229603322 134.70869008355447 -47.67660607128607 137.78535029351048 -44.91139253300027</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134108_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61198.592907</TD>
+            <TD>61198.594239</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_2A_0574_1/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_1D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.17624356620448</TD>
+            <TD>-47.49106723804973</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_2A_0574_2</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_2D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>60927</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.62518291456072 -45.072286382823584 141.72561039215293 -47.0530979743405 138.7707073941827 -49.939335152429436 134.53065587003337 -47.832782127837135 137.62518291456072 -45.072286382823584</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134109_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61198.594399</TD>
+            <TD>61198.595732</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_2A_0574_2/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_2D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>138.00933062062668</TD>
+            <TD>-47.652493679507025</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W23_2A_0574_3</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_3D5_spx_l2b-v27-2026-270.fits</TD>
+            <TD>image/fits</TD>
+            <TD>61221</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.4641145111034 -45.23295202989907 141.57115560123643 -47.219312241557006 138.59774267055516 -50.10155610247851 134.35143031689307 -47.988679808776524 137.4641145111034 -45.23295202989907</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134110_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-10 19:59:10</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61198.595891</TD>
+            <TD>61198.597224</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W23_2A_0574_3/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W23_2A/l2b-v27-2026-270/5/level2_2026W23_2A_0574_3D5_spx_l2b-v27-2026-270.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+          <TR>
+            <TD>137.6743999802901</TD>
+            <TD>-47.974717389444223</TD>
+            <TD>SPHEREx</TD>
+            <TD>SPHEREx</TD>
+            <TD>science</TD>
+            <TD>2</TD>
+            <TD>image</TD>
+            <TD>SPHEREx-D5</TD>
+            <TD>Infrared</TD>
+            <TD>2026W24_2B_0617_1</TD>
+            <TD>3.075000</TD>
+            <TD>3.81130e-06</TD>
+            <TD>4.43000e-06</TD>
+            <TD>111.600000</TD>
+            <TD>SPHEREx LVF Survey Data</TD>
+            <TD>https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W24_2B/l2b-v27-2026-272/5/level2_2026W24_2B_0617_1D5_spx_l2b-v27-2026-272.fits</TD>
+            <TD>image/fits</TD>
+            <TD>66871</TD>
+            <TD>113.582600</TD>
+            <TD>POLYGON ICRS 137.14091756334028 -45.55357063929878 141.26116139381534 -47.551311648522116 138.25018066526783 -50.4254633697138 133.9917275716838 -48.29960813110192 137.14091756334028 -45.55357063929878</TD>
+            <TD>spherex_qr3</TD>
+            <TD>science</TD>
+            <TD>exposure</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>SPHEREx</TD>
+            <TD>SPS_134112_S34</TD>
+            <TD>field</TD>
+            <TD>0</TD>
+            <TD>0</TD>
+            <TD></TD>
+            <TD>2026-10-11 00:39:29</TD>
+            <TD>2040</TD>
+            <TD>2040</TD>
+            <TD>6.150</TD>
+            <TD>0</TD>
+            <TD>61205.925191</TD>
+            <TD>61205.926523</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>ivo://irsa.ipac/spherex_qr3?2026W24_2B_0617_1/D5</TD>
+            <TD>3.485e+00</TD>
+            <TD></TD>
+            <TD></TD>
+            <TD></TD>
+            <TD>{&quot;aws&quot;: {&quot;bucket_name&quot;: &quot;nasa-irsa-spherex&quot;, &quot;key&quot;:&quot;qr3/level2/2026W24_2B/l2b-v27-2026-272/5/level2_2026W24_2B_0617_1D5_spx_l2b-v27-2026-272.fits&quot;, &quot;region&quot;: &quot;us-east-1&quot;}}</TD>
+            <TD></TD>
+            <TD>1</TD>
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>

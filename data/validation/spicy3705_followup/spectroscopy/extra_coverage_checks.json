@@ -1,0 +1,14 @@
+[
+  {
+    "file": "spherex_qr3_june_positive.xml",
+    "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+137.479670+-48.662529+0.0003&COLLECTION=spherex_qr3&TIME=61190+61222&MAXREC=500",
+    "rows": 62,
+    "sha256": "3a512170b802a82772550f302b6c6357104f6f9dfe5f6915c367f6da54345742"
+  },
+  {
+    "file": "noirlab_point_files.json",
+    "url": "https://astroarchive.noirlab.edu/api/sia/voimg?POS=137.479670%2C-48.662529&SIZE=0.003&VERB=3&format=json",
+    "rows": 0,
+    "sha256": "7f1d373f559a12d411547bf27e0eb410b5ee8b4dfba5911c35278e1ad2cb4d1e"
+  }
+]

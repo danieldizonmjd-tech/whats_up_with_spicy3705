@@ -1,0 +1,681 @@
+[
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.00751289,
+    "catalog_w2": "11.843",
+    "file": "J090955.14-483944.9_phase0_45634r234.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/45634r/234/45634r234-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "sha256": "bcf299b1eaef3af2ce473fbaf2f9a0b4022f924cc25c5b259c54a03130707acb",
+    "bytes": 46080
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.7893684,
+    "catalog_w2": "12.028",
+    "file": "J090955.14-483944.9_phase0_45658r234.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/45658r/234/45658r234-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60080.84117635,
+    "catalog_w2": "10.360",
+    "file": "J090955.14-483944.9_phase1_50549r018.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/50549r/018/50549r018-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60079.93223867,
+    "catalog_w2": "10.430",
+    "file": "J090955.14-483944.9_phase1_50521r018.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/50521r/018/50521r018-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60289.27737968,
+    "catalog_w2": "9.261",
+    "file": "J090955.14-483944.9_phase2_56984r207.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/56984r/207/56984r207-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60289.14774964,
+    "catalog_w2": "9.263",
+    "file": "J090955.14-483944.9_phase2_56980r201.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/56980r/201/56980r201-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "sha256": "1d122deb397ac418e5cdd034c8796c5f770413e59a5a50b19bc13439064032ae",
+    "bytes": 46080
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60447.96518146,
+    "catalog_w2": "8.273",
+    "file": "J090955.14-483944.9_phase3_61915r042.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/61915r/042/61915r042-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60443.86349877,
+    "catalog_w2": "9.157",
+    "file": "J090955.14-483944.9_phase3_61787r041.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/7r/61787r/041/61787r041-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "sha256": "2d7b31bc7bf44b6a0404e7a7760f169648841fe2a703aa88294d5f9f1a9d9da9",
+    "bytes": 46080
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.37655944,
+    "catalog_w2": "12.255",
+    "file": "J192453.23+134830.6_phase0_38378r083.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/38378r/083/38378r083-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.5724052,
+    "catalog_w2": "12.274",
+    "file": "J192453.23+134830.6_phase0_38384r059.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/38384r/059/38384r059-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.03916252,
+    "catalog_w2": "10.721",
+    "file": "J192453.23+134830.6_phase1_43395r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/43395r/193/43395r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59847.77837472,
+    "catalog_w2": "10.675",
+    "file": "J192453.23+134830.6_phase1_43387r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/7r/43387r/193/43387r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "sha256": "d5710d8a19082319fa9e3f06346b5f37efc693cda8a35070d53dd35e8bf774b8",
+    "bytes": 46080
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.1333509,
+    "catalog_w2": "9.633",
+    "file": "J192453.23+134830.6_phase2_49634r082.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/49634r/082/49634r082-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.84797206,
+    "catalog_w2": "9.661",
+    "file": "J192453.23+134830.6_phase2_49656r057.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/49656r/057/49656r057-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "sha256": "4d763cb192b05e60c9d62a0db447e8af05f3a762c9c0eaa28a8a8db534cf7f16",
+    "bytes": 46080
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.5269172,
+    "catalog_w2": "10.936",
+    "file": "J192453.23+134830.6_phase3_54703r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/54703r/193/54703r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.33259965,
+    "catalog_w2": "11.108",
+    "file": "J192453.23+134830.6_phase3_54697r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/7r/54697r/169/54697r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.13790709,
+    "catalog_w2": "11.931",
+    "file": "J090955.14-483944.9_phase0_45638r192.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/45638r/192/45638r192-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "aef0628cab8de821325bd2ad650dc11257087f19d25c7d3093943998c3887bdf"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.33324356,
+    "catalog_w2": "11.964",
+    "file": "J090955.14-483944.9_phase0_45644r209.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/45644r/209/45644r209-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.59390453,
+    "catalog_w2": "12.000",
+    "file": "J090955.14-483944.9_phase0_45652r209.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/45652r/209/45652r209-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.72417132,
+    "catalog_w2": "11.994",
+    "file": "J090955.14-483944.9_phase0_45656r209.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/45656r/209/45656r209-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59921.98483233,
+    "catalog_w2": "12.022",
+    "file": "J090955.14-483944.9_phase0_45664r209.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/45664r/209/45664r209-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 48960,
+    "sha256": "3d82ee54221bd4e82690166fa52198dff0ddcf60623372dd933e187ebeac889b"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59922.18016889,
+    "catalog_w2": "12.083",
+    "file": "J090955.14-483944.9_phase0_45670r153.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/45670r/153/45670r153-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 0,
+    "catalog_mjd": 59922.50602749,
+    "catalog_w2": "12.135",
+    "file": "J090955.14-483944.9_phase0_45680r209.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/45680r/209/45680r209-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60079.60765444,
+    "catalog_w2": "10.521",
+    "file": "J090955.14-483944.9_phase1_50511r042.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/50511r/042/50511r042-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60079.86742372,
+    "catalog_w2": "10.514",
+    "file": "J090955.14-483944.9_phase1_50519r043.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/50519r/043/50519r043-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60080.06212338,
+    "catalog_w2": "10.407",
+    "file": "J090955.14-483944.9_phase1_50525r018.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/50525r/018/50525r018-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "a443d85da053e1765ada3c26e0b63613368ec93bf544778e935104d66e62e691"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60080.38670756,
+    "catalog_w2": "10.469",
+    "file": "J090955.14-483944.9_phase1_50535r042.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/50535r/042/50535r042-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "84a1a70643468a2ac91621bc3902b1abf993254b5682f4ead548bc35dd4d97ba"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60080.64647674,
+    "catalog_w2": "10.435",
+    "file": "J090955.14-483944.9_phase1_50543r043.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/50543r/043/50543r043-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60080.77623409,
+    "catalog_w2": "10.404",
+    "file": "J090955.14-483944.9_phase1_50547r042.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/7r/50547r/042/50547r042-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 1,
+    "catalog_mjd": 60081.23070297,
+    "catalog_w2": "10.349",
+    "file": "J090955.14-483944.9_phase1_50561r018.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/50561r/018/50561r018-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60288.050351,
+    "catalog_w2": "9.178",
+    "file": "J090955.14-483944.9_phase2_56946r232.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/56946r/232/56946r232-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "48f4362534912458ba579090640fb7094077c938acb8d9ded0029120d15e698a"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60288.43784037,
+    "catalog_w2": "9.194",
+    "file": "J090955.14-483944.9_phase2_56958r232.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/56958r/232/56958r232-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60288.63152139,
+    "catalog_w2": "9.209",
+    "file": "J090955.14-483944.9_phase2_56964r207.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/56964r/207/56964r207-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "39c8ab0dc95bbed11cadd967ef6d47915290bb136804b9a98d342c9b9d43ec9d"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60288.82532983,
+    "catalog_w2": "9.210",
+    "file": "J090955.14-483944.9_phase2_56970r232.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/56970r/232/56970r232-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60289.08357134,
+    "catalog_w2": "9.220",
+    "file": "J090955.14-483944.9_phase2_56978r231.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/56978r/231/56978r231-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60289.34194002,
+    "catalog_w2": "9.160",
+    "file": "J090955.14-483944.9_phase2_56986r232.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/56986r/232/56986r232-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "7e093351d93ba634dad1e001bc3985a8dfec9fc0aac3eceebdfc457a108630ba"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 2,
+    "catalog_mjd": 60289.66486971,
+    "catalog_w2": "9.256",
+    "file": "J090955.14-483944.9_phase2_56996r207.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/56996r/207/56996r207-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60443.7352695,
+    "catalog_w2": "9.117",
+    "file": "J090955.14-483944.9_phase3_61783r041.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/61783r/041/61783r041-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60444.31223753,
+    "catalog_w2": "9.164",
+    "file": "J090955.14-483944.9_phase3_61801r016.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/61801r/016/61801r016-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60444.56869609,
+    "catalog_w2": "9.115",
+    "file": "J090955.14-483944.9_phase3_61809r016.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/61809r/016/61809r016-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "5f2d612a7cb02e671014379736231b89c1e4927da6876fefe95a795f596d7ab3"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60444.69705324,
+    "catalog_w2": "9.070",
+    "file": "J090955.14-483944.9_phase3_61813r017.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/61813r/017/61813r017-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60445.01756287,
+    "catalog_w2": "9.021",
+    "file": "J090955.14-483944.9_phase3_61823r040.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/61823r/040/61823r040-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "2a0c2643f320eb167f73056475ea17d136fa82dd5e2e83d3b965378001c90094"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60447.83695219,
+    "catalog_w2": "8.379",
+    "file": "J090955.14-483944.9_phase3_61911r041.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/61911r/041/61911r041-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "phase": 3,
+    "catalog_mjd": 60448.41380023,
+    "catalog_w2": "8.316",
+    "file": "J090955.14-483944.9_phase3_61929r017.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/61929r/017/61929r017-w2-int-1b.fits?center=137.479737%2C-48.66254&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59683.72369759,
+    "catalog_w2": "12.480",
+    "file": "J192453.23+134830.6_phase0_38358r083.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/38358r/083/38358r083-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "f880953322e81be718e7279728268296a2e79a0c1040755b69aaff2b13432082"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.05019218,
+    "catalog_w2": "12.353",
+    "file": "J192453.23+134830.6_phase0_38368r059.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/38368r/059/38368r059-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "29e86d8ed24d4d4476a92e98b7775b55ad09eb2d3deff697612a3c16cd28525b"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.1807136,
+    "catalog_w2": "12.306",
+    "file": "J192453.23+134830.6_phase0_38372r059.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/38372r/059/38372r059-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.24603797,
+    "catalog_w2": "12.294",
+    "file": "J192453.23+134830.6_phase0_38374r084.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/38374r/084/38374r084-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.44188377,
+    "catalog_w2": "12.323",
+    "file": "J192453.23+134830.6_phase0_38380r059.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/38380r/059/38380r059-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.70292662,
+    "catalog_w2": "12.402",
+    "file": "J192453.23+134830.6_phase0_38388r058.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/38388r/058/38388r058-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "f866cd5dd61bc66a344a4bff00a872b3762ef49609fe67ebf3f272cf2ecf6cca"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 0,
+    "catalog_mjd": 59684.83357542,
+    "catalog_w2": "12.273",
+    "file": "J192453.23+134830.6_phase0_38392r059.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/38392r/059/38392r059-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59847.90876862,
+    "catalog_w2": "10.707",
+    "file": "J192453.23+134830.6_phase1_43391r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/43391r/193/43391r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.16917448,
+    "catalog_w2": "10.785",
+    "file": "J192453.23+134830.6_phase1_43399r110.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/43399r/110/43399r110-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "cd9c6dfa642e77319b314e0148adc05f1b990a00028f3d0fcb6ec780c695f2ab"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.23488072,
+    "catalog_w2": "10.765",
+    "file": "J192453.23+134830.6_phase1_43401r170.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/43401r/170/43401r170-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "4c2dd3f1dd054132f50ae212ef6fe37370867933e498943ed9e32b2fd45304ec"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.36527462,
+    "catalog_w2": "10.867",
+    "file": "J192453.23+134830.6_phase1_43405r170.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/43405r/170/43405r170-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "2f5796cff3226e9232625fbe115b4d2c3bbe9fe5a832a98a2acfff6ab69a71f1"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.4951592,
+    "catalog_w2": "10.828",
+    "file": "J192453.23+134830.6_phase1_43409r110.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/43409r/110/43409r110-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "5885dd1ad1499c93d45b5108dd85c3b3d062f23fe02a230ca3e50bcfaabe88e9"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.62606242,
+    "catalog_w2": "10.781",
+    "file": "J192453.23+134830.6_phase1_43413r170.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/43413r/170/43413r170-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "2b8facf6c06a0b65d10b71e051a5f5f61e765d78fe3c5a9937aaa58ae3d0f40c"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 1,
+    "catalog_mjd": 59848.88685027,
+    "catalog_w2": "10.853",
+    "file": "J192453.23+134830.6_phase1_43421r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/43421r/169/43421r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "8bdc04ea65babbc6991c0db495fbbf39a9c3764e1c51cb23f143b4fcf49fedc7"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60050.74344207,
+    "catalog_w2": "9.665",
+    "file": "J192453.23+134830.6_phase2_49622r081.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/49622r/081/49622r081-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "9b986c342dcf6c10716b2631f6b1a83e3de544dda237484fffd1a0a03e7724e6"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60050.8734541,
+    "catalog_w2": "9.650",
+    "file": "J192453.23+134830.6_phase2_49626r082.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/6r/49626r/082/49626r082-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.06840854,
+    "catalog_w2": "9.614",
+    "file": "J192453.23+134830.6_phase2_49632r057.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/49632r/057/49632r057-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "f48aee84d963bbc9eb90acbad45180b313d16f9025e9fa472d7e2ba1fe747244"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.26323562,
+    "catalog_w2": "9.621",
+    "file": "J192453.23+134830.6_phase2_49638r081.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/8r/49638r/081/49638r081-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.32830535,
+    "catalog_w2": "9.572",
+    "file": "J192453.23+134830.6_phase2_49640r058.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/0r/49640r/058/49640r058-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.45819002,
+    "catalog_w2": "9.704",
+    "file": "J192453.23+134830.6_phase2_49644r057.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/4r/49644r/057/49644r057-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "1cf76afa71086b8243af4b10875af1691ede311d92e463fe78f2809534830d53"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 2,
+    "catalog_mjd": 60051.71808735,
+    "catalog_w2": "9.661",
+    "file": "J192453.23+134830.6_phase2_49652r057.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/2r/49652r/057/49652r057-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "4a8b8a893816237278ea23a2c9505e2f4ad10b756f1174c9d59586c3ab7a807c"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60214.87940431,
+    "catalog_w2": "11.009",
+    "file": "J192453.23+134830.6_phase3_54683r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/54683r/193/54683r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.13840948,
+    "catalog_w2": "11.022",
+    "file": "J192453.23+134830.6_phase3_54691r104.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/1r/54691r/104/54691r104-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "22f6de453a798d708baa9353e0b370902cdcc110141c29302d0d01423dc1b786"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.20309707,
+    "catalog_w2": "10.986",
+    "file": "J192453.23+134830.6_phase3_54693r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/3r/54693r/169/54693r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "a5ccdfdde01b94f0040d1a653d8ae65e6e8ddf3b9f6d85c406f45bc16565f605"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.39728734,
+    "catalog_w2": "10.918",
+    "file": "J192453.23+134830.6_phase3_54699r193.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/54699r/193/54699r193-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.59160478,
+    "catalog_w2": "10.899",
+    "file": "J192453.23+134830.6_phase3_54705r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/5r/54705r/169/54705r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "c465adacf01d59d27a85f16a75917c561e7b0ccebd8ec25b4911af712729567d"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.72110737,
+    "catalog_w2": "10.933",
+    "file": "J192453.23+134830.6_phase3_54709r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/9r/54709r/169/54709r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "phase": 3,
+    "catalog_mjd": 60215.98011259,
+    "catalog_w2": "10.891",
+    "file": "J192453.23+134830.6_phase3_54717r169.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/neowiser/p1bm_frm/7r/54717r/169/54717r169-w2-int-1b.fits?center=291.221697%2C13.808571&size=41pix&gzip=false",
+    "bytes": 46080,
+    "sha256": "4275badc62a7eb8b6e80f3760471caed8b892f111d0fe0519bff84197f91efbf"
+  }
+]

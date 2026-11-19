@@ -1,0 +1,213 @@
+{
+  "api": "https://etc.eso.org/api/Xshooter/",
+  "estimates": [
+    {
+      "k_vega_assumed": 13.7,
+      "input": {
+        "ip_version": "117.45",
+        "target": {
+          "morphology": {
+            "morphologytype": "point"
+          },
+          "sed": {
+            "sedtype": "spectrum",
+            "spectrum": {
+              "spectrumtype": "powerlaw",
+              "params": {
+                "exponent": 0
+              }
+            },
+            "extinctionav": 0
+          },
+          "brightness": {
+            "brightnesstype": "mag",
+            "magband": "K",
+            "mag": 13.7,
+            "magsys": "vega"
+          }
+        },
+        "sky": {
+          "airmass": 1.2,
+          "fli": 0.5,
+          "waterVapour": 5.0,
+          "moonDistance": 60,
+          "airglowEnabled": true
+        },
+        "seeing": {
+          "turbulence_category": 50,
+          "aperturepix": 0
+        },
+        "instrument": {
+          "INS.OPTI3.NAME": "1.0x11",
+          "INS.OPTI4.NAME": "0.9x11",
+          "INS.OPTI5.NAME": "0.9x11",
+          "DET1.READ.CLKDESCR": "100k/1pt/hg",
+          "DET2.READ.CLKDESCR": "100k/1pt/hg",
+          "ins_configuration": "nodding",
+          "NIR_orders_list": [
+            11,
+            12
+          ],
+          "UVB_orders_list": [],
+          "VIS_orders_list": []
+        },
+        "timesnr": {
+          "DET1.WIN1.UIT1": 300,
+          "SEQ.NEXPO.UVB": 1,
+          "DET2.WIN1.UIT1": 300,
+          "SEQ.NEXPO.VIS": 1,
+          "DET3.DIT": 300,
+          "DET3.NDIT": 1,
+          "SEQ.NEXPO.NIR": 1,
+          "SEQ.NCYCLE": 2
+        },
+        "output": {
+          "snr": {
+            "snr": true
+          },
+          "dispersion": {
+            "dispersion": true
+          }
+        }
+      },
+      "result_file": "xshooter_etc_k13.7_response.json",
+      "application": {
+        "app": "Xshooter",
+        "executiondate": "2026-11-14T01:40:51.214"
+      },
+      "seeing": {
+        "aperture_arcsec": 1.95,
+        "aperture_pix": 13,
+        "iq_value": 0.9477345934977417,
+        "iq_wl": 4.275e-07
+      },
+      "nodded_nir_integration_seconds": 1200,
+      "measurements": [
+        {
+          "feature": "Br gamma",
+          "order": 12,
+          "nominal_wavelength_um": 2.1661,
+          "window_half_width_um": 0.003,
+          "window_bins": 65,
+          "median_snr_per_bin": 51.92832199559781,
+          "closest_wavelength_um": 2.1660873050927454,
+          "closest_bin_snr": 52.195156058365285
+        },
+        {
+          "feature": "CO (2-0)",
+          "order": 11,
+          "nominal_wavelength_um": 2.2935,
+          "window_half_width_um": 0.003,
+          "window_bins": 53,
+          "median_snr_per_bin": 30.750070154213265,
+          "closest_wavelength_um": 2.2934864453186132,
+          "closest_bin_snr": 32.0884408224506
+        }
+      ]
+    },
+    {
+      "k_vega_assumed": 14.5,
+      "input": {
+        "ip_version": "117.45",
+        "target": {
+          "morphology": {
+            "morphologytype": "point"
+          },
+          "sed": {
+            "sedtype": "spectrum",
+            "spectrum": {
+              "spectrumtype": "powerlaw",
+              "params": {
+                "exponent": 0
+              }
+            },
+            "extinctionav": 0
+          },
+          "brightness": {
+            "brightnesstype": "mag",
+            "magband": "K",
+            "mag": 14.5,
+            "magsys": "vega"
+          }
+        },
+        "sky": {
+          "airmass": 1.2,
+          "fli": 0.5,
+          "waterVapour": 5.0,
+          "moonDistance": 60,
+          "airglowEnabled": true
+        },
+        "seeing": {
+          "turbulence_category": 50,
+          "aperturepix": 0
+        },
+        "instrument": {
+          "INS.OPTI3.NAME": "1.0x11",
+          "INS.OPTI4.NAME": "0.9x11",
+          "INS.OPTI5.NAME": "0.9x11",
+          "DET1.READ.CLKDESCR": "100k/1pt/hg",
+          "DET2.READ.CLKDESCR": "100k/1pt/hg",
+          "ins_configuration": "nodding",
+          "NIR_orders_list": [
+            11,
+            12
+          ],
+          "UVB_orders_list": [],
+          "VIS_orders_list": []
+        },
+        "timesnr": {
+          "DET1.WIN1.UIT1": 300,
+          "SEQ.NEXPO.UVB": 1,
+          "DET2.WIN1.UIT1": 300,
+          "SEQ.NEXPO.VIS": 1,
+          "DET3.DIT": 300,
+          "DET3.NDIT": 1,
+          "SEQ.NEXPO.NIR": 1,
+          "SEQ.NCYCLE": 2
+        },
+        "output": {
+          "snr": {
+            "snr": true
+          },
+          "dispersion": {
+            "dispersion": true
+          }
+        }
+      },
+      "result_file": "xshooter_etc_k14.5_response.json",
+      "application": {
+        "app": "Xshooter",
+        "executiondate": "2026-11-14T01:40:51.206"
+      },
+      "seeing": {
+        "aperture_arcsec": 1.95,
+        "aperture_pix": 13,
+        "iq_value": 0.9477345934977417,
+        "iq_wl": 4.275e-07
+      },
+      "nodded_nir_integration_seconds": 1200,
+      "measurements": [
+        {
+          "feature": "Br gamma",
+          "order": 12,
+          "nominal_wavelength_um": 2.1661,
+          "window_half_width_um": 0.003,
+          "window_bins": 65,
+          "median_snr_per_bin": 26.095523267355944,
+          "closest_wavelength_um": 2.1660873050927454,
+          "closest_bin_snr": 26.238590481572594
+        },
+        {
+          "feature": "CO (2-0)",
+          "order": 11,
+          "nominal_wavelength_um": 2.2935,
+          "window_half_width_um": 0.003,
+          "window_bins": 53,
+          "median_snr_per_bin": 14.992765320707353,
+          "closest_wavelength_um": 2.2934864453186132,
+          "closest_bin_snr": 15.658824507169847
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                10
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 16:51:03'
+\DATABASE= 'AllWISE Source Catalog (allwise_p3as_psd)'
+\EQUINOX = 'J2000'
+\SKYAREA = 'within 45 arcsec of  ra=137.47967 dec=-48.66253 Eq J2000 '
+\StatusFile = '/workspace/TMP_wqkazq_1163617/Gator/irsa/1163617/log.1163617.html'
+\SQL     = 'WHERE (no constraints) 
+\SQL     = 'SELECT (10 column names follow in next row.)'
+\ 
+\ designation 
+\ ___ WISE source designation
+\ ra (deg) 
+\ ___ right ascension (J2000)
+\ dec (deg) 
+\ ___ declination (J2000)
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ w1mpro (mag) 
+\ ___ instrumental profile-fit photometry magnitude, band 1
+\ w2mpro (mag) 
+\ ___ instrumental profile-fit photometry magnitude, band 2
+\ w3mpro (mag) 
+\ ___ instrumental profile-fit photometry magnitude, band 3
+\ cc_flags 
+\ ___ prioritized artifacts affecting the source in each band
+\ ext_flg 
+\ ___ probability that source morphology is not consistent with single PSF
+\ dist (arcsec) 
+\ ___ Distance between the target position and each source in arcsec.
+\ angle (deg) 
+\ ___ Position Angle in degree.
+\ 
+|          designation|          ra|         dec|          clon|          clat|  w1mpro|  w2mpro|  w3mpro| cc_flags| ext_flg|           dist|       angle|
+|                 char|      double|      double|          char|          char|  double|  double|  double|     char|     int|         double|      double|
+|                     |         deg|         deg|              |              |     mag|     mag|     mag|         |        |         arcsec|         deg|
+|                 null|        null|        null|          null|          null|    null|    null|    null|     null|    null|           null|        null|
+   J090955.14-483944.9  137.4797535  -48.6624877   09h09m55.14s  -48d39m44.96s   11.851   10.780    8.244      00d0        1        0.250209    52.512447 
+   J090955.47-483928.1  137.4811662  -48.6578214   09h09m55.48s  -48d39m28.16s   13.113   12.719   11.820      PPd0        1       17.320304    11.854158 
+   J090955.43-484003.3  137.4809811  -48.6675850   09h09m55.44s  -48d40m03.31s   13.462   12.863   11.711      0d00        1       18.463072   170.279991 
+   J090954.49-484012.8  137.4770754  -48.6702251   09h09m54.50s  -48d40m12.81s   13.055   12.757   10.849      0000        0       28.380911   192.553102 
+   J090951.67-483951.9  137.4653070  -48.6644180   09h09m51.67s  -48d39m51.90s   14.058   13.693   11.085      0000        0       34.821113   258.738673 
+   J090957.20-484013.9  137.4883512  -48.6705459   09h09m57.20s  -48d40m13.97s   15.756   15.859   11.724      0000        0       35.479035   144.428816 
+   J090952.31-483918.1  137.4679707  -48.6550379   09h09m52.31s  -48d39m18.14s   12.920   12.735   11.156      0h00        0       38.748388   314.108090 
+   J090950.90-483953.4  137.4620890  -48.6648599   09h09m50.90s  -48d39m53.50s   11.492   11.437   11.103      0d00        0       42.635862   258.647752 
+   J090955.16-484029.3  137.4798627  -48.6748132   09h09m55.17s  -48d40m29.33s   13.791   13.701   10.811      0000        0       44.221893   179.406474 
+   J090956.30-483902.3  137.4846067  -48.6506600   09h09m56.31s  -48d39m02.38s   10.985   11.004   10.839      hh00        1       44.315294    15.363693 

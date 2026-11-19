@@ -1,0 +1,53 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                 4
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 16:51:03'
+\DATABASE= '2MASS All-Sky Point Source Catalog (PSC) (fp_psc)'
+\EQUINOX = 'J2000'
+\SKYAREA = 'within 30 arcsec of  ra=137.47967 dec=-48.66253 Eq J2000 '
+\StatusFile = '/workspace/TMP_8VncSi_1163615/Gator/irsa/1163615/log.1163615.html'
+\SQL     = 'WHERE (no constraints) 
+\SQL     = 'SELECT (12 column names follow in next row.)'
+\ 
+\ designation 
+\ ___ source designation formed from sexigesimal coordinates
+\ ra (deg) 
+\ ___ right ascension (J2000 decimal deg)
+\ dec (deg) 
+\ ___ declination (J2000 decimal deg)
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ j_m (mag) 
+\ ___ J band selected "default" magnitude
+\ h_m (mag) 
+\ ___ H band selected "default" magnitude
+\ k_m (mag) 
+\ ___ K band selected "default" magnitude
+\ ph_qual 
+\ ___ flag indicating photometric quality of source
+\ cc_flg 
+\ ___ indicates JHK artifact contamination and/or confusion
+\ bl_flg 
+\ ___ indicates # JHK components fit simultaneously to source
+\ rd_flg 
+\ ___ source of JHK "default" mags (AKA "read flag")
+\ dist (arcsec) 
+\ ___ Distance between the target position and each source in arcsec.
+\ angle (deg) 
+\ ___ Position Angle in degree.
+\ 
+\ j_h ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+\ h_k ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+\ j_k ->  Reference:    Input column(s): j_m, h_m, k_m, rd_flg
+|       designation|         ra|        dec|          clon|          clat|    j_m|    h_m|    k_m| ph_qual| cc_flg| bl_flg| rd_flg|           dist|       angle|      j_h|      h_k|      j_k|
+|              char|     double|     double|          char|          char| double| double| double|    char|   char|   char|   char|         double|      double|   double|   double|   double|
+|                  |        deg|        deg|              |              |    mag|    mag|    mag|        |       |       |       |         arcsec|         deg|         |         |         |
+|              null|       null|       null|          null|          null|   null|   null|   null|    null|   null|   null|   null|           null|        null|        -|        -|        -|
+   09095512-4839451  137.479670  -48.662529   09h09m55.12s  -48d39m45.10s  16.411  15.077  13.958      BAA     000     111     222        0.003074     0.000000    1.3340    1.1190    2.4530 
+   09095548-4839280  137.481178  -48.657803   09h09m55.48s  -48d39m28.09s  17.260  14.725  13.617      DAA     000     111     222       17.390901    11.899809    2.5350    1.1080    3.6430 
+   09095544-4840035  137.481038  -48.667652   09h09m55.45s  -48d40m03.55s  18.298  15.592  14.166      UBA     000     011     022       18.723881   169.996592         -    1.4260         - 
+   09095450-4840128  137.477098  -48.670227   09h09m54.50s  -48d40m12.82s  17.076  14.745  13.550      DAA     000     111     222       28.375959   192.444206    2.3310    1.1950    3.5260 

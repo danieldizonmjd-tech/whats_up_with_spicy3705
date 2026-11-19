@@ -1,0 +1,694 @@
+[
+  {
+    "name": "J180845.70-233835.0",
+    "ra": 272.190441,
+    "dec": -23.643073,
+    "input_id": 648,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=272.190441+-23.643073&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J180845.70-233835.0_optical_vsx.tsv",
+    "sha256": "123130d41f01005afcf1c18e0297edf8f2b34f971c9bc9f63f199690213b1f68",
+    "hits": [
+      {
+        "name": "Gaia DR3 4066483453995704064",
+        "type": "L",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J185300.25-030637.4",
+    "ra": 283.251061,
+    "dec": -3.110399,
+    "input_id": 785,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=283.251061+-3.110399&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J185300.25-030637.4_optical_vsx.tsv",
+    "sha256": "c954e7a0f4dc1f45b9f37872d509423ffca10c4c87b5cc8824e6f60beb0fe2e2",
+    "hits": [
+      {
+        "name": "MGAB-V2305",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J192540.64+150746.0",
+    "ra": 291.419208,
+    "dec": 15.129584,
+    "input_id": 856,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=291.419208+15.129584&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J192540.64+150746.0_optical_vsx.tsv",
+    "sha256": "d17eaea5c31b6ae029baf3094584223e635da64c2b7fabc846a3b8acbdbc437a",
+    "hits": [
+      {
+        "name": "PGIR20dwf",
+        "type": "EXOR",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J194224.47+230532.4",
+    "ra": 295.602014,
+    "dec": 23.092397,
+    "input_id": 892,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=295.602014+23.092397&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J194224.47+230532.4_optical_vsx.tsv",
+    "sha256": "c1dbf11bb036ad4e1b247dc4b4c6476ad66587aad99241c819e3c05226f664d0",
+    "hits": [
+      {
+        "name": "MGAB-V2554",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J195455.22+282350.0",
+    "ra": 298.730197,
+    "dec": 28.397219,
+    "input_id": 913,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=298.730197+28.397219&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J195455.22+282350.0_optical_vsx.tsv",
+    "sha256": "da081ff9f82c78ac596b6acdca97436d92faf62f697c830fb0fb12f1538cd369",
+    "hits": [
+      {
+        "name": "MGAB-V2609",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J202438.85+382959.8",
+    "ra": 306.161726,
+    "dec": 38.499977,
+    "input_id": 950,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=306.161726+38.499977&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J202438.85+382959.8_optical_vsx.tsv",
+    "sha256": "761ce23d3eccf8cc9b05e442c98fc0c7f53c6fd20d8bf9826b43d6882cf67d73",
+    "hits": []
+  },
+  {
+    "name": "J203045.95+425108.4",
+    "ra": 307.691487,
+    "dec": 42.852379,
+    "input_id": 987,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=307.691487+42.852379&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J203045.95+425108.4_optical_vsx.tsv",
+    "sha256": "37363eab160a5b313bad8b6aa0c44c809f33b4814354f86cd195b64f41d2063d",
+    "hits": []
+  },
+  {
+    "name": "J203149.04+401537.6",
+    "ra": 307.954339,
+    "dec": 40.260527,
+    "input_id": 1002,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=307.954339+40.260527&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J203149.04+401537.6_optical_vsx.tsv",
+    "sha256": "2258d25fff850d6da3fc62b87c10cd775cc730ce019fc009ccf798209cc57106",
+    "hits": [
+      {
+        "name": "MGAB-V358",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J204502.35+430520.6",
+    "ra": 311.259844,
+    "dec": 43.089083,
+    "input_id": 1077,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=311.259844+43.089083&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J204502.35+430520.6_optical_vsx.tsv",
+    "sha256": "45866d5655af45d279ebec615b1cddc1c3ebda10cb901c77531fa7864ce50aad",
+    "hits": [
+      {
+        "name": "LAMOST J204502.35+430520.6",
+        "type": "CV:",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J222153.45+584312.3",
+    "ra": 335.473033,
+    "dec": 58.720107,
+    "input_id": 1089,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=335.473033+58.720107&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J222153.45+584312.3_optical_vsx.tsv",
+    "sha256": "ac85b0f33804dfcf5d137b9adc5c5730db42a20c66b04553159c310025afaa21",
+    "hits": [
+      {
+        "name": "MGAB-V1061",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J230257.79+602524.3",
+    "ra": 345.740594,
+    "dec": 60.423403,
+    "input_id": 1109,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=345.740594+60.423403&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J230257.79+602524.3_optical_vsx.tsv",
+    "sha256": "d0cee768927d2888072b07590bb16efedee71168459458cf1c80c1400b596a20",
+    "hits": [
+      {
+        "name": "NADA-V79",
+        "type": "YSO",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J043547.33+225021.6",
+    "ra": 68.94721,
+    "dec": 22.83936,
+    "input_id": 1155,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=68.94721+22.83936&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J043547.33+225021.6_optical_vsx.tsv",
+    "sha256": "d6ed0f7c050d3d638956005c67875aac5ca675201249cb41bd2d2c524fcd3510",
+    "hits": [
+      {
+        "name": "HQ Tau",
+        "type": "UXOR",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J043044.23+260124.7",
+    "ra": 67.68433,
+    "dec": 26.02354,
+    "input_id": 1205,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=67.68433+26.02354&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J043044.23+260124.7_optical_vsx.tsv",
+    "sha256": "ca5a6ae438ca335655e1e701294bb4a8f831b189604944c117c4d8677103b267",
+    "hits": [
+      {
+        "name": "DK Tau",
+        "type": "CTTS/ROT",
+        "period_days": 8.18
+      }
+    ]
+  },
+  {
+    "name": "J041417.00+281057.7",
+    "ra": 63.57085,
+    "dec": 28.18271,
+    "input_id": 1248,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=63.57085+28.18271&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J041417.00+281057.7_optical_vsx.tsv",
+    "sha256": "60934d96771b02c176c133148a7f623fc57b0fc86e03ec0b1eccb37341999ffc",
+    "hits": [
+      {
+        "name": "CW Tau",
+        "type": "CTTS/ROT",
+        "period_days": 8.25
+      }
+    ]
+  },
+  {
+    "name": "J172513.02+642612.2",
+    "ra": 261.304279,
+    "dec": 64.436742,
+    "input_id": 1252,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=261.304279+64.436742&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J172513.02+642612.2_optical_vsx.tsv",
+    "sha256": "bb1d2e481a76bf8c7d02f19b058b95ca8b082a3be84b17ca50221c5a3d45496f",
+    "hits": [
+      {
+        "name": "NSVS J1725128+642613",
+        "type": "SR",
+        "period_days": 132.82867
+      }
+    ]
+  },
+  {
+    "name": "J204409.53+405620.2",
+    "ra": 311.0397418,
+    "dec": 40.9389572,
+    "input_id": 1331,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=311.0397418+40.9389572&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J204409.53+405620.2_optical_vsx.tsv",
+    "sha256": "01e70ae2d2771d7eea3350d956794606989dd617f36eabf5c04dae3564804cc8",
+    "hits": [
+      {
+        "name": "NSVS J2044095+405620",
+        "type": "MISC",
+        "period_days": 228.0
+      }
+    ]
+  },
+  {
+    "name": "J041205.17+481357.0",
+    "ra": 63.0215475,
+    "dec": 48.2325272,
+    "input_id": 1428,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=63.0215475+48.2325272&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J041205.17+481357.0_optical_vsx.tsv",
+    "sha256": "6121e49241bd0811305ff50c2ba31b907c3bfe769ce32260ee972a5714f055bf",
+    "hits": [
+      {
+        "name": "FS Per",
+        "type": "SRA",
+        "period_days": 179.0
+      }
+    ]
+  },
+  {
+    "name": "J054045.12-072225.0",
+    "ra": 85.18801,
+    "dec": -7.373637,
+    "input_id": 1486,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=85.18801+-7.373637&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J054045.12-072225.0_optical_vsx.tsv",
+    "sha256": "c68c5d0b48b4fa5dbf01fa5f5c7bc089ac30d70f846970962096254b1b401084",
+    "hits": [
+      {
+        "name": "V0902 Ori",
+        "type": "IN",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J053415.74-063604.6",
+    "ra": 83.56562,
+    "dec": -6.601299,
+    "input_id": 1498,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=83.56562+-6.601299&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J053415.74-063604.6_optical_vsx.tsv",
+    "sha256": "1c4492ce22981b3d95e21ce0f9ba06e9608006384d6334d1efb895632043f99e",
+    "hits": [
+      {
+        "name": "SW Ori",
+        "type": "INSB",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J053700.10-063327.3",
+    "ra": 84.25045,
+    "dec": -6.55759,
+    "input_id": 1511,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=84.25045+-6.55759&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J053700.10-063327.3_optical_vsx.tsv",
+    "sha256": "62c26361af959ae39ed5974c8320cc6a17723d8a9077b90a2ffd3c703ebbd4c7",
+    "hits": [
+      {
+        "name": "BE Ori",
+        "type": "INSB",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J053641.36-063400.7",
+    "ra": 84.17237,
+    "dec": -6.566875,
+    "input_id": 1512,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=84.17237+-6.566875&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J053641.36-063400.7_optical_vsx.tsv",
+    "sha256": "5e81aaa65cd16155f0cd20f7b787512fd1e26b1359de262666e33237d7a0bf97",
+    "hits": [
+      {
+        "name": "V0846 Ori",
+        "type": "INS",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J053939.37-021704.5",
+    "ra": 84.91408,
+    "dec": -2.284585,
+    "input_id": 1708,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=84.91408+-2.284585&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J053939.37-021704.5_optical_vsx.tsv",
+    "sha256": "700fa65a2f55a202a0d3fdb2046ddb996a49d448848a67b5d99e39fb17e1f150",
+    "hits": [
+      {
+        "name": "V0602 Ori",
+        "type": "INS:",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J053425.82-012106.5",
+    "ra": 83.60759,
+    "dec": -1.35182,
+    "input_id": 1811,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=83.60759+-1.35182&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J053425.82-012106.5_optical_vsx.tsv",
+    "sha256": "2a359a944e44db6601ad9a75e0414418ff99495833e93f4044bed789520a04c8",
+    "hits": [
+      {
+        "name": "V0469 Ori",
+        "type": "INS",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J054503.35-011003.7",
+    "ra": 86.26396,
+    "dec": -1.167709,
+    "input_id": 1861,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=86.26396+-1.167709&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J054503.35-011003.7_optical_vsx.tsv",
+    "sha256": "2f9ea4bd41cbce7a43922ace702ea46cde18c93e4ec5e77126fc317cfb3d9db6",
+    "hits": [
+      {
+        "name": "V0633 Ori",
+        "type": "INS:",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J054308.21+000020.7",
+    "ra": 85.7842101,
+    "dec": 0.0057615,
+    "input_id": 1895,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=85.7842101+0.0057615&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J054308.21+000020.7_optical_vsx.tsv",
+    "sha256": "a360faa95e400a5c1fe28942ffce75da2acab8860de66cff484c56e4c75e51b0",
+    "hits": [
+      {
+        "name": "V0518 Ori",
+        "type": "CTTS",
+        "period_days": null
+      }
+    ]
+  },
+  {
+    "name": "J043140.08+181356.6",
+    "ra": 67.9170287,
+    "dec": 18.2324007,
+    "input_id": 2067,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=67.9170287+18.2324007&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J043140.08+181356.6_optical_vsx.tsv",
+    "sha256": "bb267dd3de7af8923ad7ea20f1c8dcaaf9c16ed16a71923df21940fdf6834bfc",
+    "hits": [
+      {
+        "name": "XZ Tau",
+        "type": "CTTS/ROT",
+        "period_days": 3.24
+      }
+    ]
+  },
+  {
+    "name": "J062009.70+173702.2",
+    "ra": 95.0404313,
+    "dec": 17.6173049,
+    "input_id": 2173,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=95.0404313+17.6173049&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J062009.70+173702.2_optical_vsx.tsv",
+    "sha256": "e5edc8ab4194b93b6534cc0522a9a604677c94a3b8613f86d3d9f2c106799709",
+    "hits": [
+      {
+        "name": "V0382 Ori",
+        "type": "M",
+        "period_days": 225.6
+      }
+    ]
+  },
+  {
+    "name": "J063528.48+231221.4",
+    "ra": 98.868689,
+    "dec": 23.205961,
+    "input_id": 2182,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=98.868689+23.205961&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J063528.48+231221.4_optical_vsx.tsv",
+    "sha256": "037741af0221d55c7f1fe06a7179160b751049720e6498304a69c6182eaea355",
+    "hits": [
+      {
+        "name": "II Gem",
+        "type": "M",
+        "period_days": 217.5
+      }
+    ]
+  },
+  {
+    "name": "J055811.44+230613.5",
+    "ra": 89.5476784,
+    "dec": 23.1037679,
+    "input_id": 2203,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=89.5476784+23.1037679&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J055811.44+230613.5_optical_vsx.tsv",
+    "sha256": "61d1af337f23c3840ed57cf46ebdfc369b1997834a2131a24bcdc0ce24438877",
+    "hits": [
+      {
+        "name": "Mis V1068",
+        "type": "M",
+        "period_days": 261.0
+      }
+    ]
+  },
+  {
+    "name": "J060127.02+235119.0",
+    "ra": 90.3626227,
+    "dec": 23.8553011,
+    "input_id": 2204,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=90.3626227+23.8553011&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J060127.02+235119.0_optical_vsx.tsv",
+    "sha256": "6abedd52583486e025f855f2b58fcd8e07a9f0bb57992d5357a1b94b661a912e",
+    "hits": [
+      {
+        "name": "DO Gem",
+        "type": "M",
+        "period_days": 213.0
+      }
+    ]
+  },
+  {
+    "name": "J060428.69+295104.3",
+    "ra": 91.1195742,
+    "dec": 29.8512119,
+    "input_id": 2208,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=91.1195742+29.8512119&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J060428.69+295104.3_optical_vsx.tsv",
+    "sha256": "872728d8b2f4ff9ad5149dba6ff3bf0e14e2cd56529a4bf2bff4b3ebe9cd3296",
+    "hits": [
+      {
+        "name": "BT Aur",
+        "type": "M",
+        "period_days": 560.0
+      }
+    ]
+  },
+  {
+    "name": "J032726.04+521450.3",
+    "ra": 51.858521,
+    "dec": 52.2473322,
+    "input_id": 2247,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=51.858521+52.2473322&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J032726.04+521450.3_optical_vsx.tsv",
+    "sha256": "fb81360cdd86d2b92581f1fbed5a35f8ff4a4d1a94e9a16731136be98b250183",
+    "hits": [
+      {
+        "name": "NSVS J0327261+521450",
+        "type": "SR",
+        "period_days": 113.4103559
+      }
+    ]
+  },
+  {
+    "name": "J180318.74+092907.8",
+    "ra": 270.82809,
+    "dec": 9.4855113,
+    "input_id": 2250,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=270.82809+9.4855113&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J180318.74+092907.8_optical_vsx.tsv",
+    "sha256": "87274e2c8153cd400157d1aae9b3950be9f78cee882869589a09799b7fe8ab34",
+    "hits": [
+      {
+        "name": "ASAS J180319+0929.1",
+        "type": "MISC",
+        "period_days": 77.319588
+      }
+    ]
+  },
+  {
+    "name": "J032538.69+570821.1",
+    "ra": 51.411233,
+    "dec": 57.139221,
+    "input_id": 2251,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=51.411233+57.139221&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J032538.69+570821.1_optical_vsx.tsv",
+    "sha256": "e6572e1e4b1f01c2d0095ab1b437c4d826b4ad7d250fcd201c2912a719d85a9f",
+    "hits": [
+      {
+        "name": "ZTF J032538.71+570821.2",
+        "type": "SR",
+        "period_days": 261.3808251
+      }
+    ]
+  },
+  {
+    "name": "J182403.11+223435.5",
+    "ra": 276.01297,
+    "dec": 22.576552,
+    "input_id": 2253,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=276.01297+22.576552&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J182403.11+223435.5_optical_vsx.tsv",
+    "sha256": "f07a1532b8d229ba303c04509ce8cf7f55eeeb91c58e3d1809c4d5f9d2801c6f",
+    "hits": [
+      {
+        "name": "ASAS J182403+2234.6",
+        "type": "SRB",
+        "period_days": 139.4
+      }
+    ]
+  },
+  {
+    "name": "J011941.97+723640.8",
+    "ra": 19.9249,
+    "dec": 72.61135,
+    "input_id": 2293,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=19.9249+72.61135&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J011941.97+723640.8_optical_vsx.tsv",
+    "sha256": "42eea1c2b1661dc94dcfa792c828575e1cb49b009824808aaffa756b3d712598",
+    "hits": [
+      {
+        "name": "S Cas",
+        "type": "M",
+        "period_days": 608.2
+      }
+    ]
+  },
+  {
+    "name": "J083606.99+131231.3",
+    "ra": 129.0291261,
+    "dec": 13.2087149,
+    "input_id": 2300,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=129.0291261+13.2087149&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J083606.99+131231.3_optical_vsx.tsv",
+    "sha256": "6560bc9d454267beb1bf48d104fd93bd845c5e4e56af6abda4d1834c5e3e9ad5",
+    "hits": [
+      {
+        "name": "UY Cnc",
+        "type": "M",
+        "period_days": 230.07
+      }
+    ]
+  },
+  {
+    "name": "J085605.64+163100.8",
+    "ra": 134.023527,
+    "dec": 16.5169,
+    "input_id": 2301,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=134.023527+16.5169&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J085605.64+163100.8_optical_vsx.tsv",
+    "sha256": "a3388262ac2f808e852a753a3a86d087a077759358fa07ae232b7d11798eb16a",
+    "hits": [
+      {
+        "name": "NSVS J0856057+163108",
+        "type": "SR",
+        "period_days": 114.8727452
+      }
+    ]
+  },
+  {
+    "name": "J035304.27+253240.3",
+    "ra": 58.2678058,
+    "dec": 25.544553,
+    "input_id": 2320,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=58.2678058+25.544553&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J035304.27+253240.3_optical_vsx.tsv",
+    "sha256": "539ce6a600fa3dfb0879bc205ca46569559439928d64345910014738fe4bb1c1",
+    "hits": [
+      {
+        "name": "SX Tau",
+        "type": "M",
+        "period_days": 225.0
+      }
+    ]
+  },
+  {
+    "name": "J034734.38+261653.4",
+    "ra": 56.89329,
+    "dec": 26.281519,
+    "input_id": 2326,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=56.89329+26.281519&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J034734.38+261653.4_optical_vsx.tsv",
+    "sha256": "01f8f2480018c14715ce862e41cfa2032b001c04cbf9339b40b157a55f1182e0",
+    "hits": [
+      {
+        "name": "UU Tau",
+        "type": "M",
+        "period_days": 215.0
+      }
+    ]
+  },
+  {
+    "name": "J090847.84+420921.4",
+    "ra": 137.1993561,
+    "dec": 42.1559486,
+    "input_id": 2335,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=137.1993561+42.1559486&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J090847.84+420921.4_optical_vsx.tsv",
+    "sha256": "53edcba785c41459e4c6805410aac37e9bcbf3029af335d0db68affee323bce2",
+    "hits": [
+      {
+        "name": "DH Lyn",
+        "type": "SR:",
+        "period_days": 385.0
+      }
+    ]
+  },
+  {
+    "name": "J025607.99+200324.1",
+    "ra": 44.03332,
+    "dec": 20.05672,
+    "input_id": 2338,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=44.03332+20.05672&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J025607.99+200324.1_optical_vsx.tsv",
+    "sha256": "35bd43e7abfaf4a940919d158f3104aacbedba50fb9fe8c0371042d742ea5cbe",
+    "hits": [
+      {
+        "name": "BU Ari",
+        "type": "INT",
+        "period_days": 1.27
+      }
+    ]
+  },
+  {
+    "name": "J115843.27+632114.4",
+    "ra": 179.6803248,
+    "dec": 63.35401,
+    "input_id": 2340,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=179.6803248+63.35401&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J115843.27+632114.4_optical_vsx.tsv",
+    "sha256": "be65e70ffebddd52f10aa0ea74662dbc8deebe835b614545228ba86f329eaac5",
+    "hits": [
+      {
+        "name": "KX UMa",
+        "type": "SRD",
+        "period_days": 140.0
+      }
+    ]
+  },
+  {
+    "name": "J083737.22+395803.6",
+    "ra": 129.40511,
+    "dec": 39.967687,
+    "input_id": 2342,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=129.40511+39.967687&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=20",
+    "file": "J083737.22+395803.6_optical_vsx.tsv",
+    "sha256": "dcaf9e1612559ca64d701bcd56a30c3f9020b481fc83856e9586dee00e40d92b",
+    "hits": [
+      {
+        "name": "NSVS J0837373+395804",
+        "type": "M",
+        "period_days": 229.3491361
+      }
+    ]
+  }
+]

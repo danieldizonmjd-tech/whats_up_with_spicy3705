@@ -1,0 +1,19 @@
+[
+  {
+    "file": "oycat_tables.pdf",
+    "url": "https://raw.githubusercontent.com/JKAS-Hub/Supp/main/v58n2p209_Tables.pdf",
+    "bytes": 174776,
+    "sha256": "beed8e16135764dcb4438664ef38ad99f6cc1cfc2035a50da2935748981032bd"
+  },
+  {
+    "file": "morris_cygnus_x.pdf",
+    "url": "https://arxiv.org/pdf/2501.03929",
+    "bytes": 2797886,
+    "sha256": "a6398dfbcbd4dabf4a508f623fa66d26cc6b36faf350c0e4639b4fac66466e53"
+  },
+  {
+    "file": "gaia20eae_followup.tsv",
+    "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FApJ%2F927%2F125&-out.max=unlimited",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+]

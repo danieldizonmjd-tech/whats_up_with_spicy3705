@@ -1,0 +1,178 @@
+[
+  {
+    "target": "J184430.68-024944.2",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=281.12782500+-2.82892900+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J184430.68-024944.2.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J184430.68-024944.2",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=281.127825+-2.828929&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J184430.68-024944.2_vsx.tsv",
+    "bytes": 2083,
+    "sha256": "f62095f8145481fa4e82a46c9487fb49b1fee555f0a00fc403cf18fd15d4d702"
+  },
+  {
+    "target": "J184430.68-024944.2",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=281.127825+-2.828929&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J184430.68-024944.2_gaia.tsv",
+    "bytes": 2998,
+    "sha256": "0f2dfa300b29111bb6708665b3519a66b063e422cad173e954838588b113f3dc"
+  },
+  {
+    "target": "J183629.54-022158.4",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=279.12310800+-2.36621900+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J183629.54-022158.4.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J183629.54-022158.4",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=279.123108+-2.366219&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J183629.54-022158.4_vsx.tsv",
+    "bytes": 2083,
+    "sha256": "2f3087197c99d294598cffa958510482487657f7dd2b0e9ab4270aed5b31c4b0"
+  },
+  {
+    "target": "J183629.54-022158.4",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=279.123108+-2.366219&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J183629.54-022158.4_gaia.tsv",
+    "bytes": 2646,
+    "sha256": "0492bd01d75ea3c21f5a12aadfb69ccb100ecb2be84164a126928485580264ed"
+  },
+  {
+    "target": "J181352.47-194013.7",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=273.46870100+-19.67051600+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "ok",
+    "rows": 44,
+    "origin": "validation",
+    "file": "ztf/J181352.47-194013.7.csv",
+    "sha256": "dccd937a7a11e223c20cf18560323dfeb37eb9d7d492734ea18342b30cfe1762"
+  },
+  {
+    "target": "J181352.47-194013.7",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=273.468701+-19.670516&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J181352.47-194013.7_vsx.tsv",
+    "bytes": 2084,
+    "sha256": "750dfdc60381992e86b6d628ba9d5d52da71017b0770029b2bbb041095cd08e0"
+  },
+  {
+    "target": "J181352.47-194013.7",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=273.468701+-19.670516&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J181352.47-194013.7_gaia.tsv",
+    "bytes": 3256,
+    "sha256": "b6aed4cf9e191093ba199cf2a9970836085193534f9a3b538259f581f2c3768f"
+  },
+  {
+    "target": "J181221.01-170813.5",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=273.08758000+-17.13716800+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J181221.01-170813.5.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J181221.01-170813.5",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=273.08758+-17.137168&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J181221.01-170813.5_vsx.tsv",
+    "bytes": 2083,
+    "sha256": "9585a5743086ce23685f6c50c7298546ab8fd3c66905c109380b396a662496bc"
+  },
+  {
+    "target": "J181221.01-170813.5",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=273.08758+-17.137168&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J181221.01-170813.5_gaia.tsv",
+    "bytes": 2822,
+    "sha256": "21ec5bca4956d35adf20b6a52b0f0786953eca17e965f4d0d71e92c50f0d7397"
+  },
+  {
+    "target": "J172742.60-345549.1",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=261.92760200+-34.93037300+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J172742.60-345549.1.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J172742.60-345549.1",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=261.927602+-34.930373&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J172742.60-345549.1_vsx.tsv",
+    "bytes": 2084,
+    "sha256": "8233b15ec5c0ee1e6bbaa41b2d98b2168f75c5071d4679325c30df2a69324b52"
+  },
+  {
+    "target": "J172742.60-345549.1",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=261.927602+-34.930373&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J172742.60-345549.1_gaia.tsv",
+    "bytes": 2647,
+    "sha256": "6cc32c950d0cf17848e658623c728dd75eb5ba9543548abeecbb59371ab6e921"
+  },
+  {
+    "target": "J084058.18-421741.1",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=130.242456+-42.294782&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J084058.18-421741.1_vsx.tsv",
+    "bytes": 2317,
+    "sha256": "f572cf375ad6114ed5b9fe493ad1242e6dde74bbeaca04a41432887abf9a7c16"
+  },
+  {
+    "target": "J084058.18-421741.1",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=130.242456+-42.294782&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "error": "The read operation timed out"
+  },
+  {
+    "target": "J085010.96-414211.4",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=132.54568+-41.703174&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J085010.96-414211.4_vsx.tsv",
+    "bytes": 2316,
+    "sha256": "c3ce25ebe628835457ed7eec8066214d2631488b80cdf08370122f57b7f079e5"
+  },
+  {
+    "target": "J085010.96-414211.4",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=132.54568+-41.703174&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J085010.96-414211.4_gaia.tsv",
+    "bytes": 2815,
+    "sha256": "03a3e8b40acbd831ce7724dc1967621127c2ad4ea14649125417b79ca0845d03"
+  },
+  {
+    "target": "J103741.91-582556.5",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=159.42465+-58.432345&-c.rs=12&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=60",
+    "file": "J103741.91-582556.5_vsx.tsv",
+    "bytes": 2083,
+    "sha256": "cd25fcb5910f4571f0bfd50282df4f548be66b9e6cf01999d43de14315a7bd62"
+  },
+  {
+    "target": "J103741.91-582556.5",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=159.42465+-58.432345&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J103741.91-582556.5_gaia.tsv",
+    "bytes": 2727,
+    "sha256": "3c2e498e8957177e0b5189a9c2b50ba336f4f955aa562460fb2c42c3701dce97"
+  }
+]

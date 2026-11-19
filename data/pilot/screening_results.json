@@ -1,0 +1,411 @@
+{
+  "J041452.30+280559.4": {
+    "neowise": {
+      "raw_exposures": 276,
+      "clean_exposures": 29,
+      "visits": 3,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 234,
+      "clean_detections": 191,
+      "series": [
+        {
+          "oid": "1653106400023152",
+          "filter": "zg",
+          "nights": 50,
+          "events": []
+        },
+        {
+          "oid": "1653206400006291",
+          "filter": "zr",
+          "nights": 75,
+          "events": []
+        }
+      ]
+    }
+  },
+  "J054044.64-022244.1": {
+    "neowise": {
+      "raw_exposures": 293,
+      "clean_exposures": 218,
+      "visits": 21,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 905,
+      "clean_detections": 565,
+      "series": [
+        {
+          "oid": "1453104300004222",
+          "filter": "zg",
+          "nights": 41,
+          "events": []
+        },
+        {
+          "oid": "1453204300005602",
+          "filter": "zr",
+          "nights": 49,
+          "events": []
+        },
+        {
+          "oid": "408111400002677",
+          "filter": "zg",
+          "nights": 216,
+          "events": []
+        },
+        {
+          "oid": "408211400003842",
+          "filter": "zr",
+          "nights": 204,
+          "events": []
+        }
+      ]
+    }
+  },
+  "J083904.93-410334.5": {
+    "neowise": {
+      "raw_exposures": 437,
+      "clean_exposures": 191,
+      "visits": 12,
+      "events": [
+        {
+          "before_mjd": 58966.74717,
+          "after_mjd": 59175.86207,
+          "visit_gap_days": 209.11,
+          "w1_brightening_mag": 1.478,
+          "w2_brightening_mag": 1.365,
+          "w1_before_mag": 11.819,
+          "w1_after_mag": 10.3405,
+          "w2_before_mag": 9.6155,
+          "w2_after_mag": 8.2505,
+          "before_exposures": 14,
+          "after_exposures": 16,
+          "earlier_baseline_visits": 1,
+          "next_mjd": 59333.75947,
+          "bright_at_next_visit": null
+        }
+      ]
+    }
+  },
+  "J101215.34-572750.8": {
+    "neowise": {
+      "raw_exposures": 519,
+      "clean_exposures": 407,
+      "visits": 22,
+      "events": [
+        {
+          "before_mjd": 56663.49089,
+          "after_mjd": 56839.60976,
+          "visit_gap_days": 176.12,
+          "w1_brightening_mag": 1.907,
+          "w2_brightening_mag": 1.95,
+          "w1_before_mag": 11.2755,
+          "w1_after_mag": 9.369,
+          "w2_before_mag": 10.1875,
+          "w2_after_mag": 8.238,
+          "before_exposures": 20,
+          "after_exposures": 16,
+          "earlier_baseline_visits": 0,
+          "next_mjd": 57027.0438,
+          "bright_at_next_visit": null
+        },
+        {
+          "before_mjd": 57756.71831,
+          "after_mjd": 57920.23901,
+          "visit_gap_days": 163.52,
+          "w1_brightening_mag": 3.355,
+          "w2_brightening_mag": 3.27,
+          "w1_before_mag": 11.2555,
+          "w1_after_mag": 7.9005,
+          "w2_before_mag": 10.1995,
+          "w2_after_mag": 6.9295,
+          "before_exposures": 18,
+          "after_exposures": 6,
+          "earlier_baseline_visits": 4,
+          "next_mjd": 58120.91383,
+          "bright_at_next_visit": true
+        },
+        {
+          "before_mjd": 58852.24789,
+          "after_mjd": 59012.16145,
+          "visit_gap_days": 159.91,
+          "w1_brightening_mag": 2.204,
+          "w2_brightening_mag": 2.073,
+          "w1_before_mag": 10.62,
+          "w1_after_mag": 8.416,
+          "w2_before_mag": 9.541,
+          "w2_after_mag": 7.468,
+          "before_exposures": 17,
+          "after_exposures": 19,
+          "earlier_baseline_visits": 4,
+          "next_mjd": 59216.63099,
+          "bright_at_next_visit": true
+        }
+      ]
+    }
+  },
+  "J190113.16+045734.4": {
+    "neowise": {
+      "raw_exposures": 295,
+      "clean_exposures": 233,
+      "visits": 20,
+      "events": [
+        {
+          "before_mjd": 58380.45306,
+          "after_mjd": 58581.18658,
+          "visit_gap_days": 200.73,
+          "w1_brightening_mag": 1.89,
+          "w2_brightening_mag": 2.101,
+          "w1_before_mag": 11.202,
+          "w1_after_mag": 9.312,
+          "w2_before_mag": 10.191,
+          "w2_after_mag": 8.0895,
+          "before_exposures": 17,
+          "after_exposures": 10,
+          "earlier_baseline_visits": 5,
+          "next_mjd": 58745.22381,
+          "bright_at_next_visit": false
+        }
+      ]
+    },
+    "ztf": {
+      "raw_detections": 0,
+      "clean_detections": 0,
+      "series": []
+    }
+  },
+  "J192540.64+150746.0": {
+    "neowise": {
+      "raw_exposures": 321,
+      "clean_exposures": 249,
+      "visits": 20,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 1779,
+      "clean_detections": 1657,
+      "series": [
+        {
+          "oid": "1586206100004648",
+          "filter": "zr",
+          "nights": 26,
+          "events": []
+        },
+        {
+          "oid": "540115100028497",
+          "filter": "zg",
+          "nights": 177,
+          "events": [
+            {
+              "window_days_per_side": 90,
+              "split_mjd": 58987,
+              "brightening_mag": 2.87,
+              "nights_before": 5,
+              "nights_after": 44
+            }
+          ]
+        },
+        {
+          "oid": "540215100013926",
+          "filter": "zr",
+          "nights": 673,
+          "events": [
+            {
+              "window_days_per_side": 14,
+              "split_mjd": 59001,
+              "brightening_mag": 1.135,
+              "nights_before": 3,
+              "nights_after": 3
+            },
+            {
+              "window_days_per_side": 30,
+              "split_mjd": 59015,
+              "brightening_mag": 2.092,
+              "nights_before": 7,
+              "nights_after": 11
+            },
+            {
+              "window_days_per_side": 90,
+              "split_mjd": 58995,
+              "brightening_mag": 3.194,
+              "nights_before": 15,
+              "nights_after": 32
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "J192853.19+171456.5": {
+    "neowise": {
+      "raw_exposures": 258,
+      "clean_exposures": 41,
+      "visits": 5,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 0,
+      "clean_detections": 0,
+      "series": []
+    }
+  },
+  "J202234.16+404932.1": {
+    "neowise": {
+      "raw_exposures": 475,
+      "clean_exposures": 73,
+      "visits": 12,
+      "events": []
+    }
+  },
+  "J202431.01+421605.0": {
+    "neowise": {
+      "raw_exposures": 496,
+      "clean_exposures": 447,
+      "visits": 21,
+      "events": []
+    }
+  },
+  "J202506.69+392822.0": {
+    "neowise": {
+      "raw_exposures": 464,
+      "clean_exposures": 332,
+      "visits": 21,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 0,
+      "clean_detections": 0,
+      "series": []
+    }
+  },
+  "J202744.97+400631.0": {
+    "neowise": {
+      "raw_exposures": 452,
+      "clean_exposures": 399,
+      "visits": 21,
+      "events": []
+    }
+  },
+  "J203008.12+400055.3": {
+    "neowise": {
+      "raw_exposures": 461,
+      "clean_exposures": 353,
+      "visits": 21,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 2220,
+      "clean_detections": 1939,
+      "series": [
+        {
+          "oid": "1728114100006905",
+          "filter": "zg",
+          "nights": 34,
+          "events": []
+        },
+        {
+          "oid": "1728214100012054",
+          "filter": "zr",
+          "nights": 48,
+          "events": []
+        },
+        {
+          "oid": "729105200003401",
+          "filter": "zg",
+          "nights": 676,
+          "events": []
+        },
+        {
+          "oid": "729205200016823",
+          "filter": "zr",
+          "nights": 775,
+          "events": []
+        }
+      ]
+    }
+  },
+  "J203205.03+401107.5": {
+    "neowise": {
+      "raw_exposures": 463,
+      "clean_exposures": 331,
+      "visits": 21,
+      "events": []
+    },
+    "ztf": {
+      "raw_detections": 5,
+      "clean_detections": 1,
+      "series": [
+        {
+          "oid": "729205100002826",
+          "filter": "zr",
+          "nights": 1,
+          "events": []
+        }
+      ]
+    }
+  },
+  "J203737.96+423913.4": {
+    "neowise": {
+      "raw_exposures": 498,
+      "clean_exposures": 284,
+      "visits": 21,
+      "events": []
+    }
+  },
+  "J203803.29+423253.8": {
+    "neowise": {
+      "raw_exposures": 481,
+      "clean_exposures": 294,
+      "visits": 21,
+      "events": [
+        {
+          "before_mjd": 58063.96264,
+          "after_mjd": 58261.04865,
+          "visit_gap_days": 197.09,
+          "w1_brightening_mag": 2.359,
+          "w2_brightening_mag": 2.076,
+          "w1_before_mag": 11.699,
+          "w1_after_mag": 9.34,
+          "w2_before_mag": 10.07,
+          "w2_after_mag": 7.994,
+          "before_exposures": 9,
+          "after_exposures": 19,
+          "earlier_baseline_visits": 5,
+          "next_mjd": 58424.5638,
+          "bright_at_next_visit": true
+        }
+      ]
+    },
+    "ztf": {
+      "raw_detections": 0,
+      "clean_detections": 0,
+      "series": []
+    }
+  },
+  "J221558.86+600551.3": {
+    "neowise": {
+      "raw_exposures": 572,
+      "clean_exposures": 454,
+      "visits": 22,
+      "events": [
+        {
+          "before_mjd": 57578.91022,
+          "after_mjd": 57747.31967,
+          "visit_gap_days": 168.41,
+          "w1_brightening_mag": 1.286,
+          "w2_brightening_mag": 1.361,
+          "w1_before_mag": 11.834,
+          "w1_after_mag": 10.548,
+          "w2_before_mag": 9.642,
+          "w2_after_mag": 8.281,
+          "before_exposures": 23,
+          "after_exposures": 19,
+          "earlier_baseline_visits": 4,
+          "next_mjd": 57943.44766,
+          "bright_at_next_visit": true
+        }
+      ]
+    }
+  }
+}

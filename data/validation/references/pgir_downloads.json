@@ -1,0 +1,21 @@
+[
+  {
+    "file": "spicy105048_pgir_neighbors.csv",
+    "url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+pts_key%2C+tmcra%2C+tmcdec%2C+tmcjmag%2C+psfcontam%2C+meanmag%2C+minmag%2C+maxmag%2C+rmsmag+FROM+pgir_dr1.sources+WHERE+tmcra+BETWEEN+294.143006+AND+294.15000599999996+AND+tmcdec+BETWEEN+21.887204+AND+21.894204",
+    "sha256": "6471490dc1f846f166c11e0f5d033b3e000f8a49a7d1acd3ae43a0bd83e36b40",
+    "bytes": 68
+  },
+  {
+    "file": "gaia20eae_pgir_neighbors.csv",
+    "url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+pts_key%2C+tmcra%2C+tmcdec%2C+tmcjmag%2C+psfcontam%2C+meanmag%2C+minmag%2C+maxmag%2C+rmsmag+FROM+pgir_dr1.sources+WHERE+tmcra+BETWEEN+291.41570800000005+AND+291.422708+AND+tmcdec+BETWEEN+15.126083999999999+AND+15.133084",
+    "sha256": "ec1e14988c110f771765f8f4fcb73cfeea29e6a5e3155c11d0862e8c91e90feb",
+    "bytes": 225
+  },
+  {
+    "file": "gaia20eae_pgir_photometry.csv",
+    "url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+pts_key%2C+obsjd%2C+magpsf%2C+magpsferr%2C+magpsfstaterr%2C+magpsflim%2C+flags%2C+stackquadid+FROM+pgir_dr1.photometry+WHERE+pts_key%3D332356581",
+    "sha256": "21af992ed4e17a0e45f62e240db58df27a01736419902dbe3bc13e287e1ac613",
+    "bytes": 42442,
+    "separation_arcsec": 0.14706481626126242
+  }
+]

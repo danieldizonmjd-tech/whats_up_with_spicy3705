@@ -1,0 +1,20 @@
+[
+  {
+    "file": "2mass_30arcsec.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=fp_psc&spatial=Cone&objstr=137.479670+-48.662529&radius=30&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cj_m%2Ch_m%2Ck_m%2Cph_qual%2Ccc_flg%2Cbl_flg",
+    "bytes": 3150,
+    "sha256": "6e42f86e838d656526e261df9083f87f69fee9168868a5564e263c08806c9d93"
+  },
+  {
+    "file": "allwise_45arcsec.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=allwise_p3as_psd&spatial=Cone&objstr=137.479670+-48.662529&radius=45&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cw1mpro%2Cw2mpro%2Cw3mpro%2Ccc_flags%2Cext_flg",
+    "bytes": 3495,
+    "sha256": "2d44dfdf4f994cb76cb3fffff69362bada4250aec23e30a74997ee62622c267a"
+  },
+  {
+    "file": "irsa_vela_tables.csv",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name%2Cdescription+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%25vela%25%27",
+    "bytes": 165,
+    "sha256": "5b8316ca1bf92f82bbcd706a9f765a7ccad76b85feea220c293448f49e63a404"
+  }
+]

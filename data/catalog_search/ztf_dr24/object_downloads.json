@@ -1,0 +1,56 @@
+[
+  {
+    "batch": 1,
+    "targets": 450,
+    "status": "ok",
+    "file": "objects_001.tbl",
+    "request": "input_001.tbl",
+    "rows": 0,
+    "sha256": "da402c6f7c6fcd2a446cbf337132241801bf0f26dffd2f15c1ba2e82daee9810"
+  },
+  {
+    "batch": 2,
+    "targets": 450,
+    "status": "ok",
+    "file": "objects_002.tbl",
+    "request": "input_002.tbl",
+    "rows": 315,
+    "sha256": "d0a789183a367ae947f69f4a4eb06b8be3c84ca58548fd00aee9474fc862ee1f"
+  },
+  {
+    "batch": 3,
+    "targets": 450,
+    "status": "ok",
+    "file": "objects_003.tbl",
+    "request": "input_003.tbl",
+    "rows": 1290,
+    "sha256": "4d309887adcb0a27f361fd07bf52d96265a9decef78a7676cee5cf1d4760f734"
+  },
+  {
+    "batch": 4,
+    "targets": 450,
+    "status": "ok",
+    "file": "objects_004.tbl",
+    "request": "input_004.tbl",
+    "rows": 1551,
+    "sha256": "0920ab5e4e68cc4d8756c7dde624c65d7c44ffc460c64693aeb4e61efc31da33"
+  },
+  {
+    "batch": 5,
+    "targets": 450,
+    "status": "ok",
+    "file": "objects_005.tbl",
+    "request": "input_005.tbl",
+    "rows": 1467,
+    "sha256": "eed415c5397fdf6fcddfad0e675c6b96a66731131e90741495281d84e53547bf"
+  },
+  {
+    "batch": 6,
+    "targets": 98,
+    "status": "ok",
+    "file": "objects_006.tbl",
+    "request": "input_006.tbl",
+    "rows": 341,
+    "sha256": "af3520a4e252d621c25304951967cef564e70a30ff4dd21dad74559984ea8962"
+  }
+]

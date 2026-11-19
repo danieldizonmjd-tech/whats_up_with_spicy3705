@@ -1,0 +1,605 @@
+{
+  "gaia20eae": {
+    "independent_gaia_g": [
+      {
+        "phase": "baseline",
+        "mjd_tcb_range": [
+          58200,
+          58785
+        ],
+        "transits": 40,
+        "median_g": 19.22
+      },
+      {
+        "phase": "bright",
+        "mjd_tcb_range": [
+          59030,
+          59120
+        ],
+        "transits": 4,
+        "median_g": 15.17
+      },
+      {
+        "phase": "later",
+        "mjd_tcb_range": [
+          59700,
+          60500
+        ],
+        "transits": 24,
+        "median_g": 18.990000000000002
+      }
+    ],
+    "ztf_r_image_checks": [
+      {
+        "baseline": "gaia20eae_ztf_2019_baseline.fits",
+        "bright": "gaia20eae_ztf_2020_bright.fits",
+        "east_arcsec": -0.037,
+        "north_arcsec": -0.08,
+        "offset_arcsec": 0.088,
+        "aperture_gain_mag": {
+          "2.5": 4.418,
+          "3.5": 4.421,
+          "5.0": 4.577
+        },
+        "aperture_common_coverage": {
+          "2.5": 1.0,
+          "3.5": 1.0,
+          "5.0": 1.0
+        },
+        "distance_to_faint_gaia_neighbor_arcsec": 0.912
+      },
+      {
+        "baseline": "gaia20eae_ztf_2019_baseline.fits",
+        "bright": "gaia20eae_ztf_2020_bright_later.fits",
+        "east_arcsec": -0.011,
+        "north_arcsec": -0.024,
+        "offset_arcsec": 0.026,
+        "aperture_gain_mag": {
+          "2.5": 4.376,
+          "3.5": 4.372,
+          "5.0": 4.52
+        },
+        "aperture_common_coverage": {
+          "2.5": 1.0,
+          "3.5": 1.0,
+          "5.0": 1.0
+        },
+        "distance_to_faint_gaia_neighbor_arcsec": 0.964
+      },
+      {
+        "baseline": "gaia20eae_ztf_2023_baseline.fits",
+        "bright": "gaia20eae_ztf_2020_bright.fits",
+        "east_arcsec": -0.039,
+        "north_arcsec": -0.081,
+        "offset_arcsec": 0.09,
+        "aperture_gain_mag": {
+          "2.5": 4.342,
+          "3.5": 4.368,
+          "5.0": 4.471
+        },
+        "aperture_common_coverage": {
+          "2.5": 1.0,
+          "3.5": 1.0,
+          "5.0": 1.0
+        },
+        "distance_to_faint_gaia_neighbor_arcsec": 0.909
+      },
+      {
+        "baseline": "gaia20eae_ztf_2023_baseline.fits",
+        "bright": "gaia20eae_ztf_2020_bright_later.fits",
+        "east_arcsec": -0.014,
+        "north_arcsec": -0.026,
+        "offset_arcsec": 0.029,
+        "aperture_gain_mag": {
+          "2.5": 4.301,
+          "3.5": 4.319,
+          "5.0": 4.414
+        },
+        "aperture_common_coverage": {
+          "2.5": 1.0,
+          "3.5": 1.0,
+          "5.0": 1.0
+        },
+        "distance_to_faint_gaia_neighbor_arcsec": 0.961
+      }
+    ],
+    "ztf_field_comparison_stars": [
+      {
+        "east_arcsec": 7.0,
+        "north_arcsec": -10.0,
+        "measurements": [
+          {
+            "file": "gaia20eae_ztf_2020_bright.fits",
+            "mjd": 59025.3737616,
+            "gain_mag": 0.045,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "gaia20eae_ztf_2020_bright_later.fits",
+            "mjd": 59043.2767824,
+            "gain_mag": 0.052,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "gaia20eae_ztf_2023_baseline.fits",
+            "mjd": 60233.1419329,
+            "gain_mag": 0.033,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      },
+      {
+        "east_arcsec": -12.5,
+        "north_arcsec": -6.5,
+        "measurements": [
+          {
+            "file": "gaia20eae_ztf_2020_bright.fits",
+            "mjd": 59025.3737616,
+            "gain_mag": 0.066,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "gaia20eae_ztf_2020_bright_later.fits",
+            "mjd": 59043.2767824,
+            "gain_mag": 0.089,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "gaia20eae_ztf_2023_baseline.fits",
+            "mjd": 60233.1419329,
+            "gain_mag": 0.042,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      }
+    ],
+    "gaia_neighbor_separation_arcsec": 0.987
+  },
+  "spicy105048": {
+    "neowise_w2_image_checks": {
+      "peak": {
+        "east_arcsec": 0.098,
+        "north_arcsec": -0.176,
+        "offset_arcsec": 0.201,
+        "aperture_gain_mag": {
+          "5.0": 1.136,
+          "7.0": 1.135,
+          "9.0": 1.133
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 0.98,
+          "9.0": 0.988
+        }
+      },
+      "late": {
+        "east_arcsec": 0.236,
+        "north_arcsec": -0.001,
+        "offset_arcsec": 0.236,
+        "aperture_gain_mag": {
+          "5.0": 0.646,
+          "7.0": 0.687,
+          "9.0": 0.711
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 0.98,
+          "9.0": 0.988
+        }
+      },
+      "rebrightening": {
+        "east_arcsec": -0.177,
+        "north_arcsec": -0.206,
+        "offset_arcsec": 0.272,
+        "aperture_gain_mag": {
+          "5.0": 0.915,
+          "7.0": 0.946,
+          "9.0": 0.968
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 0.98,
+          "9.0": 0.988
+        }
+      }
+    },
+    "frames_by_phase": {
+      "baseline": [
+        {
+          "file": "J193635.15+215326.5_w2_baseline_75566a210.fits",
+          "mjd": 57669.23672157
+        },
+        {
+          "file": "J193635.15+215326.5_w2_before_neowiser.fits",
+          "mjd": 57672.11902771
+        }
+      ],
+      "peak": [
+        {
+          "file": "J193635.15+215326.5_w2_peak_86666a210.fits",
+          "mjd": 58032.66767637
+        },
+        {
+          "file": "J193635.15+215326.5_w2_peak_86693a125.fits",
+          "mjd": 58033.51867576
+        },
+        {
+          "file": "J193635.15+215326.5_w2_bright_neowiser.fits",
+          "mjd": 58032.92948318
+        }
+      ],
+      "late": [
+        {
+          "file": "J193635.15+215326.5_w2_late_97703a206.fits",
+          "mjd": 58393.80557877
+        },
+        {
+          "file": "J193635.15+215326.5_w2_after_neowiser.fits",
+          "mjd": 58394.06738535
+        }
+      ],
+      "rebrightening": [
+        {
+          "file": "J193635.15+215326.5_w2_rebrightening_54859r205.fits",
+          "mjd": 60220.57764662
+        },
+        {
+          "file": "J193635.15+215326.5_w2_rebrightening_54873r181.fits",
+          "mjd": 60221.03071465
+        }
+      ]
+    }
+  },
+  "spicy3705": {
+    "source": "J090955.14-483944.9",
+    "baseline_mjd": 59921.13790709,
+    "comparisons": [
+      {
+        "mjd": 60080.22441547,
+        "east_arcsec": -0.21,
+        "north_arcsec": -0.207,
+        "offset_arcsec": 0.295,
+        "aperture_gain_mag": {
+          "5.0": 1.485,
+          "7.0": 1.508,
+          "9.0": 1.53
+        },
+        "aperture_common_coverage": {
+          "5.0": 0.914,
+          "7.0": 0.919,
+          "9.0": 0.953
+        }
+      },
+      {
+        "mjd": 60288.889635515,
+        "east_arcsec": -0.113,
+        "north_arcsec": 0.231,
+        "offset_arcsec": 0.257,
+        "aperture_gain_mag": {
+          "5.0": 2.71,
+          "7.0": 2.718,
+          "9.0": 2.724
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 1.0,
+          "9.0": 1.0
+        }
+      },
+      {
+        "mjd": 60444.56869609,
+        "east_arcsec": -0.137,
+        "north_arcsec": 0.078,
+        "offset_arcsec": 0.158,
+        "aperture_gain_mag": {
+          "5.0": 2.811,
+          "7.0": 2.824,
+          "9.0": 2.827
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 1.0,
+          "9.0": 1.0
+        }
+      }
+    ],
+    "w2_field_comparison_stars": [
+      {
+        "east_arcsec": 2.0,
+        "north_arcsec": 16.0,
+        "measurements": [
+          {
+            "file": "J090955.14-483944.9_phase1_50525r018.fits",
+            "mjd": 60080.22441547,
+            "gain_mag": 0.096,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J090955.14-483944.9_phase2_56946r232.fits",
+            "mjd": 60288.889635515,
+            "gain_mag": 0.053,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J090955.14-483944.9_phase3_61787r041.fits",
+            "mjd": 60444.56869609,
+            "gain_mag": 0.194,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      },
+      {
+        "east_arcsec": 3.0,
+        "north_arcsec": -18.0,
+        "measurements": [
+          {
+            "file": "J090955.14-483944.9_phase1_50525r018.fits",
+            "mjd": 60080.22441547,
+            "gain_mag": -0.066,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J090955.14-483944.9_phase2_56946r232.fits",
+            "mjd": 60288.889635515,
+            "gain_mag": 0.079,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J090955.14-483944.9_phase3_61787r041.fits",
+            "mjd": 60444.56869609,
+            "gain_mag": 0.058,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      }
+    ],
+    "frames_by_phase": [
+      [
+        {
+          "file": "J090955.14-483944.9_phase0_45634r234.fits",
+          "mjd": 59921.00751289
+        },
+        {
+          "file": "J090955.14-483944.9_phase0_45638r192.fits",
+          "mjd": 59921.13790709
+        },
+        {
+          "file": "J090955.14-483944.9_phase0_45664r209.fits",
+          "mjd": 59921.98483233
+        }
+      ],
+      [
+        {
+          "file": "J090955.14-483944.9_phase1_50525r018.fits",
+          "mjd": 60080.06212338
+        },
+        {
+          "file": "J090955.14-483944.9_phase1_50535r042.fits",
+          "mjd": 60080.38670756
+        }
+      ],
+      [
+        {
+          "file": "J090955.14-483944.9_phase2_56946r232.fits",
+          "mjd": 60288.050351
+        },
+        {
+          "file": "J090955.14-483944.9_phase2_56964r207.fits",
+          "mjd": 60288.63152139
+        },
+        {
+          "file": "J090955.14-483944.9_phase2_56980r201.fits",
+          "mjd": 60289.14774964
+        },
+        {
+          "file": "J090955.14-483944.9_phase2_56986r232.fits",
+          "mjd": 60289.34194002
+        }
+      ],
+      [
+        {
+          "file": "J090955.14-483944.9_phase3_61787r041.fits",
+          "mjd": 60443.86349877
+        },
+        {
+          "file": "J090955.14-483944.9_phase3_61809r016.fits",
+          "mjd": 60444.56869609
+        },
+        {
+          "file": "J090955.14-483944.9_phase3_61823r040.fits",
+          "mjd": 60445.01756287
+        }
+      ]
+    ]
+  },
+  "spicy102351": {
+    "source": "J192453.23+134830.6",
+    "baseline_mjd": 59684.05019218,
+    "comparisons": [
+      {
+        "mjd": 59848.36527462,
+        "east_arcsec": -0.148,
+        "north_arcsec": -0.031,
+        "offset_arcsec": 0.151,
+        "aperture_gain_mag": {
+          "5.0": 1.521,
+          "7.0": 1.465,
+          "9.0": 1.393
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 1.0,
+          "9.0": 0.996
+        }
+      },
+      {
+        "mjd": 60051.45819002,
+        "east_arcsec": -0.296,
+        "north_arcsec": 0.217,
+        "offset_arcsec": 0.367,
+        "aperture_gain_mag": {
+          "5.0": 2.607,
+          "7.0": 2.548,
+          "9.0": 2.467
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 1.0,
+          "9.0": 0.996
+        }
+      },
+      {
+        "mjd": 60215.397350925,
+        "east_arcsec": -0.139,
+        "north_arcsec": 0.041,
+        "offset_arcsec": 0.145,
+        "aperture_gain_mag": {
+          "5.0": 1.377,
+          "7.0": 1.329,
+          "9.0": 1.268
+        },
+        "aperture_common_coverage": {
+          "5.0": 1.0,
+          "7.0": 1.0,
+          "9.0": 0.996
+        }
+      }
+    ],
+    "w2_field_comparison_stars": [
+      {
+        "east_arcsec": 18.0,
+        "north_arcsec": 21.0,
+        "measurements": [
+          {
+            "file": "J192453.23+134830.6_phase1_43387r193.fits",
+            "mjd": 59848.36527462,
+            "gain_mag": 0.027,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J192453.23+134830.6_phase2_49622r081.fits",
+            "mjd": 60051.45819002,
+            "gain_mag": 0.011,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J192453.23+134830.6_phase3_54691r104.fits",
+            "mjd": 60215.397350925,
+            "gain_mag": -0.027,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      },
+      {
+        "east_arcsec": 26.0,
+        "north_arcsec": -6.5,
+        "measurements": [
+          {
+            "file": "J192453.23+134830.6_phase1_43387r193.fits",
+            "mjd": 59848.36527462,
+            "gain_mag": 0.038,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J192453.23+134830.6_phase2_49622r081.fits",
+            "mjd": 60051.45819002,
+            "gain_mag": 0.039,
+            "aperture_common_coverage": 1.0
+          },
+          {
+            "file": "J192453.23+134830.6_phase3_54691r104.fits",
+            "mjd": 60215.397350925,
+            "gain_mag": 0.052,
+            "aperture_common_coverage": 1.0
+          }
+        ]
+      }
+    ],
+    "frames_by_phase": [
+      [
+        {
+          "file": "J192453.23+134830.6_phase0_38358r083.fits",
+          "mjd": 59683.72369759
+        },
+        {
+          "file": "J192453.23+134830.6_phase0_38368r059.fits",
+          "mjd": 59684.05019218
+        },
+        {
+          "file": "J192453.23+134830.6_phase0_38388r058.fits",
+          "mjd": 59684.70292662
+        }
+      ],
+      [
+        {
+          "file": "J192453.23+134830.6_phase1_43387r193.fits",
+          "mjd": 59847.77837472
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43399r110.fits",
+          "mjd": 59848.16917448
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43401r170.fits",
+          "mjd": 59848.23488072
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43405r170.fits",
+          "mjd": 59848.36527462
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43409r110.fits",
+          "mjd": 59848.4951592
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43413r170.fits",
+          "mjd": 59848.62606242
+        },
+        {
+          "file": "J192453.23+134830.6_phase1_43421r169.fits",
+          "mjd": 59848.88685027
+        }
+      ],
+      [
+        {
+          "file": "J192453.23+134830.6_phase2_49622r081.fits",
+          "mjd": 60050.74344207
+        },
+        {
+          "file": "J192453.23+134830.6_phase2_49632r057.fits",
+          "mjd": 60051.06840854
+        },
+        {
+          "file": "J192453.23+134830.6_phase2_49644r057.fits",
+          "mjd": 60051.45819002
+        },
+        {
+          "file": "J192453.23+134830.6_phase2_49652r057.fits",
+          "mjd": 60051.71808735
+        },
+        {
+          "file": "J192453.23+134830.6_phase2_49656r057.fits",
+          "mjd": 60051.84797206
+        }
+      ],
+      [
+        {
+          "file": "J192453.23+134830.6_phase3_54691r104.fits",
+          "mjd": 60215.13840948
+        },
+        {
+          "file": "J192453.23+134830.6_phase3_54693r169.fits",
+          "mjd": 60215.20309707
+        },
+        {
+          "file": "J192453.23+134830.6_phase3_54705r169.fits",
+          "mjd": 60215.59160478
+        },
+        {
+          "file": "J192453.23+134830.6_phase3_54717r169.fits",
+          "mjd": 60215.98011259
+        }
+      ]
+    ]
+  }
+}

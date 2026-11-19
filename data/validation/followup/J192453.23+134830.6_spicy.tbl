@@ -1,0 +1,35 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                 1
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 14:06:14'
+\DATABASE= 'SPICY Catalog (spicy)'
+\EQUINOX = 'J2000'
+\SKYAREA = 'within 2 arcsec of  ra=291.22170 dec=+13.80857 Eq J2000 '
+\StatusFile = '/workspace/TMP_tlghlX_3081211/Gator/irsa/3081211/log.3081211.html'
+\SQL     = 'WHERE (no constraints) 
+\SQL     = 'SELECT (6 column names follow in next row.)'
+\ 
+\ spicy 
+\ ___ Candidate YSO designation
+\ ra (deg) 
+\ ___ Right Ascension (ICRS)
+\ dec (deg) 
+\ ___ Declination (ICRS)
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ class 
+\ ___ YSO class
+\ dist (arcsec) 
+\ ___ Distance between the target position and each source in arcsec.
+\ angle (deg) 
+\ ___ Position Angle in degree.
+\ 
+|                spicy|         ra|        dec|          clon|          clat|      class|           dist|       angle|
+|                 long|     double|     double|          char|          char|       char|         double|      double|
+|                     |        deg|        deg|              |              |           |         arcsec|         deg|
+|                 null|       null|       null|          null|          null|       null|           null|        null|
+                102351  291.221697   13.808571   19h24m53.21s   13d48m30.86s     ClassII        0.011082   288.944981 

@@ -1,0 +1,54 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                12
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 16:58:35'
+\DATABASE= 'Vela-Carina Archive (<a href='/data/SPITZER/GLIMPSE/gator_docs/GLIMPSE_colDescriptions.html' target='doc'>more complete, less reliable</a>) (velcara)'
+\EQUINOX = 'J2000'
+\SKYAREA = 'within 45 arcsec of  ra=137.47967 dec=-48.66253 Eq J2000 '
+\StatusFile = '/workspace/TMP_HOWcdj_1196743/Gator/irsa/1196743/log.1196743.html'
+\SQL     = 'WHERE (no constraints) 
+\SQL     = 'SELECT (10 column names follow in next row.)'
+\ 
+\ designation 
+\ ___ Vela-Carina source designation name
+\ ra (deg) 
+\ ___ Right ascension J2000
+\ dec (deg) 
+\ ___ Declination J2000
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ mag3_6 (mag) 
+\ ___ 3.6um IRAC (Band 1) magnitude
+\ mag4_5 (mag) 
+\ ___ 4.5um IRAC (Band 2) magnitude
+\ mag5_8 (mag) 
+\ ___ 5.8um IRAC (Band 3) magnitude
+\ mag8_0 (mag) 
+\ ___ 8.0um IRAC (Band 4) magnitude
+\ sqf_4_5 
+\ ___ Source Quality Flag for 4.5um IRAC (Band 2) (see footnote 1 for more info)
+\ dist (arcsec) 
+\ ___ Distance between the target position and each source in arcsec.
+\ angle (deg) 
+\ ___ Position Angle in degree.
+\ 
+|               designation|         ra|        dec|          clon|          clat| mag3_6| mag4_5| mag5_8| mag8_0|   sqf_4_5|           dist|       angle|
+|                      char|     double|     double|          char|          char| double| double| double| double|       int|         double|      double|
+|                          |        deg|        deg|              |              |    mag|    mag|    mag|    mag|          |         arcsec|         deg|
+|                      null|       null|       null|          null|          null|   null|   null|   null|   null|      null|           null|        null|
+  SSTVELA G270.0054-00.4813  137.479737  -48.662540   09h09m55.14s  -48d39m45.14s  11.015  10.589  10.203   9.406      16384        0.163334   102.733476 
+  SSTVELA G270.0048-00.4788  137.481779  -48.660420   09h09m55.63s  -48d39m37.51s  14.310  13.939    null    null      16384        9.102073    33.433330 
+  SSTVELA G270.0010-00.4831  137.473056  -48.660550   09h09m53.53s  -48d39m37.98s  15.257    null    null    null       null       17.266847   294.379260 
+  SSTVELA G270.0026-00.4773  137.481185  -48.657811   09h09m55.48s  -48d39m28.12s  12.852  12.531  12.672  13.000      16384       17.366166    11.973140 
+  SSTVELA G270.0097-00.4841  137.481060  -48.667620   09h09m55.45s  -48d40m03.43s  13.143  12.845  13.112  12.094      16384       18.619656   169.776502 
+  SSTVELA G270.0098-00.4878  137.477090  -48.670202   09h09m54.50s  -48d40m12.73s  12.893  12.832  12.527  13.248      16384       28.292199   192.521099 
+  SSTVELA G270.0003-00.4893  137.465498  -48.664253   09h09m51.72s  -48d39m51.31s  13.701  13.561    null    null          0       34.263373   259.564747 
+  SSTVELA G269.9947-00.4819  137.467970  -48.655070   09h09m52.31s  -48d39m18.25s  12.828  12.552    null    null      16384       38.669230   313.983447 
+  SSTVELA G269.9992-00.4914  137.462152  -48.664895   09h09m50.92s  -48d39m53.62s  11.464  11.372  11.180  11.357      16384       42.514114   258.441090 
+  SSTVELA G270.0172-00.4790  137.494428  -48.669573   09h09m58.66s  -48d40m10.46s  15.508    null    null    null       null       43.290710   125.857069 
+  SSTVELA G269.9989-00.4708  137.484626  -48.650682   09h09m56.31s  -48d39m02.46s  11.079  11.068  10.997  11.088      16384       44.251130    15.448167 
+  SSTVELA G270.0145-00.4896  137.479888  -48.674822   09h09m55.17s  -48d40m29.36s  13.548  13.417    null    null          0       44.254235   179.329037 

@@ -1,0 +1,6 @@
+{
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cref_epoch%2Cphot_g_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C137.47967%2C-48.662529%2C0.03%29%29%3D1+AND+phot_g_mean_mag%3C18+ORDER+BY+phot_g_mean_mag",
+  "file": "gaia_offset_field.csv",
+  "sha256": "0b2102318dd0d05be230fee9856f8b444f99d12c4a52d7dca0c926e56931f459",
+  "rows": 13
+}

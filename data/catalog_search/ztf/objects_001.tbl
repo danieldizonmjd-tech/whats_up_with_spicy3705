@@ -1,0 +1,40 @@
+\                                                                               
+\fixlen = T
+\RowsRetrieved =                 0
+\ORIGIN  = 'IPAC Infrared Science Archive (IRSA), Caltech/JPL'
+\SIMULATED_TABLE  = 'n'
+\DATETIME= '2026-11-13 14:07:39'
+\DATABASE= 'ZTF DR24 Objects (ztf_objects_dr24)'
+\EQUINOX = 'J2000'
+\NOTE    = 'Column names with suffix _01 are from the input file input_001.tbl_382256833.'
+\NOTE    = 'Column cntr_01 is a sequential counter added to ID each row in the user input file input_001.tbl_382256833.'
+\NOTE    = 'dist_x is the distance in arcsec between each input source and its potential match in the ZTF DR24 Objects.'
+\NOTE    = 'pang_x is position angle, measured eastward from north, between the input source and potential match in the ZTF DR24 Objects. 
+\NOTE    = 'Output rows are ordered by increasing cntr_01, and for each cntr_01 by increasing dist_x.'
+\StatusFile = '/workspace/TMP_Yn7fU2_3097532/Gator/irsa/3097532/log.3097532.html'
+\SQL     = 'WHERE  (A.cntr_01 = B.cntr_x) and (((B.x-A.x_01)*(B.x-A.x_01)+(B.y-A.y_01)*(B.y-A.y_01)+(B.z-A.z_01)*(B.z-A.z_01)) '
+\ Cont.  = '<= 9.40177221556549239e-11d) ' 
+\SQL     = 'SELECT (11 column names follow in next row.)'
+\Upload   = 'file=input_001.tbl_382256833 radius=2 unit=arcsec'
+\ 
+\ cntr_01 
+\ ___ entry counter (key) number (unique within table)
+\ oid 
+\ ___ Unique object identifier
+\ ra (deg) 
+\ ___ Object Right Ascension
+\ dec (deg) 
+\ ___ Object Declination
+\ clon 
+\ ___ Right ascention in Sexagesimal format.
+\ clat 
+\ ___ Declination in Sexagesimal format.
+\ filtercode 
+\ ___ Filter code (zg, zr, zi)
+\ ngoodobs 
+\ ___ Number of epochal detections that were not flagged or masked due to bad pixels
+\ 
+|      cntr_01|        dist_x|        pang_x|               ra_01|              dec_01| input_id_01|                oid|          ra|         dec|          clon|          clat| filtercode| ngoodobs|
+|         long|        double|        double|              double|              double|         int|               long|      double|      double|          char|          char|       char|      int|
+|             |        arcsec|           deg|                    |                    |            |                   |         deg|         deg|              |              |           |         |
+|         null|          null|          null|                null|                null|        null|               null|        null|        null|          null|          null|       null|     null|

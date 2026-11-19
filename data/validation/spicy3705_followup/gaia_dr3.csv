@@ -1,0 +1,2 @@
+source_id,ra,dec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,has_epoch_photometry,phot_variable_flag,has_xp_continuous
+5326780412307523328,137.4796878381181,-48.66252132118955,20.282034,21.129904,18.72371,false,NOT_AVAILABLE,false

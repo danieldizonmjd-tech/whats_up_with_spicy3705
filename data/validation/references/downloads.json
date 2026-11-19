@@ -1,0 +1,67 @@
+[
+  {
+    "file": "gaia_science_alerts.csv",
+    "url": "https://gsaweb.ast.cam.ac.uk/alerts/alerts.csv",
+    "bytes": 3959851,
+    "sha256": "24babf44f90a70dbaa7063f00d45f9b691bc6f2390c20d8e2668ec80762bb1a0"
+  },
+  {
+    "file": "gaia20eae_lightcurve.csv",
+    "url": "https://gsaweb.ast.cam.ac.uk/alerts/alert/Gaia20eae/lightcurve.csv",
+    "bytes": 7495,
+    "sha256": "d3c7159c17b755d7f3f5a731eb7071c46bc91dd2a3efc2367dc8161b2baaab9f"
+  },
+  {
+    "file": "gaia20eae_followup.tbl",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F927%2F125%2Ftable1&-out.all=1&-out.max=unlimited",
+    "bytes": 706,
+    "sha256": "d9f01e03e6255103f51dac0f154f2d4ef234611c8eb59839d06fbad5ca4f2877"
+  },
+  {
+    "file": "gaia20eae_gaia_dr3_neighbors.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=291.419208+%2B15.129584&-c.rs=12&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=30",
+    "bytes": 2730,
+    "sha256": "8d4d5b496bb240149ad9881e2ccf7a7f3773655552363c37b3d00c74116ed1c2"
+  },
+  {
+    "file": "oh_fuors_table1_mrt.txt",
+    "url": "https://content.cld.iop.org/journals/0004-637X/987/1/23/revision1/apjadd25ft1_mrt.txt",
+    "bytes": 115913,
+    "sha256": "bc5b0410d574f86f8eab4ae150317be8ae824d0bb32b7603b5476c8b671dab6c"
+  },
+  {
+    "file": "gaia20eae_alerce_probabilities.json",
+    "url": "https://api.alerce.online/ztf/v1/objects/ZTF19ablttxs/probabilities",
+    "bytes": 19692,
+    "sha256": "58b299e4b8cfbb7f9cf63072729f34d753f81528bab3a13c648575cc9bb02165"
+  },
+  {
+    "file": "gaia20eae_ztf_2019_baseline.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019/0621/376817/ztf_20190621376817_000540_zr_c15_o_q1_sciimg.fits?center=291.419208,15.129584&size=81arcsec&gzip=false",
+    "bytes": 51840,
+    "sha256": "f5d81f47eb49954ccf6afd50050de85a797d6a8f5929b022221ca32b916e81d9"
+  },
+  {
+    "file": "gaia20eae_ztf_2020_rise.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020/0528/442674/ztf_20200528442674_000540_zr_c15_o_q1_sciimg.fits?center=291.419208,15.129584&size=81arcsec&gzip=false",
+    "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "file": "gaia20eae_ztf_2020_bright.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020/0625/373762/ztf_20200625373762_000540_zr_c15_o_q1_sciimg.fits?center=291.419208,15.129584&size=81arcsec&gzip=false",
+    "bytes": 51840,
+    "sha256": "cd76ed38d6228a07ef984ba2ae0858898e3186c60a2f2d6d62ab549bde495d2f"
+  },
+  {
+    "file": "gaia20eae_ztf_2020_bright_later.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020/0713/276782/ztf_20200713276782_000540_zr_c15_o_q1_sciimg.fits?center=291.419208,15.129584&size=81arcsec&gzip=false",
+    "bytes": 51840,
+    "sha256": "a39f8515a6d8cf0016ecf5971c5e59de0d3c8e385162053d785b0ca6c7760dad"
+  },
+  {
+    "file": "gaia20eae_ztf_2023_baseline.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2023/1016/141921/ztf_20231016141921_000540_zr_c15_o_q1_sciimg.fits?center=291.419208,15.129584&size=81arcsec&gzip=false",
+    "bytes": 51840,
+    "sha256": "57158f4607819516e537df0531bfcbe56f4dc05b045e276844a42205ef2079c5"
+  }
+]

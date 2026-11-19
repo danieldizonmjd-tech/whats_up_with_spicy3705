@@ -1,0 +1,71 @@
+{
+  "crossmatch_center": {
+    "ra_deg": 137.47967,
+    "dec_deg": -48.662529,
+    "catalog": "2MASS J09095512-4839451"
+  },
+  "acquisition_geometry": {
+    "target_source_id": "5326780412307523328",
+    "offset_source_id": "5326780038647145728",
+    "epoch": "2027-04-01T00:00:00.000",
+    "target_ra_deg": 137.479647723868,
+    "target_dec_deg": -48.66251616631035,
+    "offset_ra_deg": 137.46205512453747,
+    "offset_dec_deg": -48.66487461397633,
+    "offset_star_gaia_g": 15.374866,
+    "offset_star_ruwe": 0.95264894,
+    "separation_arcsec": 42.68322703811529,
+    "target_to_offset_east_arcsec": -41.82928259603712,
+    "target_to_offset_north_arcsec": -8.49523330305436
+  },
+  "vista_vvvx_photometry": [
+    {
+      "date_utc": "2019-04-14T00:13:32.4405",
+      "filter": "J",
+      "magnitude_vega": 16.672438285299492,
+      "aperture": 3,
+      "flux_error_mag": 0.012801238439177774,
+      "zeropoint_error_mag": 0.02,
+      "classification_flag": 1,
+      "match_separation_arcsec": 0.07323160556748459,
+      "nearest_other_catalog_source_arcsec": 9.091290390198505,
+      "catalog_product": "ADP.2021-03-12T18:15:24.117"
+    },
+    {
+      "date_utc": "2019-04-26T03:00:33.7942",
+      "filter": "Ks",
+      "magnitude_vega": 13.635830121793454,
+      "aperture": 3,
+      "flux_error_mag": 0.012896399143187989,
+      "zeropoint_error_mag": 0.019,
+      "classification_flag": -1,
+      "match_separation_arcsec": 0.04271918742423124,
+      "nearest_other_catalog_source_arcsec": 9.08385846480212,
+      "catalog_product": "ADP.2021-03-12T18:13:05.072"
+    },
+    {
+      "date_utc": "2019-04-27T02:40:06.0435",
+      "filter": "Ks",
+      "magnitude_vega": 13.69396011779747,
+      "aperture": 3,
+      "flux_error_mag": 0.009545460319894967,
+      "zeropoint_error_mag": 0.015,
+      "classification_flag": -1,
+      "match_separation_arcsec": 0.08906964171815229,
+      "nearest_other_catalog_source_arcsec": 9.042645133098672,
+      "catalog_product": "ADP.2021-03-12T18:13:06.499"
+    },
+    {
+      "date_utc": "2019-04-27T02:40:39.4261",
+      "filter": "Ks",
+      "magnitude_vega": 13.68644858207493,
+      "aperture": 3,
+      "flux_error_mag": 0.008871813648166329,
+      "zeropoint_error_mag": 0.019,
+      "classification_flag": -1,
+      "match_separation_arcsec": 0.12422260903776164,
+      "nearest_other_catalog_source_arcsec": 9.032354253225362,
+      "catalog_product": "ADP.2021-03-12T18:13:06.500"
+    }
+  ]
+}

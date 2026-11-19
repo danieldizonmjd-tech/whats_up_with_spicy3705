@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://decaps.legacysurvey.org/viewer/fits-cutout?ra=137.47967&dec=-48.662529&layer=decaps2&pixscale=0.263&size=500&bands=i",
+    "file": "decaps2_i_finding_cutout.fits",
+    "sha256": "dd329ac1c4c464985bc6a3c5529a11c7463740a695f5cf6a75add10559c9b72b",
+    "download_sha256": "a45d43f155017e88a9b825c503c51d716a386c475f7722bb51750668b065526b",
+    "x": 249.5,
+    "y": 249.49999999995197,
+    "shape": [
+      500,
+      500
+    ]
+  },
+  {
+    "url": "https://decaps.legacysurvey.org/viewer/fits-cutout?ra=137.47967&dec=-48.662529&layer=decaps2&pixscale=0.263&size=500&bands=z",
+    "file": "decaps2_z_finding_cutout.fits",
+    "sha256": "22005f653f80b53c6c96b434341175c47eba6d680870aa48daa7b4555eeb9238",
+    "download_sha256": "b9c5e2aae369e422093aca01f6c6bec0c511ce08110e88e734939e7458851cdb",
+    "x": 249.5,
+    "y": 249.49999999995197,
+    "shape": [
+      500,
+      500
+    ]
+  },
+  {
+    "url": "https://decaps.legacysurvey.org/viewer/fits-cutout?ra=137.4620921238928&dec=-48.664885964935046&layer=decaps2&pixscale=0.263&size=500&bands=z",
+    "file": "decaps2_z_offset_cutout.fits",
+    "sha256": "07794bad6cf5ebc65096ebcd6591df159e4662ccf9262ffad2d3850ec5a53417",
+    "download_sha256": "07794bad6cf5ebc65096ebcd6591df159e4662ccf9262ffad2d3850ec5a53417",
+    "x": 249.5000000018143,
+    "y": 249.49999999924893,
+    "shape": [
+      500,
+      500
+    ]
+  }
+]

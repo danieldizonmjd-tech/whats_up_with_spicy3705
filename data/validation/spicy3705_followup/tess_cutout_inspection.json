@@ -1,0 +1,74 @@
+[
+  {
+    "sector": 62,
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=137.47967&dec=-48.662529&y=11&x=11&sector=62",
+    "zip_sha256": "ec137b8f7fc85fbb284f69fc124b0f263123c37431983eff2ac7d015ad656edf",
+    "bytes": 26982982,
+    "good_cadences": 10811,
+    "first_tdb": "2023-02-12T22:41:44.591",
+    "last_tdb": "2023-03-10T15:42:12.570",
+    "pixel_xy": [
+      5.728472610023427,
+      5.1236867472938386
+    ],
+    "center_pixel_median_flux": 188.1441650390625,
+    "local_peaks": [
+      {
+        "pixel_xy": [
+          6,
+          7
+        ],
+        "offset_arcsec": 38.8651805415257,
+        "median_pixel_flux": 229.70314025878906
+      },
+      {
+        "pixel_xy": [
+          6,
+          3
+        ],
+        "offset_arcsec": 44.11335044005864,
+        "median_pixel_flux": 878.6307373046875
+      },
+      {
+        "pixel_xy": [
+          3,
+          5
+        ],
+        "offset_arcsec": 56.597312012667366,
+        "median_pixel_flux": 183.0325164794922
+      }
+    ]
+  },
+  {
+    "sector": 63,
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=137.47967&dec=-48.662529&y=11&x=11&sector=63",
+    "zip_sha256": "9326c9a1064372bdb738ca14ce71a6f775de9c9d57f6243f260a8058988a2321",
+    "bytes": 27861382,
+    "good_cadences": 10942,
+    "first_tdb": "2023-03-10T20:55:29.372",
+    "last_tdb": "2023-04-06T09:35:09.067",
+    "pixel_xy": [
+      5.136139473509047,
+      5.221280491035772
+    ],
+    "center_pixel_median_flux": 198.86312866210938,
+    "local_peaks": [
+      {
+        "pixel_xy": [
+          6,
+          7
+        ],
+        "offset_arcsec": 40.714811548064,
+        "median_pixel_flux": 225.6329803466797
+      },
+      {
+        "pixel_xy": [
+          6,
+          3
+        ],
+        "offset_arcsec": 47.83624869984344,
+        "median_pixel_flux": 542.2388305664062
+      }
+    ]
+  }
+]

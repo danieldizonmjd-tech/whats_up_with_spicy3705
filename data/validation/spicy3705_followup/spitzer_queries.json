@@ -1,0 +1,14 @@
+[
+  {
+    "file": "spitzer_vela_catalog.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=velcarc&spatial=Cone&objstr=137.479670+-48.662529&radius=45&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cmag3_6%2Cmag4_5%2Cmag5_8%2Cmag8_0%2Csqf_4_5",
+    "sha256": "eefe1ece251548cb50d6b856ba54569ba2d2b386f0a90a68449327934cc6b796",
+    "rows": 10
+  },
+  {
+    "file": "spitzer_vela_archive.tbl",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=velcara&spatial=Cone&objstr=137.479670+-48.662529&radius=45&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cmag3_6%2Cmag4_5%2Cmag5_8%2Cmag8_0%2Csqf_4_5",
+    "sha256": "1b2423b38f47302ef10ea3babdccc1e18dd670eee3ce9af339ed79ef6c15239a",
+    "rows": 12
+  }
+]

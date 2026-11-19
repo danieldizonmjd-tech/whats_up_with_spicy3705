@@ -1,0 +1,306 @@
+[
+  {
+    "target": "J101215.34-572750.8",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=153.063938+-57.464104&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J101215.34-572750.8_spicy.tbl",
+    "bytes": 1529,
+    "sha256": "b04dff75c7e7238dd98034d36252ec27db2e3c7dd2561c1c13dc76d5de63ad20",
+    "objects": [
+      {
+        "spicy": "5667",
+        "ra": "153.063938",
+        "dec": "-57.464104",
+        "clon": "10h12m15.35s",
+        "clat": "-57d27m50.77s",
+        "class": "FS",
+        "dist": "0.015057",
+        "angle": "195.051561"
+      }
+    ]
+  },
+  {
+    "target": "J101215.34-572750.8",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C153.063938%2C-57.464104%2C0.001666666667%29%29%3D1",
+    "file": "J101215.34-572750.8_simbad.csv",
+    "bytes": 75,
+    "sha256": "8052fce8a3dd623e5d235606f125ae549bc826d3e6e9d8c42ff7c212c891dbef"
+  },
+  {
+    "target": "J101215.34-572750.8",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=153.063938+-57.464104&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J101215.34-572750.8_vsx.tsv",
+    "bytes": 2315,
+    "sha256": "cf9d5650e5aec6f59445bf5bcce5f0e6316146280a8c25c21dcbbfc61c406b0b"
+  },
+  {
+    "target": "J101215.34-572750.8",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=153.063938+-57.464104&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J101215.34-572750.8_gaia.tsv",
+    "bytes": 2645,
+    "sha256": "c91cacc8779b15c23248ac7611d402973a1b5eb60576040639de7e1b817f84bd"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=137.479737+-48.66254&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J090955.14-483944.9_spicy.tbl",
+    "bytes": 1529,
+    "sha256": "041c4033c4696d7aee1b62714e2bc91563a7a0bd672283be742779f7f8f9b8a6",
+    "objects": [
+      {
+        "spicy": "3705",
+        "ra": "137.479737",
+        "dec": "-48.662540",
+        "clon": "09h09m55.14s",
+        "clat": "-48d39m45.14s",
+        "class": "ClassI",
+        "dist": "0.006873",
+        "angle": "269.999999"
+      }
+    ]
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C137.479737%2C-48.66254%2C0.001666666667%29%29%3D1",
+    "file": "J090955.14-483944.9_simbad.csv",
+    "bytes": 74,
+    "sha256": "2a930a561f5232a5d19d5641bba96e6a9e51382f567f9d6b8d2e0d59eb20ad13"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=137.479737+-48.66254&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J090955.14-483944.9_vsx.tsv",
+    "bytes": 2081,
+    "sha256": "d07761267f0b91e97afc524a3590751af568d298439cc6cbe91503584db7eb24"
+  },
+  {
+    "target": "J090955.14-483944.9",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=137.479737+-48.66254&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J090955.14-483944.9_gaia.tsv",
+    "bytes": 2644,
+    "sha256": "f19f963f04f628f3498d5be7663c0a4ff88fb8bb407b8e8e74bc8d4e07026f0a"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=291.221697+13.808571&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J192453.23+134830.6_spicy.tbl",
+    "bytes": 1529,
+    "sha256": "da7060c7a55e70ae2ac1ec47c36e84137c04ba3fe613efb4075296e651aca323",
+    "objects": [
+      {
+        "spicy": "102351",
+        "ra": "291.221697",
+        "dec": "13.808571",
+        "clon": "19h24m53.21s",
+        "clat": "13d48m30.86s",
+        "class": "ClassII",
+        "dist": "0.011082",
+        "angle": "288.944981"
+      }
+    ]
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C291.221697%2C13.808571%2C0.001666666667%29%29%3D1",
+    "file": "J192453.23+134830.6_simbad.csv",
+    "bytes": 74,
+    "sha256": "95731a7814eea5f6429ebb90bde6c46de11836683c13b84cb864c35549eb4262"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=291.221697+13.808571&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J192453.23+134830.6_vsx.tsv",
+    "bytes": 2081,
+    "sha256": "4090f97c3f9b42e49adb96b5ce313afbbf25cc107fa439a0124b11dc66ee85bc"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=291.221697+13.808571&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J192453.23+134830.6_gaia.tsv",
+    "bytes": 2732,
+    "sha256": "b767dd2b8e574d91da0d078558eb21ed03d27283f29171a790d4f11b3773efca"
+  },
+  {
+    "target": "J192453.23+134830.6",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=291.22169700+13.80857100+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J192453.23+134830.6.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J190113.16+045734.4",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=285.304714+4.95958&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J190113.16+045734.4_spicy.tbl",
+    "bytes": 1528,
+    "sha256": "84a9caaef2da50025754e4f389645ae1fb1cf445db321f7a5dc541db0a4a6715",
+    "objects": [
+      {
+        "spicy": "96741",
+        "ra": "285.304714",
+        "dec": "4.959580",
+        "clon": "19h01m13.13s",
+        "clat": "04d57m34.49s",
+        "class": "ClassII",
+        "dist": "0.014416",
+        "angle": "90.000000"
+      }
+    ]
+  },
+  {
+    "target": "J190113.16+045734.4",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C285.304714%2C4.95958%2C0.001666666667%29%29%3D1",
+    "file": "J190113.16+045734.4_simbad.csv",
+    "bytes": 203,
+    "sha256": "562ac3d4863abb72b99aa385172715e40ba0988490101a9fdac0e055854198cd"
+  },
+  {
+    "target": "J190113.16+045734.4",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=285.304714+4.95958&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J190113.16+045734.4_vsx.tsv",
+    "bytes": 2079,
+    "sha256": "7b1a86fbac66ddd312728e78c9a840e02884603662d4c927f7acd7b0d02eed7b"
+  },
+  {
+    "target": "J190113.16+045734.4",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=285.304714+4.95958&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J190113.16+045734.4_gaia.tsv",
+    "bytes": 2399,
+    "sha256": "9f733524d6eeb0c168b19d6c3b15bce8c1cc86ec426ef064f19e4cc71c67cd3b"
+  },
+  {
+    "target": "J190113.16+045734.4",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=285.30471400+4.95958000+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J190113.16+045734.4.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J191041.42+081113.7",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=287.67276+8.187101&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J191041.42+081113.7_spicy.tbl",
+    "bytes": 1528,
+    "sha256": "78fabdd83ecaaf7cb272dccf6d9d841f7abe8658ad2a49186e6c24d4bf6d6852",
+    "objects": [
+      {
+        "spicy": "99125",
+        "ra": "287.672760",
+        "dec": "8.187101",
+        "clon": "19h10m41.46s",
+        "clat": "08d11m13.56s",
+        "class": "ClassII",
+        "dist": "0.003074",
+        "angle": "0.000000"
+      }
+    ]
+  },
+  {
+    "target": "J191041.42+081113.7",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C287.67276%2C8.187101%2C0.001666666667%29%29%3D1",
+    "file": "J191041.42+081113.7_simbad.csv",
+    "bytes": 81,
+    "sha256": "4ca314c3944cfede1eaeca881e8df46829194a261fc99a6c383b8706817802cf"
+  },
+  {
+    "target": "J191041.42+081113.7",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=287.67276+8.187101&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J191041.42+081113.7_vsx.tsv",
+    "bytes": 2079,
+    "sha256": "67d0ca7e50a7dd27f4d65174c7937ba892dac203c24d92d1c4eab28b0ebee53c"
+  },
+  {
+    "target": "J191041.42+081113.7",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=287.67276+8.187101&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J191041.42+081113.7_gaia.tsv",
+    "bytes": 2399,
+    "sha256": "b09d1146bb87f4f076080ca2866735d29401e5de24fb96cc22926e13f59fe70d"
+  },
+  {
+    "target": "J191041.42+081113.7",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=287.67276000+8.18710100+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J191041.42+081113.7.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  },
+  {
+    "target": "J192534.52+150602.6",
+    "survey": "spicy",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=spicy&spatial=Cone&objstr=291.393779+15.100788&radius=2&radunits=arcsec&selcols=spicy%2Cra%2Cdec%2Cclass&outfmt=1",
+    "file": "J192534.52+150602.6_spicy.tbl",
+    "bytes": 1529,
+    "sha256": "efb10c10f929e219bc4ed8cf320ce5292aca894748461457dab79e030b6c6dce",
+    "objects": [
+      {
+        "spicy": "102557",
+        "ra": "291.393779",
+        "dec": "15.100788",
+        "clon": "19h25m34.51s",
+        "clat": "15d06m02.84s",
+        "class": "ClassI",
+        "dist": "0.008132",
+        "angle": "205.768207"
+      }
+    ]
+  },
+  {
+    "target": "J192534.52+150602.6",
+    "survey": "simbad",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C291.393779%2C15.100788%2C0.001666666667%29%29%3D1",
+    "file": "J192534.52+150602.6_simbad.csv",
+    "bytes": 543,
+    "sha256": "158a11ce535793289c7224e4511d0123585105d0562dd4b1905e32cd98b1bb12"
+  },
+  {
+    "target": "J192534.52+150602.6",
+    "survey": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=291.393779+15.100788&-c.rs=6&-out=Name%2CRAJ2000%2CDEJ2000%2CType%2CPeriod&-out.max=40",
+    "file": "J192534.52+150602.6_vsx.tsv",
+    "bytes": 2081,
+    "sha256": "753c77c3ca66cb2b2f6e25a33031cce473cd928abb82a19998c4ac28e37dc669"
+  },
+  {
+    "target": "J192534.52+150602.6",
+    "survey": "gaia",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=291.393779+15.100788&-c.rs=8&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CPlx%2Ce_Plx%2CRUWE&-out.max=60",
+    "file": "J192534.52+150602.6_gaia.tsv",
+    "bytes": 2820,
+    "sha256": "754da564b49dd61282b8d0fe8e8f630bc8df4af1f0d1d4936c6d67994d514b66"
+  },
+  {
+    "target": "J192534.52+150602.6",
+    "survey": "ztf",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?CIRCLE=291.39377900+15.10078800+0.0005555555556&BANDNAME=g%2Cr&FORMAT=CSV",
+    "status": "no_rows",
+    "rows": 0,
+    "origin": "validation",
+    "file": "ztf/J192534.52+150602.6.csv",
+    "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"
+  }
+]

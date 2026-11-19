@@ -1,0 +1,50 @@
+[
+  {
+    "file": "spherex_dr1_w2.xml",
+    "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+137.479670+-48.662529+0.0003&COLLECTION=spherex_dr1&BAND=4.43e-6+4.86e-6&MAXREC=500",
+    "bytes": 305660,
+    "sha256": "5b1f0d1866e83dfe34a0b0b85cdeddf641d817f50b3fbabde57c88ffbe6c211d"
+  },
+  {
+    "file": "spherex_qr3_w2.xml",
+    "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+137.479670+-48.662529+0.0003&COLLECTION=spherex_qr3&BAND=4.43e-6+4.86e-6&MAXREC=500",
+    "bytes": 113202,
+    "sha256": "5d1db5358fd016c2049d76416897db6d3e76a611a36576270a6cb6e42ef5ba05"
+  },
+  {
+    "file": "gaia_dr3.csv",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Chas_epoch_photometry%2Cphot_variable_flag%2Chas_xp_continuous+FROM+gaiadr3.gaia_source+WHERE+source_id%3D5326780412307523328",
+    "bytes": 237,
+    "sha256": "0db3a37b00cd2ad7e8c941f3939b094a9124b81bd5a633c4bf7d94c54c614dd3"
+  },
+  {
+    "file": "eso_vircam_processed.csv",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cinstrument_name%2Cem_min%2Cem_max%2Ct_min%2Ct_max%2Cobs_id%2Caccess_url+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27VIRCAM%27+AND+INTERSECTS%28s_region%2CCIRCLE%28%27ICRS%27%2C137.47967%2C-48.662529%2C0.000833%29%29%3D1+ORDER+BY+t_min+DESC",
+    "bytes": 14009,
+    "sha256": "bdcf5dcc9ce098de446dbe8761a3b86dbb955b45d1cd00e01418fe2dd48e40f5"
+  },
+  {
+    "file": "eso_vircam_raw_2022_onward.csv",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+instrument%2Cdate_obs%2Cdp_id%2Cobject%2Cprog_id%2Cdp_tech%2Cdp_type%2Cfilter_path+FROM+dbo.raw+WHERE+instrument%3D%27VIRCAM%27+AND+mjd_obs%3E%3D59921+AND+dp_cat%3D%27SCIENCE%27+AND+INTERSECTS%28s_region%2CCIRCLE%28%27ICRS%27%2C137.47967%2C-48.662529%2C0.000833%29%29%3D1+ORDER+BY+date_obs",
+    "bytes": 69,
+    "sha256": "bd907726b0add31de47c6bf251d5dea0af5286e4f7f4a5401fdc11f0ba74820d"
+  },
+  {
+    "file": "simbad_refs.csv",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+i2.id%2Cr.bibcode+FROM+ident+AS+i1+JOIN+ident+AS+i2+ON+i1.oidref%3Di2.oidref+JOIN+has_ref+AS+h+ON+i1.oidref%3Dh.oidref+JOIN+ref+AS+r+ON+h.oidbibref%3Dr.oidbib+WHERE+i1.id%3D%272MASS+J09095512-4839451%27",
+    "bytes": 144,
+    "sha256": "40d07384c240729c9cfd950009ec2f1354d17373319ba50281a6a3f9949a5096"
+  },
+  {
+    "file": "noirlab_point.json",
+    "url": "https://astroarchive.noirlab.edu/api/sia/vohdu?POS=137.479670%2C-48.662529&SIZE=0.001&VERB=3&format=json",
+    "bytes": 182733,
+    "sha256": "7f79a0dc96d656a2ac90c880925a46f36cad41c8d92e9f61647d3907b199d157"
+  },
+  {
+    "file": "tess_sectors.json",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=137.47967&dec=-48.662529",
+    "bytes": 581,
+    "sha256": "78e70289f99b90a56528aa66a1b932f79326cdc57518fb0d411765d14fcf3c02"
+  }
+]
