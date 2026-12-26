@@ -13,7 +13,7 @@ from itertools import pairwise
 from pathlib import Path
 from urllib.parse import urlencode
 
-from lightcurves import MAX_VISIT_GAP_DAYS, PRIOR_BASELINE_DAYS, infrared_events, optical_window_evaluations, read_ipac, read_ztf, wise_visits, write_json
+from lightcurves import (MAX_VISIT_GAP_DAYS, PRIOR_BASELINE_DAYS, infrared_events, optical_window_evaluations, read_ipac, read_ztf, wise_visits, write_json)
 
 root = Path(__file__).resolve().parents[1]
 raw_dir = root / "data/raw"
