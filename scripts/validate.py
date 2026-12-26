@@ -1,5 +1,3 @@
-## Check the brightening rules against real light curves and fake rises and dips.
-
 import argparse
 import hashlib
 import json
@@ -26,7 +24,6 @@ from lightcurves import (
     pilot_dir, read_ipac, read_ztf, wise_visits, write_json,
 )
 
-## Files and settings
 root = Path(__file__).resolve().parents[1]
 validation_dir = root / "data/validation"
 simulation_seed = 102592
@@ -58,7 +55,6 @@ CONTROL_REFERENCES = {
 }
 
 
-## Choose a fixed sample of variables, quiet sources and known outbursts
 def select_sample(raw, pilot, alerts_file):
     rng = random.Random(SEED)
     ir, lamost = catalogs(raw)
@@ -107,7 +103,6 @@ def select_sample(raw, pilot, alerts_file):
     return targets
 
 
-## Get the photometry and check the saved table
 def survey_url(target, survey):
     position = f"{target['ra']:.8f} {target['dec']:.8f}"
     if survey == "neowise":
@@ -150,7 +145,6 @@ def download(target, survey, out, pilot):
                 raise
 
     if n is None:
-        # Save to a temporary file until we can read the whole table.
         temp = path.with_suffix(".partial")
         for attempt in range(2):
             try:
@@ -208,7 +202,6 @@ def selected_ztf(series):
     return chosen
 
 
-## Read the validation sample and screen the downloaded photometry
 def catalog_screen(directory, pilot):
     manifest = json.loads((directory / "targets.json").read_text(encoding="utf-8"))
     with (directory / "photometry_downloads.jsonl").open(encoding="utf-8") as stream:
@@ -249,7 +242,6 @@ def catalog_screen(directory, pilot):
     return results, lightcurves
 
 
-## Make fake events using the real observation dates
 def inject_event(points, bands, start, rise, hold, amplitude):
     # Change the magnitude linearly up to the given amplitude, then hold it there.
     # A negative brightening amplitude makes a dip.
@@ -363,7 +355,6 @@ def simulate_optical(templates, rng, n_repeat):
     }
 
 
-## Pick comparison light curves with enough coverage for the simulations
 def optical_templates(results, curves, pilot):
     series_by_name = {
         t["name"]: curves[t["name"]][1].get("zr")
@@ -433,7 +424,6 @@ def calibrate(results, curves, pilot):
     }
 
 
-## Test for two late visits brighter than the historical peak
 def late_state_blocks(visits, cutoff, end, history_limit=None):
     earlier = [v for v in visits if v["mjd"] < cutoff]
     later = [v for v in visits if cutoff <= v["mjd"] < end]
@@ -569,7 +559,6 @@ def late_state_summary(rows):
     }
 
 
-## Forecast the last two visits from the earlier two-band light curve
 def correlated_forecast(times, history, scales, timescale):
     import numpy as np
 
@@ -609,7 +598,6 @@ def forecast_inputs(rows, start, end):
             yield target, [visit for block in blocks for visit in block]
 
 
-## Redo the catalog search on simulated later visits
 def simulate_late_states(sample, threshold, timescale, tail_df, trials):
     import numpy as np
 
@@ -702,7 +690,6 @@ def calibrate_late_states(directory, trials):
             "models": results, "per_source_365_day_gaussian": forecast_tails}
 
 
-## Plot the late-state scores with the same sources in both periods
 def plot_late_states(rows, output):
     import matplotlib
     matplotlib.use("Agg")
@@ -741,7 +728,6 @@ def plot_late_states(rows, output):
     plt.close(fig)
 
 
-## Run the validation and save the results
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Validate the brightening rules or test late NEOWISE states.")
     parser.add_argument("--directory", type=Path, default=validation_dir)

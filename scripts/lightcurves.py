@@ -1,5 +1,3 @@
-## Find brightenings in the saved NEOWISE and ZTF light curves.
-
 import argparse
 import csv
 import json
@@ -12,7 +10,6 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from statistics import median
 
-## Files and settings
 root = Path(__file__).resolve().parents[1]
 data_dir = root / "data"
 if not data_dir.is_dir():
@@ -32,7 +29,6 @@ ztf_windows_days = (14, 30, 90)  # length on each side of a possible rise
 min_ztf_gain = 1.0  # mag
 
 
-## Read and save the survey data
 def write_json(path, content):
     path.write_text(json.dumps(content, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
@@ -62,7 +58,6 @@ def robust_level(magnitudes, errors):
     return center, max(min_scatter, median(errors), scatter)
 
 
-## Combine good NEOWISE exposures into visits
 def wise_visits(rows):
     frame_counts = Counter((row["scan_id"], row["frame_num"]) for row in rows)
     exposures = []
@@ -111,7 +106,6 @@ def wise_visits(rows):
     return visits, len(exposures)
 
 
-## Check for a rise between two visits
 def wise_gain(before, after):
     # Smaller magnitudes are brighter. Require the minimum gain and five times the scatter in both bands.
     w1 = before["w1"] - after["w1"]
@@ -128,7 +122,6 @@ def wise_events(visits):
         gain = wise_gain(before, after)
         if gap > MAX_VISIT_GAP_DAYS or gain is None:
             continue
-        # Did it stay bright on the next usable visit, compared with the earlier baseline?
         history = [visit for visit in visits[:i] if before["mjd"] - visit["mjd"] <= 900]
         next_visit = visits[i + 2] if i + 2 < len(visits) else None
         if next_visit and next_visit["mjd"] - after["mjd"] > MAX_VISIT_GAP_DAYS:
@@ -157,12 +150,10 @@ def wise_events(visits):
         }
 
 
-## Check rises across one or two NEOWISE visit gaps
 def two_visit_rises(visits):
     for before, middle, after in zip(visits, visits[1:], visits[2:]):
         if max(middle["mjd"] - before["mjd"], after["mjd"] - middle["mjd"]) > MAX_VISIT_GAP_DAYS:
             continue
-        # Both bands should get brighter at each step.
         first_step = min(before["w1"] - middle["w1"], before["w2"] - middle["w2"])
         second_step = min(middle["w1"] - after["w1"], middle["w2"] - after["w2"])
         if min(first_step, second_step) < 0.10:
@@ -206,7 +197,6 @@ def infrared_events(visits):
     return result
 
 
-## Read ZTF and group the good measurements by object and filter
 def read_ztf(path):
     series, counts = defaultdict(list), Counter()
     with path.open(encoding="ascii", newline="") as stream:
@@ -228,7 +218,6 @@ def read_ztf(path):
     return series, counts
 
 
-## Compare the magnitudes of the nights on either side of a possible rise
 def optical_windows(points):
     for window in optical_window_evaluations(points):
         if window["event"] is not None:
@@ -249,7 +238,6 @@ def optical_window_evaluations(points):
         levels.append(mag)
         scales.append(scale)
 
-    # Slide the split through the light curve. Save the strongest change at each window length.
     for span in ztf_windows_days:
         best = None
         eligible_splits = 0
@@ -282,7 +270,6 @@ def optical_window_evaluations(points):
         yield {"window_days_per_side": span, "eligible_splits": eligible_splits, "event": event}
 
 
-## Run the checks for each saved light curve
 def screen(directory):
     results = {}
     for path in sorted((directory / "neowise").glob("*.tbl")):
@@ -313,7 +300,6 @@ def screen(directory):
     return results
 
 
-## Plot the known 2020 brightening
 def plot_spicy_102591(directory, output):
     import matplotlib
     matplotlib.use("Agg")  # save the plot to a file
@@ -341,7 +327,6 @@ def plot_spicy_102591(directory, output):
         axis.axhline(0, color="#5d6269", linewidth=0.8, alpha=0.75)
         axis.set_ylabel("Change from baseline (mag)")
         axis.invert_yaxis()
-    # Mark the two ZTF visits that bracket the optical rise.
     rise_start = MJD_EPOCH + timedelta(days=58997.4427)
     rise_end = MJD_EPOCH + timedelta(days=59025.3738)
     zoom.axvspan(rise_start, rise_end, facecolor="#d9dce0", alpha=0.6, zorder=0)
@@ -369,7 +354,6 @@ def plot_spicy_102591(directory, output):
     plt.close(fig)
 
 
-## Plot one light curve per source and band
 def save_light_curve(output, survey, source, band, points, samples, table, ylabel,
                      event=None, oid="", timescale="UTC", title=None):
     import matplotlib.pyplot as plt
@@ -396,7 +380,6 @@ def save_light_curve(output, survey, source, band, points, samples, table, ylabe
                    for key in ("before_mjd", "after_mjd")]
         ax.plot([dates[i] for i in indices], [values[i] for i in indices],
                 "o", mfc="none", mec="#b2182b", ms=6)
-        # A positive magnitude gain means the second visit was brighter.
         gain = values[indices[0]] - values[indices[1]]
         label += f"  ({gain:+.2f} mag)"
     ax.set_title(label, fontsize=10, loc="left")
@@ -427,7 +410,6 @@ def save_light_curve(output, survey, source, band, points, samples, table, ylabe
     }
 
 
-## Read the bulk archive and the extra pilot and validation tables
 def catalog_visits(search, catalog):
     from catalog_search import batch_matches
 
@@ -476,7 +458,6 @@ def ztf_light_curves(data, folders):
                     yield table.stem, oid, band, points, table
 
 
-## Keep SPHEREx comparisons at matched wavelengths
 def spherex_light_curves(followup):
     seen = set()
     for file in (followup / "spectroscopy/spherex_spectral_checks.json", followup / "spherex_photometry.json"):
@@ -501,7 +482,6 @@ def spherex_light_curves(followup):
             yield band, curve, file, title
 
 
-## Get the individual series in the order we want to plot them
 def light_curve_jobs(data):
     search = data / "catalog_search"
     catalog = json.loads((search / "catalog_ir_results.json").read_text(encoding="utf-8"))
@@ -527,7 +507,6 @@ def light_curve_jobs(data):
             yield plot("NEOWISE", name, band, points, sum(v["exposures"] for v in visits),
                        table, ylabel="Vega magnitude (mag)", event=event)
 
-    # Read the saved follow-up measurements before scanning the bulk archive.
     table = followup / "vvvx/SPICY_3705_VVVX_nightly_summary.csv"
     with table.open(newline="", encoding="utf-8-sig") as stream:
         nights = list(csv.DictReader(stream))
@@ -568,7 +547,6 @@ def light_curve_jobs(data):
         yield plot("ZTF", name, band[-1], measurements, len(points), table, oid=oid)
 
 
-## Save the plots and one index
 def render_curve(output, job):
     return save_light_curve(output, **job)
 
@@ -596,7 +574,7 @@ def plot_followup(data, output, workers):
     print(f"Saved {len(summary):,} individual plots in {output}", flush=True)
 
 
-## Run from the command line
+# Hoping for the best.
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Screen the pilot or plot the saved light curves.")
     parser.add_argument("--input", type=Path, default=pilot_dir)

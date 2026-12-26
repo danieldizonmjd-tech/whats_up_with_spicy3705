@@ -1,5 +1,3 @@
-## Check the brightening in ZTF and NEOWISE images and show the field for follow-up.
-
 import argparse
 import csv
 import json
@@ -27,7 +25,6 @@ matplotlib.use("Agg")  # save plots to files
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle
 
-## Files and settings
 root = Path(__file__).resolve().parents[1]
 validation_dir = root / "data/validation"
 image_zeropoint = 20  # mag, common scale for the difference images
@@ -55,7 +52,6 @@ vista_aperture = 3  # VVVX catalog aperture number
 chart_pixels = 500
 
 
-## Put each image on the same sky grid and flux scale
 def local_images(paths, position, radius, scale, target_seeing=None):
     axis = np.linspace(-radius, radius, 2 * round(radius / scale) + 1)
     x, y = np.meshgrid(axis, axis)
@@ -84,7 +80,6 @@ def local_images(paths, position, radius, scale, target_seeing=None):
     return x, y, images
 
 
-## Fit the position of the brightest change
 def difference_centroid(image, x, y, width, bound):
     region = (np.hypot(x, y) <= width * 1.6) & np.isfinite(image)
     xx, yy, zz = x[region], y[region], image[region]
@@ -108,7 +103,6 @@ def difference_centroid(image, x, y, width, bound):
     return tuple(float(v) for v in fit.x[1:3])
 
 
-## Measure both images with the same aperture and sky pixels
 def aperture_gain(low, high, x, y, radius, sky_inner, sky_outer):
     dist = np.hypot(x, y)
     common = np.isfinite(low) & np.isfinite(high)
@@ -150,7 +144,6 @@ def field_comparison_stars(images, x, y, positions, radius, sky_annulus):
     return results
 
 
-## Compare against the independent Gaia alert photometry
 def gaia_medians(path):
     with path.open(encoding="ascii", newline="") as stream:
         if stream.readline().strip() != "Gaia20eae":
@@ -166,7 +159,6 @@ def gaia_medians(path):
     return results
 
 
-## Group NEOWISE images from before, during and after the bright states
 def by_phase(directory):
     phases = {"baseline": "before", "peak": "bright", "late": "after", "rebrightening": None}
     prefix = "J193635.15+215326.5_w2_"
@@ -190,7 +182,6 @@ def image_provenance(images):
     return [{"file": image["file"], "mjd": image["mjd"]} for image in images]
 
 
-## Plot the image checks and the full NEOWISE visits
 def comparison_plot(output, title, images, difference, radius, offsets, label):
     fig, axes = plt.subplots(1, len(images)+1, figsize=(11, 3.6), layout="constrained")
     fig.suptitle(title, fontsize=15)
@@ -238,7 +229,6 @@ def lead_lightcurve(visits, output, title):
     plt.close(fig)
 
 
-## Repeat the W2 image check for the two full-catalog leads
 def additional_checks(directory, catalog_search):
     review = json.loads(catalog_search.read_text(encoding="utf-8"))
     targets = {row["name"]: row for row in review["results"]}
@@ -278,10 +268,9 @@ def additional_checks(directory, catalog_search):
     return results
 
 
-## Run the difference images and field-star checks
 def check_images(directory, catalog_results):
     refs = directory / "references"
-    ## Gaia20eae is the known control. Compare both bright images to two baseline images.
+    # Gaia20eae is the known control. Compare both bright images to two baseline images.
     ztf_phases = ("2019_baseline", "2020_bright", "2020_bright_later", "2023_baseline")
     ztf_paths = [refs / f"gaia20eae_ztf_{phase}.fits" for phase in ztf_phases]
     x, y, ztf = local_images(ztf_paths, GAIA, 18, 0.4, target_seeing=ztf_seeing_arcsec)
@@ -303,7 +292,7 @@ def check_images(directory, catalog_results):
         [ztf[0], ztf[1], ztf[-1]], ztf[1]["values"] - ztf[0]["values"], 18,
         [neighbor], "June 2020 minus June 2019",
     )
-    ## SPICY 105048 was bright more than once. Measure each phase against the same baseline.
+    # SPICY 105048 was bright more than once. Measure each phase against the same baseline.
     w2 = by_phase(refs)
     axis = np.linspace(-29, 29, 59)
     x, y = np.meshgrid(axis, axis)
@@ -339,7 +328,6 @@ def check_images(directory, catalog_results):
     print("Saved image measurements to", output)
 
 
-## Move the Gaia coordinates to the observing date
 def catalog_positions(directory, epoch):
     with (directory / "gaia_acquisition_geometry.csv").open(encoding="utf-8", newline="") as source:
         rows = {row["source_id"]: row for row in csv.DictReader(source)}
@@ -372,7 +360,6 @@ def catalog_positions(directory, epoch):
     return target, offset, reference
 
 
-## Find the VISTA catalog row and calculate its magnitude
 def vista_photometry(directory):
     manifest = json.loads((directory / "vista_catalog_cutouts.json").read_text(encoding="utf-8"))
     results = []
@@ -413,7 +400,6 @@ def vista_photometry(directory):
     return sorted(results, key=lambda row: row["date_utc"])
 
 
-## Make the charts
 def position_text(coordinate):
     return coordinate.to_string("hmsdms", sep=":", precision=2)
 
@@ -453,7 +439,6 @@ def finding_chart(path, destination, center, center_name, band_name, target, off
             continue
         circle = Circle((px, py), ring, fill=False, color=color, linewidth=1.6, path_effects=halo)
         ax.add_patch(circle)
-        # Use the interior side of the ring for the label near the edges.
         right = px >= -half / 3
         ax.annotate(label, (px, py), xytext=(15 if right else -15, 10), textcoords="offset points",
                     ha="left" if right else "right", va="center", color=color,
@@ -478,7 +463,6 @@ def finding_chart(path, destination, center, center_name, band_name, target, off
     plt.close(fig)
 
 
-## Save the finder charts and the target and offset star coordinates
 def make_finder_charts(directory, epoch_date):
     epoch = Time(epoch_date, scale="utc")
     target, offset, reference = catalog_positions(directory, epoch)
@@ -503,7 +487,6 @@ def make_finder_charts(directory, epoch_date):
           reference["target_to_offset_north_arcsec"])
 
 
-## Run the image checks or make the finder charts
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Check the brightening in images or make the SPICY 3705 finder charts.")
     parser.add_argument("action", nargs="?", default="check", choices=("check", "finder"))

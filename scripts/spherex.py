@@ -1,5 +1,3 @@
-## Download and measure the SPHEREx images of SPICY 3705.
-
 import argparse
 import json
 import math
@@ -25,7 +23,6 @@ from scipy.ndimage import map_coordinates
 
 from lightcurves import MJD_EPOCH, read_ipac, write_json
 
-## Files and settings
 root = Path(__file__).resolve().parents[1]
 DIRECTORY = root / "data/validation/spicy3705_followup"
 RA, DEC = 137.479670, -48.662529  # 2MASS coordinates in degrees
@@ -65,7 +62,6 @@ WINDOWS = (
 FEATURES = {"Br gamma": 2.1661, "CO overtone bandhead": 2.2935}  # microns
 
 
-## Read the saved archive search or ask IRSA for the images
 def archive_rows(directory, spectroscopy=False):
     # Detector 6 is close to W2. The other search adds the shorter wavelengths.
     queries = (("w2", "4.43e-6 4.86e-6"),)
@@ -107,7 +103,6 @@ def archive_rows(directory, spectroscopy=False):
                 }
 
 
-## Get one cutout and keep the old file if its checksum matches
 def cutout(directory, row, previous):
     path = directory / f"{row['obs_id']}_d{row['detector']}.fits"
     result = {**row, "file": path.name}
@@ -137,7 +132,6 @@ def cutout(directory, row, previous):
     return {**result, "retry_url": retry_url, "error": error}
 
 
-## Download the cutouts and save the archive records
 def download_cutouts(directory, spectroscopy, workers):
     if spectroscopy:
         directory = directory / "spectroscopy"
@@ -172,7 +166,6 @@ def download_cutouts(directory, spectroscopy, workers):
     print(f"{sum('bytes' in row for row in records)}/{len(rows)} images available")
 
 
-## Get the target and neighbor positions for the fit
 def positions(directory):
     # A neighbor can contribute light even if its center is outside the fit radius.
     sources = {TARGET: (RA, DEC)}
@@ -191,7 +184,6 @@ def positions(directory):
     return SkyCoord(list(sources.values()), unit="deg"), list(sources)
 
 
-## Read the profile and wavelength at the source position
 def effective_psf(epsfs, header, x, y, xx, yy):
     # Use the point spread function (PSF) associated with the nearest sampled spot.
     dx = epsfs.data["XCENTER"] - (x + 1 - header["CRPIX1A"])
@@ -224,7 +216,6 @@ def pixel_area_sr(wcs, x, y):
     return float(abs(a @ np.roll(b, 1) - b @ np.roll(a, 1)) / 2)
 
 
-## Fit the source profiles and the sky background in one image
 def photometry(file, sky_positions, names, fit_radius):
     with fits.open(file) as frames:
         header = frames["IMAGE"].header
@@ -254,7 +245,6 @@ def photometry(file, sky_positions, names, fit_radius):
         components = [profiles[j] for j in active]
         components.extend([np.ones_like(values), xx - x[0], yy - y[0]])
         matrix = np.column_stack([p[used] for p in components])
-        # A pixel with a larger error gets less weight in the least-squares fit.
         scale = np.sqrt(variance[used])
         weighted = matrix / scale[:, None]
         params, _, rank, _ = np.linalg.lstsq(weighted, values[used] / scale, rcond=None)
@@ -304,7 +294,6 @@ def photometry(file, sky_positions, names, fit_radius):
         }
 
 
-## Record rejected images alongside the fits
 def fit_cutout(file, sky, names, radius, rejected):
     try:
         return photometry(file, sky, names, radius)
@@ -316,7 +305,6 @@ def passes_snr(flux):
     return flux["error_mjy"] > 0 and flux["mjy"] > min_snr * flux["error_mjy"]
 
 
-## Compare measurements close in wavelength
 def in_window(points, start, end):
     return [p for p in points if start <= p["mjd_utc"] < end]
 
@@ -351,7 +339,6 @@ def same_wavelength_pairs(points, early_window, late_window, max_offset=max_wave
     return result
 
 
-## Plot the same fluxes by date and by wavelength
 def plot_w2(points, output):
     import matplotlib.pyplot as plt
 
@@ -378,7 +365,6 @@ def plot_w2(points, output):
     plt.close(fig)
 
 
-## Measure detector 6 and compare the three seasons near W2
 def measure_w2(directory, radius, output, figure):
     output = output or directory / "spherex_photometry.json"
     sky, names = positions(directory)
@@ -420,7 +406,6 @@ def measure_w2(directory, radius, output, figure):
     print(f"{len(clean)} quality-selected points, {len(points)} fitted, {len(rejected)} rejected")
 
 
-## Measure the new detector cutouts and add the detector 6 results
 def spectrum(directory, fit_radius):
     sky, names = positions(directory)
     spec = directory / "spectroscopy"
@@ -447,7 +432,6 @@ def spectrum(directory, fit_radius):
     return manifest, sorted(points, key=lambda p: (p["mjd_utc"], p["detector"])), rejected
 
 
-## Check if the wavelength bands overlap Br gamma or CO
 def feature_coverage(points):
     coverage = {}
     band3 = [p for p in points if p["detector"] == 3]
@@ -466,7 +450,6 @@ def feature_coverage(points):
     return coverage
 
 
-## Compare the star and the nearby comparison sources at the same wavelength
 def compare_band(early, late):
     earlier_fluxes, later_fluxes = early["sources"], late["sources"]
     before, after = earlier_fluxes[TARGET], later_fluxes[TARGET]
@@ -535,7 +518,6 @@ def simultaneous_fade(points):
     return comparisons
 
 
-## Plot the flux by wavelength for each visit
 def plot_colors(points, path):
     import matplotlib.pyplot as plt
 
@@ -557,7 +539,6 @@ def plot_colors(points, path):
     plt.close(fig)
 
 
-## Save the wavelength coverage and the May rise and fade measurements
 def measure_colors(directory, radius, output, figure):
     manifest, points, rejected = spectrum(directory, radius)
     clean = [p for p in points if p["fit_reduced_chi2"] <= max_reduced_chi2 and passes_snr(p["sources"][TARGET])]
@@ -589,7 +570,6 @@ def measure_colors(directory, radius, output, figure):
               "color change", round(row["color_change_mag"], 3))
 
 
-## Run the download or make the measurements
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Download or measure the SPHEREx images of SPICY 3705.")
     parser.add_argument("action", nargs="?", default="measure", choices=("measure", "download"))

@@ -1,5 +1,3 @@
-## Search the same SPICY and LAMOST positions in NEOWISE and ZTF.
-
 import argparse
 import csv
 import hashlib
@@ -20,7 +18,6 @@ from lightcurves import (
     read_ipac, read_ztf, wise_visits, write_json,
 )
 
-## Files and settings
 root = Path(__file__).resolve().parents[1]
 raw_dir = root / "data/raw"
 search_dir = root / "data/catalog_search"
@@ -49,10 +46,8 @@ EXPECTED_OYCAT = {
 }
 
 
-## Read the target catalogs
 def target_row(name, ra, dec, stratum, catalog, ir_label=None, w2_range=None, w2_median=None,
                gaia_id=None, observation_ids=(), reference=None):
-    # Both catalogs and the published controls use the same columns in targets.json.
     return {
         "name": name,
         "ra": ra,
@@ -111,7 +106,6 @@ def catalogs(raw):
     return ir, lamost
 
 
-## Match catalog positions
 def separation(ra, dec, other_ra, other_dec):
     # Great-circle separation in arcsec. Catalog coordinates start in degrees.
     ra, dec, other_ra, other_dec = map(math.radians, (ra, dec, other_ra, other_dec))
@@ -162,8 +156,6 @@ def save_search_design(directory, design):
     path.write_text(saved, encoding="utf-8")
 
 
-## Set up the IRSA batches
-# Both surveys use the same catalog positions and file format for the cone search.
 def search_targets(raw):
     ir, lamost = catalogs(raw)
     # Keep every Burst source and any source with a published W2 range of at least 1 mag.
@@ -186,7 +178,6 @@ def write_ipac(path, items):
             stream.write(f" {target['ra']:14.8f} {target['dec']:14.8f} {input_id:10d} \n")
 
 
-## Download one group of targets and check the matches
 def download_error(error):
     message = getattr(error, "stderr", None) or str(error)
     if isinstance(message, bytes):
@@ -254,7 +245,6 @@ def position_batches(directory, items, curl, size, survey, max_batches=None):
         yield group, record, rows
 
 
-## NEOWISE W1 and W2
 def visit_coverage(visits):
     short_gaps = [b["mjd"] - a["mjd"] <= MAX_VISIT_GAP_DAYS for a, b in pairwise(visits)]
     return {
@@ -283,7 +273,6 @@ def inspect_target(index, target, batch_status, rows):
     }
 
 
-## Compare each flagged source with the alert and outburst lists
 def review_flags(results, references):
     alerts, literature = read_references(references)
     cohort_counts = defaultdict(Counter)
@@ -347,7 +336,6 @@ def search_neowise(directory, items, references, curl, batch_size, max_batches):
         print(cohort, dict(counts))
 
 
-## ZTF g and r
 def light_curve_batch(directory, oids, curl):
     # The list of object IDs makes a repeatable file name for this batch.
     key = hashlib.sha256(",".join(oids).encode("ascii")).hexdigest()[:16]
@@ -402,7 +390,6 @@ def light_curve_batch(directory, oids, curl):
     return result, screened
 
 
-## Attach the checks to the original catalog target
 def result_for_target(index, target, object_rows, download_status, light_curves):
     curves = []
     for obj in object_rows:
@@ -437,7 +424,6 @@ def search_ztf(directory, items, references, curl, workers):
     }
     save_search_design(directory, design)
 
-    # First ask for the ZTF object IDs around each position.
     batches, matches, target_status = [], {}, {}
     for group, record, objects in position_batches(directory, items, curl, OBJECT_BATCH_SIZE, "ztf"):
         batches.append(record)
@@ -467,7 +453,6 @@ def search_ztf(directory, items, references, curl, workers):
             metrics.update(curves)
     write_json(directory / "light_curve_downloads.json", downloads)
 
-    # Finally bring the optical results back to the input rows and check for known events.
     alerts, literature = read_references(references)
     results = [result_for_target(i, t, matches.get(i, []), target_status[i], metrics) for i, t in items]
     counts = defaultdict(Counter)
@@ -488,7 +473,6 @@ def search_ztf(directory, items, references, curl, workers):
     print(dict(counts))
 
 
-## Published outburst tables
 def degrees(text):
     # The PDF uses a Unicode minus for some southern declinations.
     sign = -1 if text.startswith(("-", "\u2212")) else 1
@@ -508,7 +492,6 @@ def lines(page):
         yield [word["text"] for word in sorted(group, key=lambda w: w["x0"])]
 
 
-## Read OYCAT and check each table count
 def oycat(path):
     import pdfplumber
 
@@ -542,7 +525,6 @@ def oycat(path):
     return rows
 
 
-## Read the Cygnus-X candidates
 def morris(path):
     from pypdf import PdfReader
 
@@ -566,7 +548,6 @@ def morris(path):
     return rows
 
 
-## Read the fixed-width SPICY long-outburst table
 def long_outbursts(path):
     rows = []
     for line in path.read_text(encoding="ascii").splitlines():
@@ -600,7 +581,6 @@ def build_references(directory):
     print(dict(Counter(row["reference"] for row in rows)))
 
 
-## Run one search or rebuild the reference list
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Search the catalogs in NEOWISE or ZTF, or rebuild the published position list.")
     parser.add_argument("action", choices=("neowise", "ztf", "references"))
