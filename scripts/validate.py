@@ -15,14 +15,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
-from catalog_search import (
-    NEOWISE, WISE_FIELDS, ZTF, batch_matches, catalogs, match_radius_arcsec, nearest_matches,
-    raw_dir, read_alert_index, read_references, target_row,
-)
-from lightcurves import (
-    MAX_VISIT_GAP_DAYS, MJD_EPOCH, data_dir, infrared_events, optical_windows,
-    pilot_dir, read_ipac, read_ztf, wise_visits, write_json,
-)
+from catalog_search import NEOWISE, WISE_FIELDS, ZTF, batch_matches, catalogs, match_radius_arcsec, nearest_matches, raw_dir, read_alert_index, read_references, target_row
+from lightcurves import MAX_VISIT_GAP_DAYS, MJD_EPOCH, data_dir, infrared_events, optical_windows, pilot_dir, read_ipac, read_ztf, wise_visits, write_json
 
 root = Path(__file__).resolve().parents[1]
 validation_dir = root / "data/validation"
